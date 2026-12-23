@@ -2,7 +2,7 @@
 import json, os, random, subprocess
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 from common import CI, FFMPEG, FONT_BOLD, FONT_XBOLD, heavy, probe_duration
-VENC = ["-c:v", "libx264", "-preset", "ultrafast", "-tune", "film", "-crf", "23"] if CI else ["-c:v", "h264_videotoolbox", "-b:v", "6M"]
+VENC = ["-c:v", "libx264", "-preset", "ultrafast", "-tune", "film", "-crf", "23", "-maxrate", "4M", "-bufsize", "8M"] if CI else ["-c:v", "h264_videotoolbox", "-b:v", "6M"]
 
 W, H, FPS, PAD = 1920, 1080, 30, 0.45
 
@@ -67,6 +67,9 @@ def kb_filter(i, frames, seed):
     return (f"[{i}:v]zoompan=z='{z}':x='(iw-iw/zoom)*{px}':y='(ih-ih/zoom)*{py}':d={n}:s={W}x{H}:fps={FPS},"
             f"setsar=1,format=yuv420p")
 
+# uyqu kanallari: yorug' kadr (dengiz, kunduzgi o'rmon) ko'zni qamashtirmasin, tungi kadr deyarli o'zgarmaydi
+SLEEP_DIM = "curves=all='0/0 0.25/0.2 0.5/0.33 1/0.55'"
+
 def scene_clip(idx, scene, assets, first_in_section, sec_title, sec_n, audio, out, tmp):
     dur = probe_duration(audio) + PAD
     frames = round(dur * FPS); D = frames / FPS
@@ -97,7 +100,8 @@ def scene_clip(idx, scene, assets, first_in_section, sec_title, sec_n, audio, ou
         tp = os.path.join(tmp, f"title{idx:03d}.png"); title_png(sec_title, sec_n, tp)
         cmd += ["-loop", "1", "-t", f"{D:.3f}", "-i", tp]; ti = ni; ni += 1
         fc.append(f"[o1][{ti}:v]overlay=0:0:enable='between(t,0.2,3.4)'[o2]"); last = "o2"
-    fc.append(f"[{last}]format=yuv420p[v]")
+    dim = SLEEP_DIM + "," if os.environ.get("EE_NO_CAPTIONS") == "1" else ""
+    fc.append(f"[{last}]{dim}format=yuv420p[v]")
     fc.append(f"[{ai}:a]apad,atrim=0:{D:.3f},aresample=48000,aformat=channel_layouts=stereo[a]")
     cmd += ["-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]", "-t", f"{D:.3f}", "-r", str(FPS),
             *VENC, "-pix_fmt", "yuv420p", "-c:a", "pcm_s16le", out]
