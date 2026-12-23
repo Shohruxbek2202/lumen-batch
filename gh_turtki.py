@@ -2,13 +2,13 @@
 import datetime as dt, json, subprocess, sys
 REPO, WF = "Shohruxbek2202/lumen-batch", "daily.yml"
 
-def kerakmi(runs, bugun):
+def kerakmi(runs, bugun, ch):
     """Bugun (mahalliy sana) birorta run bo'lsa turtilmaydi: bitta kunda ikkita video chiqmasin."""
-    return not any(dt.datetime.fromisoformat(r["createdAt"].replace("Z", "+00:00")).astimezone().date() == bugun for r in runs)
+    return not any(dt.datetime.fromisoformat(r["createdAt"].replace("Z", "+00:00")).astimezone().date() == bugun for r in runs if ch in r["displayTitle"].split())
 
 if __name__ == "__main__":
     ch = next((a for a in sys.argv[1:] if not a.startswith("-")), "p1")
-    runs = json.loads(subprocess.run(["gh", "run", "list", "-R", REPO, "-w", WF, "-L", "10", "--json", "createdAt,status"], capture_output=True, text=True, check=True, timeout=60).stdout)
-    if not kerakmi(runs, dt.date.today()): print("OK bugungi run bor"); sys.exit()
+    runs = json.loads(subprocess.run(["gh", "run", "list", "-R", REPO, "-w", WF, "-L", "20", "--json", "createdAt,displayTitle"], capture_output=True, text=True, check=True, timeout=60).stdout)
+    if not kerakmi(runs, dt.date.today(), ch): print("OK bugungi run bor"); sys.exit()
     if "--sinov" in sys.argv: print("turtish kerak edi (sinov)"); sys.exit()
     subprocess.run(["gh", "workflow", "run", WF, "-R", REPO, "-f", f"channel={ch}", "-f", "publish=yes"], check=True, timeout=60); print("OK turtildi")
