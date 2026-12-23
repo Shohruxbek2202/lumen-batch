@@ -13,6 +13,7 @@ on:
       upload: {description: "yuklansinmi (yes/no)", default: "yes"}
 permissions:
   contents: write
+  actions: read
 concurrency:
   group: "daily-${{ inputs.channel || (github.event.schedule == '15 5 * * *' && 'p1') || 'c1' }}"   # kanallar parallel, bitta kanal navbat bilan
   cancel-in-progress: false
@@ -40,17 +41,19 @@ jobs:
           TOK_P1: ${{ secrets.YT_TOKEN_P1 }}
           TOK_C1: ${{ secrets.YT_TOKEN_C1 }}
           CHATGPT: "0"
+          GH_TOKEN: ${{ github.token }}
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ]; then
-            if [ "${{ github.event.schedule }}" = "15 5 * * *" ]; then CH=p1; PUB="$(date -u +%Y-%m-%d)T19:00:00Z"
-            else CH=c1; PUB="$(date -u -d tomorrow +%Y-%m-%d)T02:00:00Z"; fi
-          else
-            CH="${{ inputs.channel }}"; PUB=""
-            if [ "${{ inputs.publish }}" = "yes" ]; then
-              if [ "$CH" = "c1" ]; then PUB="$(date -u -d tomorrow +%Y-%m-%d)T02:00:00Z"
-              elif [ "$(date -u +%H)" -lt 15 ]; then PUB="$(date -u +%Y-%m-%d)T19:00:00Z"
-              else PUB="$(date -u -d tomorrow +%Y-%m-%d)T19:00:00Z"; fi
-            fi
+          SCHED="${{ github.event_name == 'schedule' }}"; PUB=""
+          if [ "$SCHED" = "true" ]; then [ "${{ github.event.schedule }}" = "15 5 * * *" ] && CH=p1 || CH=c1; else CH="${{ inputs.channel }}"; fi
+          if [ "$SCHED" = "true" ]; then  # GitHub cron'i soatlab kechikishi mumkin: shu kanal bugun (Toshkent) allaqachon yasagan bo'lsa, ikkinchisi kerak emas
+            KUN="$(TZ=Asia/Tashkent date +%Y-%m-%dT00:00:00%z)"; KUN="$(date -u -d "$KUN" +%Y-%m-%dT%H:%M:%SZ)"
+            BOR="$(gh run list -w daily.yml -L 20 --json databaseId,displayTitle,createdAt,conclusion -q "[.[]|select(.displayTitle==\"daily $CH\" and .createdAt>=\"$KUN\" and .conclusion!=\"failure\" and .conclusion!=\"cancelled\" and (.databaseId|tostring)!=\"$GITHUB_RUN_ID\")]|length")"
+            if [ "$BOR" != "0" ]; then echo "bugun allaqachon bor"; exit 0; fi
+          fi
+          if [ "$SCHED" = "true" ] || [ "${{ inputs.publish }}" = "yes" ]; then
+            if [ "$CH" = "c1" ]; then PUB="$(date -u -d tomorrow +%Y-%m-%d)T02:00:00Z"
+            elif [ "$(date -u +%H)" -lt 15 ]; then PUB="$(date -u +%Y-%m-%d)T19:00:00Z"
+            else PUB="$(date -u -d tomorrow +%Y-%m-%d)T19:00:00Z"; fi
           fi
           [ -n "$CLAUDE_CODE_OAUTH_TOKEN" ] && export EE_CLAUDE=1 || export EE_CLAUDE=0
           case $CH in p1) echo "$TOK_P1" > /tmp/tok.json;; c1) echo "$TOK_C1" > /tmp/tok.json;; esac
@@ -62,7 +65,7 @@ jobs:
       - name: Nazorat kadrlari
         if: always()
         run: |
-          V=$(ls work/*/*/video.mp4 | head -1); D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V" | cut -d. -f1); mkdir -p nazorat
+          V=$(ls work/*/*/video.mp4 2>/dev/null | head -1); [ -n "$V" ] || exit 0; D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V" | cut -d. -f1); mkdir -p nazorat
           for i in $(seq 0 24); do ffmpeg -v error -y -ss $((D * (2 * i + 1) / 50)) -i "$V" -frames:v 1 -vf scale=384:-1 "nazorat/$(printf %02d $i).jpg"; done
           ffmpeg -v error -y -i nazorat/%02d.jpg -vf tile=5x5 nazorat/jadval.jpg; cp work/*/*/thumb.jpg work/*/*/description.txt nazorat/; ls -la "$V" > nazorat/hajm.txt
       - name: Nazorat (yuklash)
