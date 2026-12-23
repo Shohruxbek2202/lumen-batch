@@ -1,0 +1,2705 @@
+{
+ "topic": "Die Reise der Voyager-Sonden",
+ "title": "Voyager 1 und Voyager 2: Die stille Reise zweier Sonden ins All",
+ "summary": "Die beiden Voyager-Sonden wurden 1977 gestartet und haben das äußere Sonnensystem erkundet. Heute sind sie als erste von Menschen gebaute Objekte im interstellaren Raum unterwegs. Diese ruhige Dokumentation begleitet ihre Reise vom Start bis in die Weiten jenseits der Sonne.",
+ "thumb_text": "Zwei Sonden, eine lange Reise",
+ "tags": [
+  "Voyager",
+  "Voyager 1",
+  "Voyager 2",
+  "NASA",
+  "Raumsonde",
+  "Sonnensystem",
+  "interstellarer Raum",
+  "Weltraum Dokumentation"
+ ],
+ "sections": [
+  {
+   "title": "Ein Lichtpunkt im Dunkel",
+   "scenes": [
+    {
+     "narration": "Zwei kleine Lichter wandern seit dem Jahr 1977 durch die Weite des Alls. Die Voyager-Sonden sind die Boten der Menschheit, die langsam ins äußere Sonnensystem vordringen.",
+     "visual_query": [
+      "Voyager spacecraft artist illustration",
+      "Voyager probe deep space rendering"
+     ],
+     "on_screen": "Voyager 1 und Voyager 2",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Voyager 2 hob am 20. August 1977 ab, Voyager 1 folgte sechzehn Tage später. Beide Sonden sind weitgehend baugleich und durchqueren seitdem das äußere Planetensystem.",
+     "visual_query": [
+      "Titan-IIIE Centaur launch Cape Canaveral 1977",
+      "Launch Complex 41 Cape Canaveral"
+     ],
+     "on_screen": "Start 1977, Cape Canaveral",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Ihr Weg führt weit hinaus, vorbei an Jupiter und Saturn, und später noch weiter. Heute befinden sie sich in Regionen, die kein anderes von Menschen gebautes Objekt je erreicht hat.",
+     "visual_query": [
+      "Voyager 1 trajectory diagram outer solar system",
+      "heliosphere illustration NASA"
+     ],
+     "on_screen": "Weg in den interstellaren Raum",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Seit dem Start im September 1977 hat Voyager 1 einen weiten Weg zurückgelegt. Die Sonde wurde im Jahr 1977 vom Startkomplex 41 auf Cape Canaveral in den Himmel gebracht, mit einer Titan-IIIE-Centaur-Rakete. Ihre Schwestersonde war sechzehn Tage zuvor aufgebrochen, auf einer etwas anderen Bahn.",
+     "visual_query": [
+      "Titan-IIIE-Centaur-Rakete beim Start am Cape Canaveral",
+      "Startkomplex 41 bei Nacht, Schein der Flutlichter"
+     ],
+     "on_screen": "Start: 5. September 1977, Cape Canaveral",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Voyager 1 war schneller als ihre Schwester. Am 15. Dezember 1977 überholte sie Voyager 2 in einer Entfernung von 1,75 Astronomischen Einheiten von der Sonne. So zogen die beiden Sonden ihre Bahnen nebeneinander durch das All, jede auf eigenem Weg.",
+     "visual_query": [
+      "zwei kleine Raumsonden nebeneinander im dunklen Weltraum",
+      "Sonne als ferner Stern am tiefen Nachthimmel"
+     ],
+     "on_screen": "15. Dezember 1977: Voyager 1 überholt",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Die Sonden tragen eine große, auffällige Parabolantenne, mit einem Durchmesser von 3,66 Metern. Über sie wird fast die gesamte Verbindung zur Erde gehalten. Die Antenne ist nur begrenzt beweglich, deshalb muss die Sonde genau auf die Erde ausgerichtet sein.",
+     "visual_query": [
+      "große Parabolantenne aus Graphit-Epoxid vor dem Sternenhimmel",
+      "ferne blaue Erde im Schwarz des Alls"
+     ],
+     "on_screen": "Parabolantenne: 3,66 m Durchmesser",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Wie lange die Reise dauert, zeigt sich am besten an der Zeit selbst. Am 22. Dezember 2026 war Voyager 1 bereits seit 18.005 Tagen im All. Voyager 2 zählte an diesem Tag 18.022 Tage. Jeder dieser Tage hat die Sonden ein Stück weiter von der Erde fortgetragen.",
+     "visual_query": [
+      "Sanfter Sternenhimmel mit einzelnen Lichtpunkten, langsame Kamerafahrt",
+      "Kalenderblatt in weichem Licht, nächtliche Stille"
+     ],
+     "on_screen": "Dez. 2026: Voyager 1 – 18.005",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Am Ende des Jahres 2026 war Voyager 1 etwa 172,67 Astronomische Einheiten von der Sonne entfernt. Das entspricht ungefähr 25,83 Milliarden Kilometern, also einem Lichttag. Die Sonde hat sich damit weit von allem entfernt, was wir kennen.",
+     "visual_query": [
+      "weiter Blick in die Tiefe des Alls, Sterne verblassen langsam",
+      "Lichtstrahl, der sich in der Dunkelheit verliert"
+     ],
+     "on_screen": "Voyager 1: ca. 172,67 AE von",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Auch Voyager 2 ist weit gekommen. Sie wurde am 20. August 1977 gestartet und ist heute etwa 144,78 Astronomische Einheiten von der Sonne entfernt. Seit dem 18. Juni 2023 ist sie das zweitweiteste von Menschen gebaute Objekt, direkt nach ihrer Schwestersonde.",
+     "visual_query": [
+      "ruhiger Weltraum mit einem kaum sichtbaren Lichtpunkt",
+      "stiller Blick auf die Milchstraße aus großer Ferne"
+     ],
+     "on_screen": "Voyager 2: ca. 144,78 AE von",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    }
+   ]
+  },
+  {
+   "title": "Die Wurzeln einer Idee",
+   "scenes": [
+    {
+     "narration": "Die Reise der Voyager-Sonden beginnt nicht mit einem Start, sondern lange davor, in den Rechenstuben der Mitte der 1960er Jahre. Damals stellten Wissenschaftler Berechnungen an, wie Flugbahnen aussehen könnten, die die günstigen Stellungen der äußeren Planeten ausnutzen, Ende der 1970er Jahre.",
+     "visual_query": [
+      "Mariner spacecraft 1960s planetary trajectory diagram",
+      "NASA mission planning room 1960s"
+     ],
+     "on_screen": "Mitte der 1960er Jahre",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Aus diesen Gedanken wuchs der Entschluss, den Bau zweier Sonden anzugehen. Zu Beginn der 1970er Jahre fiel die Entscheidung. Die Sonden waren zunächst als Erweiterung der Mariner-Serie gedacht, und deshalb trugen sie anfangs die Bezeichnungen Mariner 11 und Mariner 12.",
+     "visual_query": [
+      "Mariner spacecraft model",
+      "Mariner 11 12 mission patch drawing"
+     ],
+     "on_screen": "Erweiterung der Mariner-Serie",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Mit der Zeit zeigte sich, dass die neuen Sonden sich im Aufbau zu deutlich von ihren Vorgängern unterschieden. Die Bezeichnung Mariner wurde deshalb wieder fallen gelassen. So erhielten die beiden Schwestersonden ihre späteren Namen, Voyager, übersetzt der Reisende.",
+     "visual_query": [
+      "Voyager spacecraft drawing 1970s",
+      "Voyager name word reisender"
+     ],
+     "on_screen": "Von Mariner zu Voyager",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Bis zum März 1975 war die Konzeptphase abgeschlossen. Danach begann der eigentliche Bau der beiden Sonden. Aus den ersten Überlegungen war nun ein konkretes Vorhaben geworden, das in Metall und Elektronik Gestalt annahm.",
+     "visual_query": [
+      "Voyager spacecraft assembly clean room 1975",
+      "Jet Propulsion Laboratory engineers 1970s"
+     ],
+     "on_screen": "März 1975",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Planung trug bald einen Namen, der noch nach einer Reihe klang: Mariner. Die neuen Sonden sollten zunächst als Fortsetzung dieser Serie gelten, und so bekamen sie die Bezeichnungen Mariner 11 und Mariner 12.",
+     "visual_query": [
+      "Mariner spacecraft blueprint on a drafting table",
+      "soft light over old engineering drawings"
+     ],
+     "on_screen": "Mariner 11 und Mariner 12",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Doch mit der Zeit zeigte sich, dass die neuen Sonden im Aufbau zu deutlich von ihren Vorgängern abwichen. Die Bezeichnung Mariner wurde deshalb wieder fallen gelassen, als hätte man einen alten Namen behutsam in den Schrank zurückgelegt.",
+     "visual_query": [
+      "quiet archive shelf with folded papers",
+      "slow close-up of dust in warm light"
+     ],
+     "on_screen": "Ein Name wird losgelassen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "So erhielten die beiden Schwestersonden ihre späteren Namen. Voyager bedeutet übersetzt der Reisende, ein Wort, das schon in sich eine lange Strecke trägt.",
+     "visual_query": [
+      "distant horizon at dusk, a single path leading away",
+      "gentle starlight over a calm landscape"
+     ],
+     "on_screen": "Voyager – der Reisende",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Bis zum März 1975 war die Konzeptphase abgeschlossen. Aus den ersten Überlegungen war nun ein konkretes Vorhaben geworden, und der eigentliche Bau der beiden Sonden konnte beginnen.",
+     "visual_query": [
+      "slow pan across a quiet engineering workshop",
+      "soft morning light falling on metal frames"
+     ],
+     "on_screen": "März 1975",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Mitte 1975 begann der Bau der beiden Sonden. Was als Gedanke in den Rechenstuben begonnen hatte, nahm nun Gestalt an, Stück für Stück, in Metall und Elektronik.",
+     "visual_query": [
+      "hands assembling a delicate instrument, softly lit",
+      "a spacecraft frame slowly taking shape in a clean hall"
+     ],
+     "on_screen": "Mitte 1975",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    }
+   ]
+  },
+  {
+   "title": "Vom Entwurf zum Bau",
+   "scenes": [
+    {
+     "narration": "Im Jahr 1975 wurde aus den Entwürfen allmählich Wirklichkeit. Bis zum März dieses Jahres war die Konzeptphase abgeschlossen, und die beiden Sonden begannen, Gestalt anzunehmen.",
+     "visual_query": [
+      "Voyager spacecraft engineering drawing",
+      "Voyager spacecraft model Jet Propulsion Laboratory"
+     ],
+     "on_screen": "März 1975",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Vieles, was man für die neuen Sonden brauchte, war nicht neu erfunden worden. Die Konstrukteure übernahmen Technologien aus dem TOPS-Projekt, einer Raumsonde für die äußeren Planeten, die aus Kostengründen gestrichen worden war.",
+     "visual_query": [
+      "Thermoelectric Outer Planets Spacecraft TOPS concept",
+      "NASA outer planets mission concept 1970s"
+     ],
+     "on_screen": "Erbe des TOPS-Projekts",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Hoffnung war, dass diese Technologien eines Tages eine Verlängerung der Mission ermöglichen würden. So wurde aus einem gestrichenen Vorhaben ein stiller Grundstein für das Neue.",
+     "visual_query": [
+      "Voyager spacecraft clean room assembly",
+      "NASA spacecraft technicians 1970s laboratory"
+     ],
+     "on_screen": "Hoffnung auf Verlängerung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Mitte 1975 begann schließlich der Bau der beiden Sonden. Aus Zeichnungen und Berechnungen wurden Bauteile, Leitungen und Instrumente, die Schritt für Schritt zu einem Ganzen zusammenfanden.",
+     "visual_query": [
+      "Voyager spacecraft under construction",
+      "Voyager 1 Voyager 2 spacecraft assembly photograph"
+     ],
+     "on_screen": "Baubeginn Mitte 1975",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Konstrukteure arbeiteten in diesen Monaten an vielen Entwürfen zugleich. Nicht jede Idee wurde übernommen, doch was sich bewährte, fand seinen Platz in den neuen Sonden.",
+     "visual_query": [
+      "Ingenieure am Zeichentisch mit technischen Plänen",
+      "Raumsonden-Modell in einer ruhigen Werkstatt",
+      "Blaupausen und Rechenschieber in warmem Licht"
+     ],
+     "on_screen": "Vom Entwurf zum Bau",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Im Zentrum der Sonden liegt eine ringförmige Zelle aus Aluminium, im Querschnitt zehneckig. Sie hat einen Durchmesser von 1,78 Metern und ist 0,47 Meter hoch. In ihr wurde der Großteil der Elektronik untergebracht.",
+     "visual_query": [
+      "Ringförmige Aluminiumzelle einer Raumsonde",
+      "Nahaufnahme eines zehneckigen metallenen Gehäuses",
+      "Elektronikbauteile in einem Raumfahrt-Labor"
+     ],
+     "on_screen": "Die zentrale Zelle",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Elektronik stützte sich auf die Architektur der Pioneer-10- und -11-Sonden. So baute man auf Erfahrungen auf, die bereits im All erprobt waren.",
+     "visual_query": [
+      "Pioneer-Raumsonde im Weltall",
+      "Alte Computerplatinen im gedämpften Licht",
+      "Erprobte Technik als Vorbild"
+     ],
+     "on_screen": "Erfahrung als Grundlage",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Drei vollständig redundante Computersysteme übernahmen ihre Aufgaben: für die Kommunikation, für die Ausrichtung und Bahnregelung und für die Speicherung der Daten. Jedes dieser Systeme war durch eine Hülle aus Tantal und Titan vor Strahlung geschützt.",
+     "visual_query": [
+      "Drei Computermodule nebeneinander in einem Labor",
+      "Schimmerndes Titan-Material in sanftem Licht",
+      "Schutzhülle eines Bordcomputers"
+     ],
+     "on_screen": "Drei Systeme, eine Aufgabe",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Für die Daten wurde ein Magnetband eingebaut, rund 328 Meter lang. Es konnte bis zu 536 Megabit speichern, was etwa hundert Bildern entsprach, bis sie zur Erde gesendet werden konnten.",
+     "visual_query": [
+      "Langes Magnetband auf einer Spule",
+      "Ruhige Nahaufnahme eines Speichermediums",
+      "Band, das sich langsam abrollt"
+     ],
+     "on_screen": "Ein Band für die Bilder",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    }
+   ]
+  },
+  {
+   "title": "Ein Körper aus Aluminium",
+   "scenes": [
+    {
+     "narration": "Der Körper der Voyager-Sonde ist aus Aluminium gefertigt. Im Zentrum steht eine ringförmige Zelle, die im Querschnitt die Form eines Zehnecks hat. Sie misst 1,78 Meter im Durchmesser und ist 0,47 Meter hoch.",
+     "visual_query": [
+      "Voyager spacecraft model aluminum body",
+      "Voyager spacecraft central bus diagram"
+     ],
+     "on_screen": "Zehneckige Zentralzelle, 1,78 m",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Um diese Zelle herum ist der Hydrazin-Tank gebaut. Die Zelle ist in zehn einzelne Abteile unterteilt, und jedes davon ist 0,43 Meter breit. So bildet der Körper der Sonde ein stabiles Gerüst, in dem ein Großteil der Elektronik Platz findet.",
+     "visual_query": [
+      "Voyager spacecraft hydrazin tank bus interior",
+      "Voyager spacecraft compartments diagram"
+     ],
+     "on_screen": "Zehn Abteile, je 0,43 m breit",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Auf dieser Zelle sitzt die auffällige Parabolantenne. Sie hat einen Durchmesser von 3,66 Metern und ist aus Graphit-Epoxid gefertigt. Über sie läuft praktisch die gesamte Kommunikation mit der Erde.",
+     "visual_query": [
+      "Voyager high gain antenna 3.66 meter",
+      "Voyager spacecraft dish antenna close up"
+     ],
+     "on_screen": "Parabolantenne, 3,66 m",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die wissenschaftlichen Instrumente sind nicht direkt an der Zelle befestigt. Sie sitzen an einem Ausleger, der 2,5 Meter lang ist. Auf diese Weise können die Messgeräte ihre Beobachtungen ungestört von der Bordelektronik ausführen.",
+     "visual_query": [
+      "Voyager spacecraft scan platform boom",
+      "Voyager spacecraft instruments boom 2.5 meter"
+     ],
+     "on_screen": "Ausleger mit 2,5 m Länge",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Insgesamt wiegt eine Sonde 825,5 Kilogramm. Davon entfallen 104,8 Kilogramm auf die wissenschaftlichen Instrumente. Trotz ihrer Größe ist jede Sonde damit ein vergleichsweise leichtes Gefüge aus Metall, das über viele Jahre durch das All getragen wird.",
+     "visual_query": [
+      "Voyager spacecraft full view in space illustration",
+      "Voyager spacecraft scale comparison"
+     ],
+     "on_screen": "Gesamtmasse 825,5 kg",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Voyager-Sonden wurden vom Körper der Sonde aus gebaut, der aus Aluminium besteht. Die Elektronik ist so untergebracht, dass sie geschützt im Inneren der zentralen Zelle liegt.",
+     "visual_query": [
+      "Voyager spacecraft aluminum body close up",
+      "spacecraft electronics inside central compartment"
+     ],
+     "on_screen": "Zentrale Zelle, Aluminium",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Elektronik der Sonde folgt der Architektur der Pioneer-10- und -11-Sonden. Drei vollständig redundante Computersysteme übernehmen Kommunikation, Ausrichtung und Datenspeicherung. Zum Schutz vor Strahlung sind sie von einer Hülle aus Tantal und Titan umgeben.",
+     "visual_query": [
+      "spacecraft onboard computer systems",
+      "tantal titan shielding spacecraft"
+     ],
+     "on_screen": "Drei Computersysteme, Strahlenschutz",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Ein Lageregelungssystem richtet die Sonde und ihre Instrumente aus. Es arbeitet mit Gyroskopen, die nach der Kalibrierung eine Abweichung von 0,05 Grad pro Stunde zeigen, und mit einem Sonnen- und einem Sternensensor an der Spitze der Parabolantenne.",
+     "visual_query": [
+      "spacecraft gyroscope attitude control",
+      "star sensor on spacecraft antenna"
+     ],
+     "on_screen": "Gyroskope, Sternensensor",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Da die gewonnenen Daten nicht sofort zur Erde gesendet werden können, trägt die Sonde ein Magnetbandsystem an Bord. Dieses 328 Meter lange Band kann bis zu 536 Megabit speichern, was etwa 100 Bildern entspricht.",
+     "visual_query": [
+      "magnetic tape data recorder spacecraft",
+      "spacecraft data storage"
+     ],
+     "on_screen": "328 m Magnetband, 536 MBit",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    }
+   ]
+  },
+  {
+   "title": "Der Herzschlag der Elektronik",
+   "scenes": [
+    {
+     "narration": "Im Inneren der Voyager-Sonden arbeiten drei Computersysteme, die einander ergänzen. Jedes von ihnen ist vollständig doppelt angelegt, sodass die Mission auch dann weitergeht, wenn ein Bauteil einmal schweigt.",
+     "visual_query": [
+      "Voyager spacecraft electronics bay",
+      "Voyager spacecraft computer diagram"
+     ],
+     "on_screen": "Drei Computersysteme an Bord",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Das Communication and Command System übernimmt den Dialog mit der Erde. Es empfängt Kommandos, sendet Daten zurück und trägt eine Rechenleistung von 0,73 MIPS, das Vierundsechzigfache der Viking-Sonden.",
+     "visual_query": [
+      "Voyager X-band high gain antenna",
+      "Viking lander spacecraft"
+     ],
+     "on_screen": "Kommunikationssystem CCS",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Das Attitude and Articulation Control System hält die Sonde und ihre Instrumente auf das Ziel ausgerichtet. Es arbeitet mit einem Gyro-Modus für Vorbeiflüge und einem Sternenmodus für die astronomische Navigation.",
+     "visual_query": [
+      "Voyager star tracker Canopus",
+      "Voyager gyroscope attitude control"
+     ],
+     "on_screen": "Lageregelung AACS",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Für die großen Datenmengen der Bildaufnahmen gibt es das Flight Data Subsystem. Sein Speicher aus CMOS-Technik ist resistenter gegenüber Spannungsschwankungen und fasst 8000 Datenworte.",
+     "visual_query": [
+      "CMOS memory chip 1970s",
+      "Voyager flight data subsystem"
+     ],
+     "on_screen": "Datenspeicherung FDS",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Da die Daten nicht sofort zur Erde gelangen können, nimmt ein 328 Meter langes Magnetband Bilder und Messwerte auf. Es kann bis zu 536 Megabit speichern, was etwa hundert Bildern entspricht.",
+     "visual_query": [
+      "magnetic tape reel recorder",
+      "Voyager tape recorder"
+     ],
+     "on_screen": "Magnetband mit 328 Metern",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Alle Rechner sind mit Tantal und Titan gegen Strahlung abgeschirmt. So bleiben die empfindlichen Bauteile auch in den Strahlungsgürteln der Planeten lange funktionsfähig.",
+     "visual_query": [
+      "tantalum metal sample",
+      "titanium shielding spacecraft"
+     ],
+     "on_screen": "Strahlenschutz aus Tantal und Titan",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Batterien sind an einem Ausleger befestigt, damit die Bordelektronik und die wissenschaftlichen Experimente möglichst wenig von der Strahlung beeinflusst werden. Besonders die Bremsstrahlung, die beim Eindringen von Teilchen in die Hülle der Batterien entsteht, lässt sich nicht vollständig abschirmen.",
+     "visual_query": [
+      "Voyager Raumsonde Ausleger Radionuklidbatterien",
+      "Weltraum Sonnensystem sanftes Licht"
+     ],
+     "on_screen": "Radionuklidbatterien am Ausleger",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Für die Kommunikation steht die auffällige Parabolantenne mit einem Durchmesser von 3,66 Metern. Sie wird über das X-Band für die wissenschaftlichen Daten genutzt, da hier eine deutlich höhere Datenrate zur Verfügung steht.",
+     "visual_query": [
+      "Parabolantenne Raumsonde Nahaufnahme",
+      "Erde aus dem Weltraum in der Dunkelheit"
+     ],
+     "on_screen": "Parabolantenne, 3,66 m",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Zur Fehlerkorrektur wurden der Golay- und der Reed-Solomon-Code eingesetzt. Trotz der deutlich höheren Datenraten kam es dadurch zu spürbar weniger Übertragungsfehlern.",
+     "visual_query": [
+      "Datenstrom Lichtpunkte im dunklen Raum",
+      "stille Sternenfelder langsam"
+     ],
+     "on_screen": "Golay- und Reed-Solomon-Code",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Lageregelung arbeitet mit zwei mal sechs redundanten Schubdüsen, die durch die Zersetzung von Hydrazin den nötigen Rückstoß erzeugen. Der Tank fasst 104 Kilogramm Hydrazin und befindet sich in der Mitte der zentralen Zelle.",
+     "visual_query": [
+      "Schubdüsen Raumfahrzeug Detail",
+      "Hydrazin Tank Metall im Weltraum"
+     ],
+     "on_screen": "104 kg Hydrazin im Titan-Tank",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    }
+   ]
+  },
+  {
+   "title": "Ein Magnetband als Gedächtnis",
+   "scenes": [
+    {
+     "narration": "Das Herz der Voyager-Sonden schlägt nicht nur in der Elektronik, sondern auch in einem Gedächtnis aus Magnetband. Auf einer Spule von 328 Metern Länge werden die Messdaten festgehalten, bevor sie den weiten Weg zur Erde antreten.",
+     "visual_query": [
+      "Voyager spacecraft magnetic tape recorder",
+      "328 Meter Magnetband Spule"
+     ],
+     "on_screen": "Magnetband an Bord der Voyager",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Das Magnetband kann bis zu 536 Megabit speichern, was etwa hundert Bildern entspricht. Schreibt man die Daten, geschieht das mit höchstens 115,2 Kilobit pro Sekunde, beim Lesen sind es höchstens 57,6 Kilobit pro Sekunde.",
+     "visual_query": [
+      "magnetic tape data storage reel",
+      "Voyager digital tape recorder"
+     ],
+     "on_screen": "536 MBit, 100 Bilder",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Warum braucht eine Sonde einen solchen Speicher? Ihre Daten lassen sich nicht immer sofort zur Erde senden, denn die Übertragungskapazität ist begrenzt. Also werden die Beobachtungen zunächst still auf dem Band gesammelt, bis die Verbindung sie aufnehmen kann.",
+     "visual_query": [
+      "Deep Space Network antenna Goldstone",
+      "Voyager data transmission Earth"
+     ],
+     "on_screen": "Daten warten auf die Verbindung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Tief in dem Gehäuse der Sonde ruht ein Band, das 328 Meter lang ist. Es ist kein Gedächtnis, das im Augenblick spricht, sondern eines, das geduldig Erinnerungen bewahrt, bis der richtige Moment kommt.",
+     "visual_query": [
+      "Magnetband Spule Nahaufnahme",
+      "Raumsonde Innenleben dunkel",
+      "Magnetband langsam abrollen"
+     ],
+     "on_screen": "328 m Magnetband",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Das Band nimmt die Messungen der Instrumente auf und hält sie fest. Bis zu 536 Megabit an Daten finden darauf Platz, so viel, wie etwa hundert Bilder benötigen.",
+     "visual_query": [
+      "Magnetband Datenspeicher sanftes Licht",
+      "Bildreihe Weltraum Erinnerung",
+      "Speicherband Schimmer"
+     ],
+     "on_screen": "536 MBit · etwa 100 Bilder",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Das Schreiben geschieht mit höchstens 115,2 Kilobit pro Sekunde, und das Lesen gelingt mit höchstens 57,6 Kilobit pro Sekunde. Ein ruhiger, gleichmäßiger Rhythmus, der sich über lange Zeit entfaltet.",
+     "visual_query": [
+      "Band läuft langsam durch Lesekopf",
+      "Lichtspur ruhig im Dunkel",
+      "Weiche Bewegung einer Spule"
+     ],
+     "on_screen": "Schreiben: 115,2 kBit/s · Lesen: 57,6",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "So sammelt die Sonde ihre Beobachtungen still auf dem Band, denn die Verbindung zur Erde ist nicht immer bereit, sie sofort zu empfangen. Die Übertragung ist begrenzt, und so wartet das Gedächtnis geduldig, bis die Leitung frei wird.",
+     "visual_query": [
+      "Sternenhimmel weit entfernt sanft",
+      "Antenne ausgerichtet auf die Erde",
+      "Stille im Weltraum blaues Licht"
+     ],
+     "on_screen": "Begrenzte Übertragungskapazität",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    }
+   ]
+  },
+  {
+   "title": "Energie aus dem Zerfall",
+   "scenes": [
+    {
+     "narration": "Im Herzen jeder Voyager-Sonde arbeiten drei Radionuklidbatterien. Sie gewinnen ihre Energie nicht aus Sonnenlicht, denn so weit draußen reicht das Licht der Sonne kaum noch. Stattdessen nutzen sie die Wärme, die beim spontanen Zerfall von Plutonium entsteht.",
+     "visual_query": [
+      "Voyager spacecraft radioisotope thermoelectric generator",
+      "plutonium-238 pellet glowing"
+     ],
+     "on_screen": "Radionuklidbatterien an Bord",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Jede dieser Batterien enthielt beim Start 4,5 Kilogramm Plutonium-238. Dieses Isotop zerfällt langsam, und seine Halbwertszeit beträgt 87,7 Jahre. Über diese lange Zeit gibt es die Wärme gleichmäßig ab.",
+     "visual_query": [
+      "plutonium-238 isotope diagram",
+      "radioisotope thermoelectric generator cutaway"
+     ],
+     "on_screen": "Plutonium-238, Halbwertszeit 87,7 Jahre",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Silizium-Germanium-Thermoelemente wandeln diese Wärme direkt in elektrische Energie um. Eine Batterie wiegt 39 Kilogramm und besitzt ein Gehäuse aus Beryllium, das gut einen halben Meter lang ist. Ihr Durchmesser beträgt etwa 40 Zentimeter.",
+     "visual_query": [
+      "thermoelectric couple silicon germanium",
+      "beryllium housing generator Voyager"
+     ],
+     "on_screen": "Drei Batterien à 39 kg",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Zum Zeitpunkt des Starts stand eine Gleichspannung von 30 Volt zur Verfügung. Insgesamt lieferten die Batterien eine Leistung von 470 Watt. Diese Energie reichte aus, um die Instrumente, die Steuerung und den Funkverkehr mit der Erde gleichzeitig zu versorgen.",
+     "visual_query": [
+      "Voyager spacecraft launch 1977 Titan Centaur",
+      "Voyager electronics power system diagram"
+     ],
+     "on_screen": "470 Watt beim Start, 1977",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Mit den Jahren ließ diese Kraft allmählich nach. Die thermische Leistung sinkt durch den Zerfall des Plutoniums um jährlich 0,79 Prozent. Dazu kommt, dass die Thermoelemente altern und bei sinkender Temperatur weniger effizient arbeiten.",
+     "visual_query": [
+      "Voyager spacecraft deep space illustration",
+      "solar system dark sky distant spacecraft"
+     ],
+     "on_screen": "Leistung nimmt jährlich ab",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Insgesamt verliert die Anlage etwa 1,38 Prozent ihrer Leistung pro Jahr. Dadurch mussten im Lauf der Mission immer mehr wissenschaftliche Geräte abgeschaltet werden. Nur so blieb genug Energie für die Steuer- und Kommunikationssysteme übrig.",
+     "visual_query": [
+      "Voyager spacecraft boom instruments",
+      "spacecraft control electronics circuit board"
+     ],
+     "on_screen": "Jährlicher Verlust rund 1,38 Prozent",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Batterien sind deshalb an einem Ausleger befestigt, weit entfernt vom Rumpf der Sonde. So werden die Bordelektronik und die empfindlichen Experimente möglichst wenig von der Strahlung beeinflusst, die aus dem Zerfall entsteht.",
+     "visual_query": [
+      "Voyager spacecraft boom radioisotope generator",
+      "Voyager spacecraft model NASA"
+     ],
+     "on_screen": "Ausleger schützt die Instrumente",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    }
+   ]
+  },
+  {
+   "title": "Eine Stimme über große Distanz",
+   "scenes": [
+    {
+     "narration": "Im Herbst 1975 stellten die Konstrukteure die zentrale Elektronik der Sonde zusammen. Ihr Herzstück war eine Parabolantenne mit einem Durchmesser von 3,66 Metern, die weit über das Gehäuse hinausragte. Über sie sollte fast die gesamte Verbindung zur Erde laufen, denn nur sie konnte die Signale über so große Distanzen bündeln.",
+     "visual_query": [
+      "Voyager spacecraft high-gain antenna",
+      "Voyager parabolic antenna graphite epoxy"
+     ],
+     "on_screen": "Parabolantenne, 3,66 m",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Antenne war nur begrenzt beweglich. Deshalb musste die gesamte Sonde genau auf die Erde ausgerichtet werden, damit eine Verbindung überhaupt zustande kam. Jede Abweichung bedeutete, dass das schwache Signal den Weg zurück nicht mehr fand.",
+     "visual_query": [
+      "Voyager spacecraft model Jet Propulsion Laboratory",
+      "Deep Space Network antenna Earth"
+     ],
+     "on_screen": "Ausrichtung auf die Erde",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Zwei Frequenzbänder trugen die Stimme der Sonde. Das S-Band mit 2295 Megahertz diente vor allem dem Empfang von Kommandos und kleinen Datenpaketen. Das X-Band bei 8418 Megahertz übernahm fast alle wissenschaftlichen Daten, weil es weit höhere Übertragungsraten erlaubte.",
+     "visual_query": [
+      "radio frequency spectrum chart",
+      "Deep Space Network 70-meter antenna dish"
+     ],
+     "on_screen": "S-Band und X-Band",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Im S-Band lag die Datenrate nur zwischen 60 und 160 Bit pro Sekunde, im X-Band hingegen zwischen 2,5 und 115,2 Kilobit pro Sekunde. Wie ein Flüstern im Vergleich zu einem Gespräch klang es, wenn man die beiden Kanäle nebeneinanderstellte. Die Sonde sprach also meist mit der Stimme des X-Bands.",
+     "visual_query": [
+      "radio signal waveform illustration",
+      "Deep Space Network control room"
+     ],
+     "on_screen": "Datenraten im Vergleich",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Auf dem Weg durch das All gingen viele Signale verloren oder wurden verfälscht. Um dem entgegenzuwirken, wurden der Golay-Code und der Reed-Solomon-Code in die Kommunikation eingebaut. Sie erkannten Fehler und halfen, sie zu korrigieren, sodass die Botschaften trotz der großen Entfernung verständlich blieben.",
+     "visual_query": [
+      "error correction code diagram",
+      "Reed-Solomon code illustration"
+     ],
+     "on_screen": "Golay- und Reed-Solomon-Code",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Trotz der deutlich höheren Datenraten im Vergleich zu früheren Missionen gab es spürbar weniger Übertragungsfehler. Diese stille Arbeit im Hintergrund bewahrte jedes Bild und jede Messung davor, auf dem langen Weg zur Erde zu verstummen. Die Stimme der Sonde blieb klar, auch wenn sie aus Milliarden Kilometern kam.",
+     "visual_query": [
+      "Earth from deep space photograph",
+      "Voyager Golden Record cover"
+     ],
+     "on_screen": "Weniger Übertragungsfehler",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    }
+   ]
+  },
+  {
+   "title": "Leise Düsen im All",
+   "scenes": [
+    {
+     "narration": "Im Inneren der Sonde sorgen zwei Schubgruppen dafür, dass sie ihre Lage behält. Jeweils sechs Düsen arbeiten für die beiden Achsen, und vier weitere regeln die Rollachse.",
+     "visual_query": [
+      "Voyager spacecraft thruster diagram",
+      "Voyager spacecraft model NASA"
+     ],
+     "on_screen": "Zwei Achsen, sechs Düsen je Gruppe",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Jede dieser Düsen erzeugt einen Schub von 0,89 Newton. Das ist eine kaum spürbare Kraft, doch über die Jahre summiert sich ihre stille Arbeit zu einer präzisen Ausrichtung.",
+     "visual_query": [
+      "Voyager thruster close-up photograph",
+      "rocket nozzle hydrazin engine"
+     ],
+     "on_screen": "Je Düse 0,89 Newton Schub",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Den nötigen Rückstoß liefert Hydrazin. Es wird an einem Katalysator zersetzt, und das entstehende Gas strömt aus den Düsen, ohne dass dafür ein Funke oder eine Flamme nötig wäre.",
+     "visual_query": [
+      "hydrazine molecule structure diagram",
+      "Voyager spacecraft propulsion system drawing"
+     ],
+     "on_screen": "Hydrazin als Treibstoff",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Im Zentrum der Sonde, eingebettet in die ringförmige Aluminiumzelle, liegt der Titan-Tank. Er hat einen Durchmesser von 71 Zentimetern und fasst 104 Kilogramm Hydrazin.",
+     "visual_query": [
+      "titanium fuel tank spacecraft",
+      "Voyager 1 aluminum central bus drawing"
+     ],
+     "on_screen": "Titan-Tank, 104 kg Hydrazin",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Neben dem Treibstoff enthält der Tank Helium als Druckgas. Beide sind durch eine Membran aus Gummi getrennt, die innen mit Teflon überzogen ist.",
+     "visual_query": [
+      "spacecraft helium pressure tank",
+      "Teflon coated rubber diaphragm"
+     ],
+     "on_screen": "Helium als Druckgas",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Beim Start lag der Druck im Tank bei 29 bar. Mit dem Verbrauch des Hydrazins sank er bis auf mindestens neun bar, eine stetige Veränderung über die lange Reise hinweg.",
+     "visual_query": [
+      "pressure gauge close-up",
+      "Voyager spacecraft launch Cape Canaveral 1977"
+     ],
+     "on_screen": "29 bar beim Start",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Damit das Hydrazin im kalten Weltraum nicht gefriert, muss der Tank beheizt werden. Wärme bleibt so die stille Begleiterin des Treibstoffs.",
+     "visual_query": [
+      "spacecraft heater blanket insulation",
+      "Voyager spacecraft thermal insulation"
+     ],
+     "on_screen": "Der Tank wird beheizt",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Düsen sind klein, doch ihr Rückstoß ist beständig. Über Jahrzehnte hinweg setzt sich diese leise Arbeit fort, Tag um Tag, bis aus vielen kaum spürbaren Impulsen eine feine, verlässliche Ausrichtung entsteht.",
+     "visual_query": [
+      "Voyager spacecraft thrusters in deep space, soft starlight",
+      "slow drift of a small spacecraft against a dark star field"
+     ],
+     "on_screen": "Leise Düsen im All",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Sonde ist mit einer Parabolantenne von 3,66 Metern Durchmesser ausgestattet. Sie wirkt wie ein großes, stilles Auge, das über die Weiten des Alls hinweg zur Erde blickt, wenn die Verbindung gelingt.",
+     "visual_query": [
+      "large parabolic dish antenna of a spacecraft against black sky",
+      "quiet dish antenna pointed toward distant Earth"
+     ],
+     "on_screen": "Die Parabolantenne",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Antenne lässt sich nur begrenzt bewegen. Deshalb muss die ganze Sonde genau auf die Erde ausgerichtet werden, damit eine Verbindung entstehen kann. Ein ruhiges Zusammenspiel von Lage und Blickrichtung.",
+     "visual_query": [
+      "spacecraft turning gently to align with a distant blue planet",
+      "slow rotation of a probe in soft light"
+     ],
+     "on_screen": "Ausrichtung auf die Erde",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    }
+   ]
+  },
+  {
+   "title": "Elf Augen und Ohren",
+   "scenes": [
+    {
+     "narration": "Elf kleine Instrumente tragen die beiden Sonden durch das Dunkel. Insgesamt sind es elf wissenschaftliche Geräte, zusammen wiegen sie 104,8 Kilogramm, und damit mehr als bei früheren Planetenmissionen.",
+     "visual_query": [
+      "Voyager spacecraft scientific instruments diagram",
+      "Voyager spacecraft boom instruments illustration"
+     ],
+     "on_screen": "Elf wissenschaftliche Instrumente",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Instrumente lassen sich in zwei Gruppen teilen. Die eine misst Teilchen und Felder direkt vor Ort, die andere erkundet aus der Ferne, wie Kameras, die Bilder einfangen.",
+     "visual_query": [
+      "Voyager Cosmic Ray System detector",
+      "Voyager Imaging Science System cameras"
+     ],
+     "on_screen": "Direktmessung und Fernerkundung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Alle Geräte der Fernerkundung sitzen auf einer beweglichen Scanplattform. Sie hängt an einem Ausleger, etwa 2,5 Meter von der zentralen Zelle entfernt, und wird von mehreren Elektromotoren gesteuert.",
+     "visual_query": [
+      "Voyager scan platform boom",
+      "Voyager spacecraft scan platform illustration"
+     ],
+     "on_screen": "Die bewegliche Scanplattform",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Mit dieser Plattform lässt sich ein Ziel im Raum, etwa ein Planet, sehr genau anvisieren. Die Positionierung gelingt auf 2,5 Milliradiant genau, ein feines Zusammenspiel aus Motoren und Steuerung.",
+     "visual_query": [
+      "Jupiter Voyager flyby image",
+      "Voyager spacecraft in flight illustration"
+     ],
+     "on_screen": "Genauigkeit von 2,5 mrad",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Sonden tragen ihre Instrumente nicht verstreut, sondern nach einem Plan. Die einen lauschen direkt am Ort des Geschehens, die anderen blicken aus der Ferne hinüber. Wer die Fernerkundung betrachtet, sieht eine Welt, die noch nicht erreicht ist.",
+     "visual_query": [
+      "Voyager spacecraft instruments in deep space",
+      "scan platform on boom of spacecraft",
+      "distant planet seen from space"
+     ],
+     "on_screen": "Zwei Gruppen von Instrumenten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Kameras mit ihren Teleskopen sind ein Beispiel dafür. Das Schmalwinkel-Teleskop besitzt eine Öffnung von 176,5 Millimetern und eine Brennweite von 1500 Millimetern. Die Weitwinkelkamera arbeitet mit einer Brennweite von 202 Millimetern. Beide sehen im sichtbaren und ultravioletten Licht.",
+     "visual_query": [
+      "telescope optics close up",
+      "camera lens in space instrument",
+      "ultraviolet and visible light spectrum"
+     ],
+     "on_screen": "Schmal- und Weitwinkel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Ein weiteres Gerät hört im Infraroten. Das Interferometer-Spektrometer erfasst Wärmestrahlung im Bereich von 2,5 bis 50 Mikrometern. Damit lassen sich Temperatur und Aufbau der Atmosphäre von Planeten und Monden ergründen, ruhig und Schritt für Schritt.",
+     "visual_query": [
+      "infrared glow of a distant planet",
+      "spectrometer instrument in space",
+      "soft warm atmospheric layers of a planet"
+     ],
+     "on_screen": "Wärme aus der Ferne",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Teilchen, die den Raum durchziehen, werden von anderen Instrumenten gezählt. Das Cosmic Ray System untersucht den Sonnenwind und die Strahlungsgürtel der Planeten. Seine Detektoren erfassen Winkel, Anzahl und Energie der auftreffenden Teilchen, und sie wurden zu einer Zeit gebaut, da man wenig über solche Teilchen wusste.",
+     "visual_query": [
+      "solar wind particles drifting through space",
+      "gentle glowing particle trails",
+      "radiation belt around Jupiter"
+     ],
+     "on_screen": "Teilchen im Sonnenwind",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "So fügen sich die elf Instrumente zu einem stillen Chor zusammen. Jedes spricht auf seine Weise, und die bewegliche Plattform sorgt dafür, dass der Blick stets dorthin fällt, wo er gebraucht wird. Die Sonden gleiten weiter durch das Dunkel, und ihre Ohren bleiben offen.",
+     "visual_query": [
+      "quiet dark starfield with a slowly drifting probe",
+      "gentle sweep across the dark cosmos",
+      "calm night sky with faint stars"
+     ],
+     "on_screen": "Elf Augen und Ohren",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    }
+   ]
+  },
+  {
+   "title": "Teilchen aus fernen Quellen",
+   "scenes": [
+    {
+     "narration": "Um die unsichtbaren Ströme des Weltraums zu verstehen, tragen die Sonden spezialisierte Instrumente zur Erforschung von Teilchen und Strahlung.",
+     "visual_query": [
+      "Voyager spacecraft cosmic ray system instrument",
+      "scientific particle detector space probe"
+     ],
+     "on_screen": "Cosmic Ray System",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Das Cosmic Ray System misst hochenergetische Protonen und Ionen aus fernen Quellen sowie die Einflüsse des Sonnenwindes.",
+     "visual_query": [
+      "energetic particle detector space",
+      "cosmic ray instrumentation diagram"
+     ],
+     "on_screen": "Hochenergetische Teilchen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Drei verschiedene Zähler erfassen präzise den Einfallswinkel, die Anzahl und die Energie der eintreffenden Teilchen.",
+     "visual_query": [
+      "space probe particle sensors",
+      "astronomical radiation measurement instrument"
+     ],
+     "on_screen": "Teilchenzähler im All",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Der Detektor für hochenergetische Teilchen registriert Wasserstoff bis hin zu schweren Ionen wie Zink.",
+     "visual_query": [
+      "high energy particle detector space science",
+      "atomic nuclei spectrum analysis"
+     ],
+     "on_screen": "Ionen und Protonen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Da diese energiereichen Strahlen empfindliche elektronische Bauteile stark schädigen können, sind diese Messungen von großer Bedeutung.",
+     "visual_query": [
+      "space radiation effect electronics",
+      "satellite component protection"
+     ],
+     "on_screen": "Schutz vor Strahlung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Ergänzend dazu widmet sich ein weiteres Instrument den geladenen Teilchen mit niedrigerer Energie.",
+     "visual_query": [
+      "Low Energy Charged Particles instrument Voyager",
+      "space plasma measurement device"
+     ],
+     "on_screen": "Low-Energy Charged Particles",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "So entsteht ein umfassendes Bild über die unsichtbare Strahlung im weiten, stillen Raum zwischen den Welten.",
+     "visual_query": [
+      "interstellar space radiation visualization",
+      "deep space particles glow"
+     ],
+     "on_screen": "Strahlung im All",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Direkt neben dem Cosmic Ray System arbeitet das Instrument für geladene Teilchen mit niedriger Energie, kurz LECP genannt. Es teilt sich in zwei getrennte Sensoren auf, um den Raum mit großer Sorgfalt zu vermessen.",
+     "visual_query": [
+      "space probe instrument diagram low energy charged particles",
+      "deep space particles visualization calm style"
+     ],
+     "on_screen": "Low-Energy Charged Particles (LECP)",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Das Low Energy Particle Teleskop und der Low Energy Magnetospheric Recorder beobachten die Teilchenströme. Zusammen mit den hochenergetischen Messungen entsteht ein vollständiges Bild des Sonnenwindes und der unsichtbaren Strahlung, während die Sonden ihren stillen Weg in die Dunkelheit fortsetzen.",
+     "visual_query": [
+      "space probe instrument diagram low energy charged particles",
+      "deep space particles visualization calm style"
+     ],
+     "on_screen": "Low-Energy Charged Particles (LECP)",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Das Low-Energy-Charged-Particles-Instrument, kurz LECP genannt, arbeitet direkt neben dem Cosmic Ray System und teilt sich in zwei getrennte Sensoren auf. Das Low Energy Particle Teleskop und der Low Energy Magnetospheric Recorder beobachten die Teilchenströme. Zusammen mit den hochenergetischen Messungen entsteht ein vollständiges Bild des Sonnenwindes und der unsichtbaren Strahlung, während die Sonden ihren stillen Weg in die Dunkelheit fortsetzen.",
+     "visual_query": [
+      "Voyager spacecraft instruments closeup",
+      "deep space particle detectors illustration"
+     ],
+     "on_screen": "LECP und CRS",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    }
+   ]
+  },
+  {
+   "title": "Blick durch die Kameras",
+   "scenes": [
+    {
+     "narration": "Das optische System der Sonden, das Imaging Science System, verbindet zwei unterschiedliche Kameras. Eine Schmalwinkel-Telekamera und eine Weitwinkelkamera arbeiten im sichtbaren und ultravioletten Licht, um die fernen Welten einzufangen.",
+     "visual_query": [
+      "Voyager camera system space probe",
+      "Imaging Science System spacecraft hardware"
+     ],
+     "on_screen": "Imaging Science System",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Belichtungszeiten der optischen Instrumente reichen von wenigen tausendstel Sekunden bis hin zu einundsechzig Sekunden. Jede Aufnahme erfordert dabei eine präzise Abstimmung im dunklen Raum.",
+     "visual_query": [
+      "Voyager telephoto camera diagram",
+      "spacecraft camera optical lens"
+     ],
+     "on_screen": "Belichtungszeiten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Um die identischen Bildsensoren vollständig auszulesen, benötigt die Elektronik mindestens achtundvierzig Sekunden. Für ein schnelleres Auslesen einzelner Bildbereiche kann dieser Vorgang auch auf einen Bruchteil reduziert werden.",
+     "visual_query": [
+      "vidicon tube sensor electronics",
+      "spacecraft data processing unit"
+     ],
+     "on_screen": "Auslesegeschwindigkeit",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Hinter dem Schmalwinkel-Teleobjektiv und der Weitwinkelkamera steht ein Sensor, der beiden Kameras gemeinsam ist. Beide arbeiten mit identischen Bildsensoren, die mit 800 mal 800 Bildpunkten ein Bild festhalten.",
+     "visual_query": [
+      "Voyager Kamera Nahaufnahme",
+      "Weitwinkelkamera Raumsonde Linsen",
+      "Bildsensor Raumfahrt"
+     ],
+     "on_screen": "ISS: NAC und WAC mit identischem",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Telekamera blickt durch ein Cassegrain-Teleskop mit einer Öffnung von 176,5 Millimetern und einer Brennweite von 1500 Millimetern. Ihre Optik lässt 60 Prozent des Lichts hindurch, und sie erfasst Wellenlängen von 280 bis 640 Nanometern, vom ultravioletten UV-B bis ins Rot.",
+     "visual_query": [
+      "Cassegrain Teleskop Spiegel",
+      "Teleskop im Weltraum Nahaufnahme",
+      "Sternenhimmel dunkel Ferne"
+     ],
+     "on_screen": "Telekamera: Öffnung 176,5 mm, Brennweite 1500",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Weitwinkelkamera arbeitet mit einem Petzval-Linsenteleskop und einer Brennweite von 202 Millimetern. Sechs strahlungsgeschützte Linsen bilden das Bild, und eine von ihnen dient zugleich dem Schutz vor Staub.",
+     "visual_query": [
+      "Linsensystem Nahaufnahme Glas",
+      "Optik Linsen Licht gebrochen",
+      "Kamera Objektiv dunkler Hintergrund"
+     ],
+     "on_screen": "WAC: Petzval-Linsenteleskop, Brennweite 202 mm, sechs",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Beide Kameras können ihre Bilder über einen weiten Zeitraum belichten. Die kürzeste Belichtung dauert etwa fünf tausendstel Sekunden, die längste einundsechzig Sekunden.",
+     "visual_query": [
+      "Langzeitbelichtung Sterne Spuren",
+      "Lichtstrahl dunkler Raum",
+      "Uhr Sekundenzeiger Nahaufnahme"
+     ],
+     "on_screen": "Belichtungszeit: 0,005 bis 61 Sekunden",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Das Auslesen der Bildsensoren braucht Zeit. Mindestens achtundvierzig Sekunden vergehen, bis ein Sensor vollständig ausgelesen ist. Für ein schnelleres Auslesen lassen sich auch nur zehn Prozent der Bildpunkte erfassen, und die Helligkeitswerte werden mit acht Bit festgehalten.",
+     "visual_query": [
+      "Digitaler Bildsensor Raster",
+      "Pixel Muster leuchtend",
+      "Sanftes Licht auf dunklem Hintergrund"
+     ],
+     "on_screen": "Auslesen: mind. 48 s, Schnellmodus mit",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    }
+   ]
+  },
+  {
+   "title": "Wärme sichtbar machen",
+   "scenes": [
+    {
+     "narration": "Die Voyager-Sonden tragen ein Instrument, das die Wärme der Welten gleichsam sichtbar macht. Es heißt Infrared Interferometer Spectrometer, kurz IRIS, und es blickt nicht mit gewöhnlichem Licht, sondern mit Infrarot auf die Planeten und ihre Monde.",
+     "visual_query": [
+      "Voyager spacecraft infrared instrument",
+      "Voyager spacecraft diagram instruments"
+     ],
+     "on_screen": "IRIS, Infrarot-Spektrometer",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Mit seiner Hilfe lässt sich die Temperatur eines Planeten bestimmen und der Aufbau seiner Atmosphäre erkennen, Schicht für Schicht. Das Instrument ist ein Cassegrain-Teleskop mit einem Durchmesser von fünfzig Zentimetern und einem Gesichtsfeld von 0,25 Grad.",
+     "visual_query": [
+      "Cassegrain telescope diagram",
+      "Voyager spacecraft optical instrument"
+     ],
+     "on_screen": "Cassegrain-Teleskop, 50 cm",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Zwei Sensoren sind an dieses Teleskop angeschlossen. Das eine ist ein Interferometer und Spektrometer, das Infrarotstrahlung im Bereich von 2,5 bis 50 Mikrometern aufnimmt. Das andere ist ein Radiometer, das die Wärme beobachteter Objekte misst.",
+     "visual_query": [
+      "infrared spectrometer laboratory",
+      "thermal radiometer instrument"
+     ],
+     "on_screen": "Interferometer und Radiometer",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Als Maßstab dient eine Neon-Strahlungsquelle, die Licht von genau 585,2448 Nanometern aussendet. Dieser feste Bezugspunkt erlaubt es, die Messwerte verlässlich einzuordnen, so wie ein stiller Anker in einem weiten Meer.",
+     "visual_query": [
+      "neon discharge lamp glowing",
+      "spectrum emission lines"
+     ],
+     "on_screen": "Neon-Referenz, 585,2448 nm",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Besonders wichtig war die Frage nach dem Verhältnis von Wasserstoff zu Helium auf Jupiter und Saturn. Das IRIS sollte diese Zusammensetzung messen und so etwas über das innere Leben dieser großen Gasplaneten verraten.",
+     "visual_query": [
+      "Jupiter planet Voyager image",
+      "Saturn planet Voyager image"
+     ],
+     "on_screen": "Wasserstoff-Helium-Verhältnis",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Das Instrument arbeitet eng mit den beiden Kameras des Imaging Science Systems zusammen. Wird eine Aufnahme von 48 Sekunden bei einfacher Auslesegeschwindigkeit gemacht, liefert das IRIS dabei sechs Messwerte, die sich ergänzen.",
+     "visual_query": [
+      "Voyager imaging science system camera",
+      "Voyager spacecraft cameras"
+     ],
+     "on_screen": "Synchronisiert mit den Kameras",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "So entstand ein stilles Zusammenspiel von Sehen und Fühlen, von hellem Bild und verborgener Wärme. Auf diese Weise wurde den fernen Welten ein Stück ihres Atems entlockt, Messung um Messung, über die Jahre der Reise.",
+     "visual_query": [
+      "Voyager spacecraft in space illustration",
+      "Earth from distant space"
+     ],
+     "on_screen": "Wärme über große Distanz",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    }
+   ]
+  },
+  {
+   "title": "Der Start im Spätsommer",
+   "scenes": [
+    {
+     "narration": "Am 20. August 1977 hob Voyager 2 vom Startkomplex 41 auf Cape Canaveral ab, an Bord einer Titan-IIIE-Centaur-Rakete. Der Himmel über Florida war warm, und die Sonde begann ihre lange Reise hinaus in das äußere Sonnensystem.",
+     "visual_query": [
+      "Titan IIIE Centaur rocket launch Cape Canaveral",
+      "Launch Complex 41 Cape Canaveral 1977",
+      "Voyager 2 launch 1977"
+     ],
+     "on_screen": "Voyager 2, 20. August 1977",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Sechzehn Tage später, am 5. September 1977, folgte ihre Schwestersonde Voyager 1 vom selben Startkomplex. Sie flog auf einer etwas anderen Bahn, denn sie besaß eine leicht höhere Startgeschwindigkeit.",
+     "visual_query": [
+      "Voyager 1 spacecraft launch 1977",
+      "Titan IIIE Centaur rocket Cape Canaveral",
+      "Launch Complex 41 rocket"
+     ],
+     "on_screen": "Voyager 1, 5. September 1977",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Die Geschwindigkeit beim Start betrug bei Voyager 1 15,0 Kilometer pro Sekunde, bei Voyager 2 14,5 Kilometer pro Sekunde. Dieser kleine Unterschied genügte, dass die schnellere Sonde ihre Schwester am 15. Dezember in einer Entfernung von 1,75 Astronomischen Einheiten von der Sonne überholte.",
+     "visual_query": [
+      "Voyager spacecraft trajectory diagram",
+      "Sun and outer planets orbit illustration 1977",
+      "Voyager probe model in orbit"
+     ],
+     "on_screen": "Startgeschwindigkeit 14,5 und 15,0 km/s",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Die Reise der beiden Sonden begann also an einem warmen Tag im Spätsommer, und sie führte sie beide hinaus in die Weite. Voyager 2 war der Anfang, und Voyager 1 folgte ihr, wie ein Schatten, der langsam nachzieht.",
+     "visual_query": [
+      "Voyager Raumsonde Start Cape Canaveral",
+      "Titan-IIIE-Centaur-Rakete Startkomplex 41",
+      "Nachthimmel über Florida"
+     ],
+     "on_screen": "Startkomplex 41, Cape Canaveral",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Sonden wurden nicht in einem Zug gebaut, sondern als Nachfolger eines Projekts, das aus Kostengründen gestrichen worden war. Ihre Konstrukteure übernahmen viele der neuen Technologien, in der Hoffnung, dass die Mission lange genug dauern würde, um sie zu nutzen. Im Mitte des Jahres 1975 begann der Bau.",
+     "visual_query": [
+      "Ingenieure bauen Raumsonde Werkstatt",
+      "Voyager Sonde Aluminiumzelle Detail",
+      "Werkbank mit Präzisionsinstrumenten"
+     ],
+     "on_screen": "Bau begann Mitte 1975",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Eine Sonde wie diese wiegt rund achthundertfünfundzwanzig Kilogramm. Der größte Teil ihres Körpers ist eine ringförmige Zelle aus Aluminium, die im Querschnitt zehn Seiten besitzt und einen Großteil der Elektronik trägt. Darauf sitzt eine Parabolantenne mit einem Durchmesser von dreieinhalb Metern.",
+     "visual_query": [
+      "Voyager Raumsonde zehneckige Zelle Aluminium",
+      "Parabolantenne Raumsonde Graphit-Epoxid",
+      "Raumsonde vor dunklem Weltraum"
+     ],
+     "on_screen": "Gesamtmasse 825,5 kg",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Weit draußen, wo das Sonnenlicht schwach geworden ist, lieferten keine Solarzellen mehr genug Energie. Deshalb trugen die Sonden drei Batterien, die die Wärme aus dem natürlichen Zerfall von Plutonium in elektrischen Strom verwandelten. Mit der Zeit wurde ihre Leistung langsam geringer, und man musste immer wieder Geräte abschalten.",
+     "visual_query": [
+      "Radionuklidbatterie Raumsonde Ausleger",
+      "Sonne ferne Ferne Weltall Dämmerung",
+      "Raumsonde im fernen Sternenlicht"
+     ],
+     "on_screen": "Drei Radionuklidbatterien",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Verbindung zur Erde lief über die große Antenne, die genau auf unseren Planeten ausgerichtet sein musste. Über das X-Band kamen fast alle wissenschaftlichen Daten zurück, und die Sonde gab sich dabei Mühe, jede Nachricht sicher zu übertragen.",
+     "visual_query": [
+      "Parabolantenne Erde Verbindung Weltraum",
+      "Bodenstation Antenne Nacht",
+      "Signal von Raumsonde zur Erde"
+     ],
+     "on_screen": "X-Band: 2,5 bis 115,2 kBit/s",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    }
+   ]
+  },
+  {
+   "title": "Ein Überholen im Weltraum",
+   "scenes": [
+    {
+     "narration": "Im Spätsommer 1977 war es, als die beiden Sonden ihre Reise antraten. Voyager 2 hob zuerst ab, am 20. August, und Voyager 1 folgte sechzehn Tage später. Die Bahnen der beiden Sonden waren nicht gleich.",
+     "visual_query": [
+      "Voyager spacecraft launch Titan IIIE Centaur rocket",
+      "Cape Canaveral launch complex 41 1977"
+     ],
+     "on_screen": "Start 1977, Cape Canaveral",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Voyager 1 besaß eine etwas höhere Startgeschwindigkeit, nämlich 15,0 Kilometer pro Sekunde statt 14,5. Dadurch bewegte sie sich schneller als ihre Schwesterkörper und holte die vorausgeeilte Sonde langsam ein.",
+     "visual_query": [
+      "Voyager spacecraft orbit diagram Sun Jupiter",
+      "Voyager 1 spacecraft illustration in space"
+     ],
+     "on_screen": "15,0 km/s gegenüber 14,5 km/s",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Am 15. Dezember 1977 kam der Moment, in dem Voyager 1 ihre Schwestersonde überholte. Das geschah in einer Entfernung von 1,75 Astronomischen Einheiten von der Sonne, also in einem Abstand, der etwa dem Anderthalbfachen der Entfernung der Erde entspricht.",
+     "visual_query": [
+      "Voyager 1 and Voyager 2 spacecraft illustration",
+      "solar system orbits Earth Sun diagram"
+     ],
+     "on_screen": "15. Dezember 1977, 1,75 AE",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Die Abstände im All sind so groß, dass selbst ein Überholen Zeit braucht. Voyager 1 zog langsam an ihrer Schwestersonde vorbei, Schritt für Schritt, über viele Monate hinweg.",
+     "visual_query": [
+      "Voyager spacecraft in deep space, soft starfield",
+      "distant view of two small spacecraft drifting apart in darkness"
+     ],
+     "on_screen": "Voyager 1 überholt Voyager 2",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Der Grund dafür lag in einer kleinen Verschiedenheit beim Start. Voyager 1 erreichte eine Startgeschwindigkeit von 15,0 Kilometern pro Sekunde, Voyager 2 kam auf 14,5 Kilometer pro Sekunde.",
+     "visual_query": [
+      "Titan-IIIE-Centaur rocket launch at dusk, distant and calm",
+      "abstract glowing trail of light fading into the night sky"
+     ],
+     "on_screen": "15,0 km/s gegenüber 14,5 km/s",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Diese halbe Kilometer pro Sekunde mag gering erscheinen. Über die weiten Strecken des Sonnensystems summierte sie sich jedoch zu einem sichtbaren Vorsprung, der Voyager 1 nach und nach an die Spitze brachte.",
+     "visual_query": [
+      "slow drifting motion through a vast dark field of stars",
+      "two faint points of light gradually separating in space"
+     ],
+     "on_screen": "Ein kleiner Unterschied, große Strecken",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Am 15. Dezember 1977 war es so weit. Voyager 1 holte ihre Schwestersonde ein und zog an ihr vorbei, in einer Entfernung von 1,75 Astronomischen Einheiten von der Sonne.",
+     "visual_query": [
+      "quiet moment in deep space, two distant probes side by side",
+      "soft blue and violet gradient of the cosmos"
+     ],
+     "on_screen": "15. Dezember 1977",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Eine Astronomische Einheit entspricht dem mittleren Abstand zwischen Erde und Sonne. Der Punkt des Überholens lag also etwa beim Anderthalbfachen dieser Strecke, in einer Gegend, die von der Sonne noch deutlich geprägt war.",
+     "visual_query": [
+      "the Sun as a warm glowing sphere in the distance with a small probe",
+      "orbit lines drawn softly around a bright central star"
+     ],
+     "on_screen": "1,75 AE von der Sonne",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    }
+   ]
+  },
+  {
+   "title": "Stille Monate im Flug",
+   "scenes": [
+    {
+     "narration": "Im Spätsommer 1977 hatte die Reise begonnen, doch danach folgte für lange Zeit eine ruhige Phase. Die Sonde flog meist im Standby-Modus, fern von allem, was sich gerade bewegte. Nur alle zwei Monate erwachte sie für eine Wissenschaftsphase von etwa zwanzig Stunden.",
+     "visual_query": [
+      "Voyager spacecraft illustration in deep space",
+      "Voyager 1 artist concept 1977"
+     ],
+     "on_screen": "Standby-Modus im Flug",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "In diesen seltenen Stunden wurde der Sternenhimmel untersucht und die Teilchenmessgeräte eingeschaltet. Danach kehrte wieder Stille ein, und die Sonde glitt weiter durch den Raum, während ihre Instrumente schliefen.",
+     "visual_query": [
+      "Voyager cosmic ray system instrument",
+      "starry sky photographed from space"
+     ],
+     "on_screen": "Alle zwei Monate, zwanzig Stunden",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Bevor es so weit war, lag eine Testphase hinter den Ingenieuren. Dreizehn Tage nach dem Start begann eine dreißigtägige Prüfung der Bordsysteme und der wissenschaftlichen Instrumente, die erfolgreich verlief.",
+     "visual_query": [
+      "Voyager spacecraft assembly testing",
+      "Voyager 1 launch Titan IIIE Centaur rocket"
+     ],
+     "on_screen": "Dreißigtägige Testphase nach dem Start",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Die Sonde war dabei vollständig funktionsfähig, und jedes Gerät hatte seinen Platz an Bord. So bereitete sich Voyager 1 auf die lange Strecke vor, die vor ihr lag, auf ihre Begegnung mit Jupiter.",
+     "visual_query": [
+      "Voyager scan platform instruments",
+      "Jupiter from space photographed by Voyager"
+     ],
+     "on_screen": "Bereit für den langen Flug",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Zwischen den seltenen Wissenschaftsphasen lag für Voyager 1 eine lange, gleichmäßige Zeit. Die Sonde glitt fast ohne Unterbrechung durch den Raum, während ihre Instrumente ruhten und nur alle zwei Monate für einige Stunden erwachten.",
+     "visual_query": [
+      "Raumsonde im dunklen Weltraum, sanft beleuchtet",
+      "Sternenfeld in tiefem Blau"
+     ],
+     "on_screen": "Standby-Modus: fast ohne Unterbrechung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Die wissenschaftlichen Phasen dauerten jeweils etwa zwanzig Stunden. In dieser Zeit wurde der Sternenhimmel betrachtet und die Teilchenmessgeräte eingeschaltet, bevor sich die Sonde wieder in ihre stille Bahn zurückzog.",
+     "visual_query": [
+      "Sternenhimmel mit feinen Lichtpunkten",
+      "Detektoren eines Raumfahrzeugs als Silhouette"
+     ],
+     "on_screen": "Etwa zwanzig Stunden Wissenschaft, alle zwei",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Bereits dreizehn Tage nach dem Start begann eine Testphase von dreißig Tagen. Die Bordsysteme und die wissenschaftlichen Instrumente wurden dabei geprüft, und der Verlauf dieser Prüfung war erfolgreich.",
+     "visual_query": [
+      "Ingenieure an ruhigen Kontrollpulten in gedämpftem Licht",
+      "Bordcomputer mit leuchtenden Anzeigen"
+     ],
+     "on_screen": "Dreizehn Tage nach dem Start: dreißigtägige",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Die Prüfung zeigte, dass die Sonde vollständig funktionsfähig war und jedes Gerät seinen Platz an Bord hatte. So war Voyager 1 gut vorbereitet für den langen Weg, der noch vor ihr lag.",
+     "visual_query": [
+      "Raumsonde mit Antenne vor einem weiten Weltraum",
+      "Ruhige Silhouette eines Raumfahrzeugs im Licht der Sonne"
+     ],
+     "on_screen": "Vollständig funktionsfähig für den langen Weg",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Auf diese Weise bereitete sich die Sonde auf ihre Begegnung mit Jupiter vor. Der Weg dorthin war lang, und die stillen Monate gaben ihr Zeit, sich auf das vorzubereiten, was danach kam.",
+     "visual_query": [
+      "Jupiter als großer Planet mit sanften Wolkenbändern",
+      "Weiter Weltraum mit langsam ziehenden Sternen"
+     ],
+     "on_screen": "Der Weg zu Jupiter",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    }
+   ]
+  },
+  {
+   "title": "Die Begegnung mit Jupiter",
+   "scenes": [
+    {
+     "narration": "Im Dezember 1978 näherte sich Voyager 1 dem größten Planeten unseres Sonnensystems. Am 4. Januar 1979 begannen die Beobachtungen, rund zwei Monate vor dem eigentlichen Vorbeiflug. Der Gasriese lag nun als sanft gestreifte Scheibe vor den Kameras, Wirbel und Wolkenbänder wurden allmählich deutlicher.",
+     "visual_query": [
+      "Jupiter Voyager 1 image 1979",
+      "Jupiter cloud bands close-up",
+      "Voyager spacecraft approaching Jupiter illustration"
+     ],
+     "on_screen": "Beobachtungsbeginn, 4. Januar 1979",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Am 4. März 1979 begann die Hauptphase der Untersuchung. Die Sonde war nur noch einen Tag vom Jupiter entfernt. Neben dem Planeten selbst rückten nun auch seine Monde und die Ringe in den Blick, die man bis dahin nur erahnt hatte.",
+     "visual_query": [
+      "Jupiter moons Io Europa Ganymede Callisto",
+      "Jupiter ring system Voyager",
+      "Jupiter Great Red Spot 1979"
+     ],
+     "on_screen": "Hauptphase am 4. März 1979",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Am 5. März näherte sich die Sonde dem Mond Io bis auf 18.460 Kilometer. Noch am selben Tag folgten Ganymed in 112.030 Kilometern Abstand und Europa in 732.270 Kilometern. Der Mond Kallisto wurde am folgenden Tag auf 123.950 Kilometer untersucht.",
+     "visual_query": [
+      "Io volcano Voyager image",
+      "Ganymede surface Voyager",
+      "Europa ice surface close-up"
+     ],
+     "on_screen": "Io, Ganymed, Europa, Kallisto",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Die vier großen Monde des Jupiters passierte die Sonde in nur 30 Stunden. In dieser Zeit wurden insgesamt 17.477 Bilder zur Erde übertragen, mit der maximalen Datenrate von 115,2 Kilobit pro Sekunde. Jede dieser Aufnahmen war ein kleines Fenster in eine fremde Welt.",
+     "visual_query": [
+      "Galilean moons Jupiter composite",
+      "deep space antenna Deep Space Network",
+      "Jupiter and its four large moons"
+     ],
+     "on_screen": "17.477 Bilder in 30 Stunden",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Bei diesem Durchflug entdeckte Voyager 1 zwei bis dahin unbekannte Monde, Metis und Thebe. Außerdem bestätigte sie den schwachen Planetenring um Jupiter, dessen Existenz nach der Pioneer-11-Mission bereits vermutet worden war. Der Ring war so zart, dass man ihn zuvor kaum erfassen konnte.",
+     "visual_query": [
+      "Jupiter faint ring diagram",
+      "Metis Thebe Jupiter moons",
+      "Pioneer 11 spacecraft drawing"
+     ],
+     "on_screen": "Metis, Thebe und der Jupiterring",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Auf Io entdeckte die Sonde neun aktive Vulkane. Wie Feuerstellen in einer stillen Landschaft leuchteten sie über der Oberfläche des Mondes. Diese Entdeckung zeigte, wie lebendig dieser kleine Körper im Schatten des großen Planeten war.",
+     "visual_query": [
+      "Io active volcano eruption Voyager",
+      "Io surface sulfur colors",
+      "Jupiter moon Io close-up"
+     ],
+     "on_screen": "Neun aktive Vulkane auf Io",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Nach dem Vorbeiflug blickte man zurück auf den Planeten. Auf seiner Nachtseite zeigten sich Blitze, und das schon aus Millionen Kilometern Entfernung. Sie deuteten auf gewaltige Gewitter in der Atmosphäre des Jupiters hin, die in dieser stillen Weite leise weiterwirken.",
+     "visual_query": [
+      "Jupiter night side lightning",
+      "Jupiter atmosphere storms image",
+      "Jupiter dark side glow"
+     ],
+     "on_screen": "Blitze auf der Nachtseite",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Voyager 1 wurde durch die Anziehung des Planeten auf etwa 16 Kilometer pro Sekunde beschleunigt. Dafür mussten fünf Kilogramm Hydrazin für kleine Kurskorrekturen eingesetzt werden. So nutzte die Sonde die Schwerkraft des Riesen, um ihren Weg weiter hinaus zu lenken.",
+     "visual_query": [
+      "Gravity assist spacecraft diagram",
+      "Hydrazin thruster spacecraft",
+      "Voyager trajectory Jupiter diagram"
+     ],
+     "on_screen": "Schwerkraft als Schwung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    }
+   ]
+  },
+  {
+   "title": "Io und seine Vulkane",
+   "scenes": [
+    {
+     "narration": "Im Frühjahr 1979 näherte sich Voyager 1 dem Jupiter, und am 5. März zog sie in einer Entfernung von bis zu 18.460 Kilometern am Mond Io vorbei. Ein kleiner, glühender Körper, der in den Bildern der Sonde langsam Gestalt annahm.",
+     "visual_query": [
+      "Voyager Io flyby 1979 image",
+      "Jupiter moon Io surface photograph"
+     ],
+     "on_screen": "Io, 5. März 1979",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Auf der Oberfläche des Mondes entdeckte die Sonde neun aktive Vulkane. Es war eine stille Überraschung, denn bis dahin hatte niemand damit gerechnet, dass ein so kleiner Himmelskörper noch so lebendig ist.",
+     "visual_query": [
+      "Io volcano eruption Voyager 1 image",
+      "Io active volcano plume photograph"
+     ],
+     "on_screen": "Neun aktive Vulkane",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Die Kameras hielten Schwefelfarben und feine Schwaden fest, während die Sonde mit hoher Geschwindigkeit über die Landschaft hinwegzog. Jede Aufnahme erzählte von einer Welt, die im ständigen Wandel war.",
+     "visual_query": [
+      "Io sulfur surface color Voyager mosaic",
+      "Voyager 1 camera Imaging Science System"
+     ],
+     "on_screen": "Voyager 1 Kameras",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Am 5. März 1979 flog die Sonde in ihrer größten Annäherung auf bis zu 18.460 Kilometer an Io heran. Während die Bilder langsam Gestalt annahmen, wurde die Oberfläche dieses Mondes Stück für Stück sichtbar.",
+     "visual_query": [
+      "Jupiter und sein Mond Io im Dunkel des Weltraums",
+      "Voyager-Sonde im Anflug auf den Jupiter"
+     ],
+     "on_screen": "Io, 5. März 1979, 18.460 km",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Die Sonde war in dieser Zeit mit einer Kamera ausgestattet, die im sichtbaren und ultravioletten Licht arbeitete. Ihre Bilder wurden mit einer Auflösung von 800 mal 800 Pixeln festgehalten, Zeile für Zeile über die Leitung zur Erde gesendet.",
+     "visual_query": [
+      "Kamera einer Raumsonde mit Teleobjektiv",
+      "Schwarz-weiße Bildzeilen auf einem alten Monitor"
+     ],
+     "on_screen": "Schmalwinkel-Telekamera, 800 × 800 Pixel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Schmalwinkel-Telekamera arbeitete im Spektralbereich von 280 bis 640 Nanometern, vom ultravioletten Licht bis ins Rot. Mit Orange-, Grün-, Blau- und Violettfiltern entstanden daraus Farb- und Falschfarbenaufnahmen, die den Mond in sanften Tönen zeigten.",
+     "visual_query": [
+      "Farbfilter vor einer Kameralinse",
+      "Mond Io in warmen Gelb- und Orangetönen"
+     ],
+     "on_screen": "280 bis 640 nm, Farb- und",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Das Gelände von Io wurde nicht in einem einzigen Blick erfasst. Die Sonde zog mit hoher Geschwindigkeit über die Landschaft hinweg, und die Kameras hielten jeden Abschnitt fest, bevor er wieder im Dunkel verschwand.",
+     "visual_query": [
+      "Schwefelgelbe Landschaft eines kleinen Mondes aus der Vogelperspektive",
+      "Ein Raumschiff zieht in der Ferne an einem Planeten vorbei"
+     ],
+     "on_screen": "Hohe Geschwindigkeit, Vorbeiflug",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Im Jupitersystem arbeitete die Sonde über etwa zwei Monate, bevor sie die großen Monde einer nach dem anderen erreichte. Die Passage an Io war dabei nur einer von mehreren stillen Momenten, die in die Geschichte dieser Reise eingingen.",
+     "visual_query": [
+      "Die vier großen Monde des Jupiter im Vergleich",
+      "Sternenhimmel über einem gasförmigen Riesenplaneten"
+     ],
+     "on_screen": "Jupitersystem, vier große Monde",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    }
+   ]
+  },
+  {
+   "title": "Die Jupiter-Nachbarn",
+   "scenes": [
+    {
+     "narration": "Nach der Begegnung mit Io richtete sich die Aufmerksamkeit der Voyager-Sonde auf die übrigen großen Monde des Jupiters. Ganymed, Europa und Kallisto zogen in kurzer Folge am Fenster der Kameras vorüber, jeder mit einer eigenen Oberfläche und einer eigenen Geschichte.",
+     "visual_query": [
+      "Ganymed Jupiter Mond Oberfläche",
+      "Europa Jupiter Mond Eis",
+      "Kallisto Jupiter Mond Krater"
+     ],
+     "on_screen": "Ganymed, Europa und Kallisto",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Am 5. März 1979 näherte sich die Sonde zunächst Ganymed auf eine Distanz von 112.030 Kilometern. Noch am selben Tag folgte Europa in 732.270 Kilometern Entfernung. Die Abstände wirken riesig, und doch lagen sie innerhalb der Reichweite der Instrumente.",
+     "visual_query": [
+      "Voyager 1 Jupiter Vorbeiflug 1979",
+      "Ganymed Nahaufnahme Voyager"
+     ],
+     "on_screen": "5. März 1979, Jupiter-System",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Am folgenden Tag näherte sich Voyager 1 schließlich Kallisto, dem letzten der vier großen Monde, bis auf 123.950 Kilometer. So durchquerte die Sonde die vier großen Monde des Jupiters in nur 30 Stunden, ein dichtes Programm für einen einzigen Flug.",
+     "visual_query": [
+      "Kallisto Oberfläche Nahaufnahme",
+      "Jupiter Monde Umlaufbahnen Skizze"
+     ],
+     "on_screen": "Nur 30 Stunden",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Insgesamt wurden während der Untersuchung des Jupitersystems 17.477 Bilder mit einer maximalen Datenrate von 115,2 Kilobit pro Sekunde zur Erde übertragen. Jede dieser Aufnahmen trug ein Stück zu dem Bild bei, das wir heute von diesen fernen Welten haben.",
+     "visual_query": [
+      "Voyager Bildübertragung Deep Space Network",
+      "Antenne Deep Space Network Parabolantenne"
+     ],
+     "on_screen": "17.477 übertragene Bilder",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Auch Voyager 2 kam im Jupitersystem an und setzte die Beobachtungen fort, sodass der Planet über knapp sieben Monate hinweg betrachtet wurde. Die Schwestersonde erkundete einige Monde von einer Seite, die ihrer Vorgängerin verborgen geblieben war.",
+     "visual_query": [
+      "Voyager 2 Jupiter 1979",
+      "Jupiter Mond Amalthea"
+     ],
+     "on_screen": "Knapp sieben Monate Beobachtung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Auf seiner Reise zu Europa und Kallisto zog Voyager 1 an einem Mond vorbei, dessen Oberfläche von dichten Eisschichten bedeckt ist. Die Kameras hielten fest, wie das Licht des fernen Jupiters über diese stillen Welten gleitet.",
+     "visual_query": [
+      "Europa Mond Oberfläche Eis Jupiter",
+      "Voyager Kamera Jupiter Monde Nahaufnahme"
+     ],
+     "on_screen": "Europa",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Jede der 17.477 übertragenen Aufnahmen wanderte durch den leeren Raum zur Erde, Bild für Bild, mit einer Datenrate von 115,2 Kilobit pro Sekunde. Es war ein langsames, geduldiges Gespräch über eine Entfernung, die man kaum begreifen kann.",
+     "visual_query": [
+      "Erde Empfangsstation Antenne Nacht",
+      "Sternenhimmel Weltraum ruhig Übertragung"
+     ],
+     "on_screen": "17.477 Bilder",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    }
+   ]
+  },
+  {
+   "title": "Voyager 2 übernimmt",
+   "scenes": [
+    {
+     "narration": "Am 25. April 1979 erreichte Voyager 2 das Jupitersystem. Sie löste ihre Schwestersonde bei der Erkundung des Planeten beinahe nahtlos ab, als hätte jemand den Staffelstab übergeben.",
+     "visual_query": [
+      "Voyager 2 spacecraft illustration",
+      "Jupiter Great Red Spot Voyager image 1979"
+     ],
+     "on_screen": "Voyager 2 · 25. April 1979",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Ihre Flugbahn war so gewählt, dass sie einige Monde von einer Seite betrachten konnte, die Voyager 1 verborgen geblieben war. So ergänzten sich die beiden Sonden wie zwei Blicke auf dasselbe Bild.",
+     "visual_query": [
+      "Jupiter moons Amalthea Io Europa Callisto Ganymede",
+      "Jupiter system diagram"
+     ],
+     "on_screen": "Andere Seiten der Monde",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Neben den bereits bekannten Monden wurden auch die Ringe und die Nachtseite des Planeten genauer betrachtet. Die Beobachtungen, die Voyager 1 begonnen hatte, konnten so weitergeführt werden.",
+     "visual_query": [
+      "Jupiter ring system Voyager",
+      "Jupiter night side image"
+     ],
+     "on_screen": "Ringe und Nachtseite",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Mit Hilfe der Antennen des Deep Space Networks blieb die Verbindung während der Phase nahe am Planeten durchgehend bestehen. So konnten Bilder mit hoher Datenrate zur Erde gelangen.",
+     "visual_query": [
+      "Deep Space Network 64-meter antenna Goldstone",
+      "radio dish antenna at dusk"
+     ],
+     "on_screen": "Deep Space Network",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Insgesamt wurde Jupiter über einen Zeitraum von knapp sieben Monaten beobachtet. Dieses lange Beobachten brachte viele neue wissenschaftliche Erkenntnisse, die sich aus beiden Sonden zusammensetzten.",
+     "visual_query": [
+      "Jupiter Voyager composite photograph",
+      "Voyager mission timeline chart"
+     ],
+     "on_screen": "Knapp sieben Monate Beobachtung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Am 9. Juli kam Voyager 2 dem Planeten am nächsten, in einer Entfernung von rund 570.000 Kilometern. Danach verließ sie das System am 5. August und setzte ihren Weg in Richtung Saturn fort.",
+     "visual_query": [
+      "Jupiter close approach spacecraft trajectory",
+      "Jupiter cloud bands detail"
+     ],
+     "on_screen": "9. Juli, rund 570.000 km",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Die Sonde näherte sich dem Planeten auf einer Bahn, die ihr erlaubte, einige Monde von einer Seite zu betrachten, die ihrer Schwester verborgen geblieben war. Amalthea, Io, Europa, Kallisto und Ganymed standen dabei alle noch vor der eigentlichen Passage des Planeten im Blick.",
+     "visual_query": [
+      "Jupiter und seine großen Monde im dunklen Weltraum",
+      "sanfte Bahn einer Raumsonde zwischen Monden"
+     ],
+     "on_screen": "Voyager 2 · Jupitersystem",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Auch Messungen mit dem Instrument PPS waren möglich, das bei Voyager 1 ausgefallen war. So fügte die zweite Sonde dem Bild eine Facette hinzu, die der ersten gefehlt hatte.",
+     "visual_query": [
+      "ruhige Nahaufnahme einer Raumsonde mit Instrumenten",
+      "Jupiter in warmen Farben aus der Ferne"
+     ],
+     "on_screen": "Ein Instrument, das wieder gelang",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Während der zweitägigen Primärphase in der Nähe der Monde und des Planeten stand der Sonde durchgehend die 64-Meter-Antenne des Deep Space Networks zur Seite. So konnte die Datenrate von 115 Kilobit pro Sekunde erreicht werden, und die Bilder fanden ihren Weg langsam zur Erde.",
+     "visual_query": [
+      "große Parabolantenne unter einem weiten Sternenhimmel",
+      "leuchtende Datenströme zwischen Erde und Weltraum"
+     ],
+     "on_screen": "Deep Space Network · 64-m-Antenne",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    }
+   ]
+  },
+  {
+   "title": "Der Weg zu Saturn",
+   "scenes": [
+    {
+     "narration": "Im Jahr 1979 näherte sich Voyager 2 dem Jupiter, und ihre Flugbahn war so gewählt, dass sie den Planeten nicht nur überflog, sondern ihn als Schleuse nutzte. Am 9. Juli kam die Sonde dem Riesen am nächsten, auf rund 570.000 Kilometer.",
+     "visual_query": [
+      "Voyager 2 spacecraft illustration",
+      "Jupiter Voyager flyby 1979 image"
+     ],
+     "on_screen": "Jupiter, 9. Juli 1979",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Dieses Manöver, ein sogenanntes Swing-by, beschleunigte die Sonde auf etwa 16 Kilometer pro Sekunde. Wie ein Ball, der von einer Wand zurückprallt, gewann sie dabei an Tempo und schwenkte auf den Kurs zu Saturn ein.",
+     "visual_query": [
+      "gravity assist trajectory diagram",
+      "Voyager trajectory Jupiter Saturn map"
+     ],
+     "on_screen": "Swing-by, 16 km/s",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Als Voyager 2 das Jupitersystem am 5. August verließ, hatte sie bereits 13.350 Bilder zur Erde gesendet. Der Abstand zum Planeten betrug beim Passieren 643.000 Kilometer, und der Weg zum Saturn lag nun offen vor ihr.",
+     "visual_query": [
+      "Jupiter Great Red Spot Voyager 2 photo",
+      "Voyager 2 image archive"
+     ],
+     "on_screen": "5. August 1979, 13.350 Bilder",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Der Kurs zum Saturn war in der Planung eng mit der Schwestersonde verbunden. Voyager 1 hatte die Ringe nicht aus einer günstigen Bahn untersuchen können, weshalb die Flugbahn von Voyager 2 eigens umprogrammiert wurde.",
+     "visual_query": [
+      "Saturn rings Voyager image 1980",
+      "Voyager 1 Saturn flyby 1980"
+     ],
+     "on_screen": "Umprogrammierte Flugbahn",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Voyager 2 erreichte das Saturnsystem im August 1981, und dort konnte sie die Ringe aus einer besseren Position betrachten. Die Flugbahn sollte die Sonde über den Südpol des Planeten führen, bevor sie ihre endgültige Bahn einnahm.",
+     "visual_query": [
+      "Saturn south pole image",
+      "Saturn ring system close view"
+     ],
+     "on_screen": "Saturn, Ringe aus besserer Bahn",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Am 9. Juli kam Voyager 2 dem Jupiter auf rund 570.000 Kilometer nahe. Das Swing-by-Manöver gab der Sonde einen Schub, und sie glitt mit etwa 16 Kilometern pro Sekunde weiter, als hätte der Riese sie sanft in eine neue Richtung gelenkt.",
+     "visual_query": [
+      "Jupiter im Halbschatten, Sonde im Vorbeiflug",
+      "sanfte Bewegung eines Raumschiffs im tiefen Weltraum"
+     ],
+     "on_screen": "9. Juli 1979 · rund 570.000",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Als die Sonde das Jupitersystem am 5. August verließ, hatte sie bereits 13.350 Bilder zur Erde gesendet. Der Planet lag nun 643.000 Kilometer hinter ihr, und vor ihr öffnete sich der Weg zum Saturn.",
+     "visual_query": [
+      "Bildfolge aus dem Jupitersystem, die langsam verblasst",
+      "dunkler Weltraum mit fernem Planetenlicht"
+     ],
+     "on_screen": "5. August 1979 · 13.350 Bilder",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    }
+   ]
+  },
+  {
+   "title": "Ein Ring aus vielen Ringen",
+   "scenes": [
+    {
+     "narration": "Lange bevor die Sonde den Saturn erreichte, hatte man schon eine Ahnung von seinen Ringen. Doch erst Voyager 1 zeigte, dass dieser Ring keine geschlossene Scheibe ist. Er besteht aus vielen einzelnen Ringen, die sich wie die Rillen einer großen Schallplatte um den Planeten legen.",
+     "visual_query": [
+      "Saturn rings Voyager 1 image 1980",
+      "Saturn planet rings close-up photograph"
+     ],
+     "on_screen": "Saturn: viele einzelne Ringe",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Der Planetenring sei nicht homogen, so hielt man es fest. Die Entdeckung wirkte fast wie ein leiser Hinweis, dass die Natur in diesem Gebiet mit feinen Abstufungen arbeitet, und sie veränderte den Blick auf das gesamte Ringsystem.",
+     "visual_query": [
+      "Saturn ring structure diagram",
+      "Saturn rings gaps photograph Voyager"
+     ],
+     "on_screen": "Ringe nicht homogen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Am Rand dieser Ringe entdeckte die Sonde zahlreiche kleine Monde, die nur wenige Kilometer messen. Sie wirkten wie stille Begleiter, die in den Zwischenräumen ihre Bahnen ziehen und das Bild des Saturnsystems noch vielfältiger machten.",
+     "visual_query": [
+      "Saturn small moons ring edge image",
+      "Saturn ring moon Voyager photograph"
+     ],
+     "on_screen": "Kleine Monde am Ringrand",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Auch an den Lagrange-Punkten einiger Monde fanden sich weitere Begleiter. Man kannte solche Erscheinungen bereits von den Planeten, bei Monden war es jedoch eine Neuheit. So zeigte sich, dass selbst die kleinsten Gebilde im Saturnsystem ihre eigene Ordnung besitzen.",
+     "visual_query": [
+      "Lagrange points diagram moons",
+      "Saturn moons orbit illustration"
+     ],
+     "on_screen": "Begleiter an Lagrange-Punkten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Da die Flugbahn von Voyager 1 für eine genauere Untersuchung der Ringe nicht günstig war, wurde die Route der folgenden Sonde Voyager 2 neu geplant. Man wollte die Ringe aus einer besseren Position betrachten, und so wurde die Reise der Schwestersonde auf diesen Blick hin ausgerichtet.",
+     "visual_query": [
+      "Voyager 2 spacecraft model",
+      "Saturn orbit trajectory diagram"
+     ],
+     "on_screen": "Neue Flugbahn für Voyager 2",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Die Erkenntnis, dass der Saturnring kein einfacher Ring ist, wurde durch Voyager 1 Schritt für Schritt sichtbar. Die Sonde zeigte, dass sich das Ringsystem aus vielen einzelnen Ringen zusammensetzt, die in feinen Abständen um den Planeten laufen. Man hielt fest, dass der Ring nicht homogen ist.",
+     "visual_query": [
+      "Saturn rings close-up, fine structure of ice particles",
+      "Saturn planet with its ring system in soft light"
+     ],
+     "on_screen": "Saturn und sein Ringsystem",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Am Rand der Ringe entdeckte die Sonde zahlreiche kleine Monde, die nur wenige Kilometer messen. Auch an den Lagrange-Punkten einiger Monde fanden sich weitere Begleiter. Bei Planeten kannte man solche Erscheinungen bereits, bei Monden war es eine Neuheit.",
+     "visual_query": [
+      "small moon orbiting near Saturn's rings, dark sky",
+      "tiny icy moon drifting beside a planetary ring"
+     ],
+     "on_screen": "Kleine Monde am Ringrand",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    }
+   ]
+  },
+  {
+   "title": "Titan im Nebel",
+   "scenes": [
+    {
+     "narration": "Im November des Jahres 1980 näherte sich Voyager 1 dem Saturn-Mond Titan. Schon von weitem zeigte sich ein Mond, der von einer dichten, gleichmäßigen Hülle umgeben war, einem Dunst, der seine Oberfläche verbarg.",
+     "visual_query": [
+      "Voyager 1 Titan flyby 1980 illustration",
+      "Titan atmosphere Voyager image",
+      "Saturn moon Titan orange haze"
+     ],
+     "on_screen": "Voyager 1, Titan, November 1980",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Den größten Teil der Luft Titans macht Stickstoff aus. Daneben fanden sich Spuren von Methan, Ethen und anderen Kohlenwasserstoffen, eine Mischung, die man vor der Mission nur vermutet hatte.",
+     "visual_query": [
+      "Titan nitrogen atmosphere diagram",
+      "Methan molecule model",
+      "Saturn moon Titan surface view"
+     ],
+     "on_screen": "Stickstoff, Methan, Ethen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Die Atmosphäre erschien sehr ausgedehnt und dicht, zugleich aber deutlich zu kalt für Leben, wie wir es kennen. Schon lange vor der Mission wusste man von diesem Gashülle, und manche Wissenschaftler hielten einen Treibhauseffekt für denkbar.",
+     "visual_query": [
+      "Titan thick atmosphere image",
+      "Saturn moon Titan surface view",
+      "Titan haze layers illustration"
+     ],
+     "on_screen": "Dichte Atmosphäre, sehr kalt",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Weil die Smogwolke den Mond gleichmäßig überzog, ließ sich die Oberfläche aus der Nähe nicht untersuchen. Die Instrumente richteten sich deshalb auf den Rand der Atmosphäre, um wenigstens diese genau zu erfassen.",
+     "visual_query": [
+      "Voyager 1 instruments illustration",
+      "Titan atmospheric limb photograph",
+      "Titan haze close view"
+     ],
+     "on_screen": "Blick auf den Atmosphärenrand",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Diese Beobachtung machte Titan zu einem Ziel, das noch lange nachwirkte. Die gewonnenen Erkenntnisse führten später zur Mission Cassini-Huygens, die im Jahr 1997 startete.",
+     "visual_query": [
+      "Cassini Huygens spacecraft model",
+      "Titan Huygens probe illustration",
+      "Saturn Cassini orbit image"
+     ],
+     "on_screen": "Cassini-Huygens, 1997",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Die Atmosphäre des Titan ist so ausgedehnt, dass sie den ganzen Mond wie eine sanfte Decke umhüllt. Unter ihr liegt eine Welt, die lange verborgen blieb. Doch schon die Spuren in der Luft erzählten von einer Chemie, die sich deutlich von der unserer Erde unterscheidet.",
+     "visual_query": [
+      "Titan Atmosphäre Dunst Saturn-Mond",
+      "Voyager Aufnahme Saturn-Mond orange Hülle"
+     ],
+     "on_screen": "Titan – Atmosphäre aus Stickstoff",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Die Instrumente der Sonde richteten sich deshalb auf den Rand dieser Hülle. Dort ließ sich wenigstens die Luft genau betrachten, Schicht für Schicht, als ob man ein fernes Gewebe Faden für Faden prüft.",
+     "visual_query": [
+      "Saturn Ringe Infrarot Spektrometer Messung",
+      "Raumsonde Instrument Scanplattform Weltraum"
+     ],
+     "on_screen": "Blick auf den Atmosphärenrand",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Sonde nutzte dafür ihr Infrarot-Instrument IRIS, das die Wärme aussendende Gasschichten misst. Ergänzt wurde es durch das UVS-Instrument, das den Rand der Hülle im ultravioletten Licht betrachtete.",
+     "visual_query": [
+      "Infrarot Wärmestrahlung Gashülle Mond",
+      "ultraviolettes Licht Atmosphäre Nachthimmel"
+     ],
+     "on_screen": "IRIS und UVS auf den Atmosphärenrand",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Man hatte die Methan-Atmosphäre des Titan schon vor der Mission gekannt. Dass sich aus dieser Mischung später ein eigenes Forschungsziel entwickeln würde, ahnte damals kaum jemand, und doch sollte diese stille Hülle viele Fragen bewahren.",
+     "visual_query": [
+      "Saturn Mond Titan Nacht Panorama",
+      "Blaue und orange Schichten Planetenatmosphäre"
+     ],
+     "on_screen": "Methan – eine Spur im Dunst",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    }
+   ]
+  },
+  {
+   "title": "Windige Riesen",
+   "scenes": [
+    {
+     "narration": "Windige Riesen. So nennt man die Welt des Saturns, in der Stürme über den Planeten ziehen, die weit schneller sind als alles, was wir von der Erde kennen.",
+     "visual_query": [
+      "Saturn planet cloud bands Voyager 2 image",
+      "Saturn equatorial clouds close-up"
+     ],
+     "on_screen": "Saturn, Voyager 2, 1981",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Voyager 2 maß in der Nähe des Äquators Windgeschwindigkeiten von bis zu 500 Metern pro Sekunde. Der Wind weht dort überwiegend nach Osten, und je weiter man sich vom Äquator entfernt, desto langsamer wird er.",
+     "visual_query": [
+      "Saturn atmosphere jet stream diagram",
+      "Saturn equator clouds Voyager image"
+     ],
+     "on_screen": "Bis zu 500 m/s",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Ab etwa 35 Grad nördlicher oder südlicher Breite dreht sich die Richtung des Windes um, und er weht dann nach Westen. Ein stilles Wechselspiel zweier Strömungen, das die Sonde sorgfältig vermessen hat.",
+     "visual_query": [
+      "Saturn polar latitude cloud bands",
+      "Saturn northern hemisphere clouds"
+     ],
+     "on_screen": "Richtungswechsel ab 35 Grad",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Besonders bemerkenswert war die große Symmetrie der Windverhältnisse zwischen dem nördlichen und dem südlichen Teil des Planeten. Einige Wissenschaftler sahen darin einen Hinweis darauf, dass Strömungen auch durch das Innere des Planeten fließen könnten.",
+     "visual_query": [
+      "Saturn north south hemisphere comparison",
+      "Saturn globe clouds view"
+     ],
+     "on_screen": "Symmetrie zwischen Nord und Süd",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Die Winde auf dem Saturn gehören zu den schnellsten, die wir kennen. Doch der Planet hält noch andere Bilder bereit, die sich nur langsam entfalten lassen. Voyager 2 nahm den Saturn in seiner ganzen Ausdehnung wahr, als die Sonde ihren Weg durch sein Sonnensystem fortsetzte.",
+     "visual_query": [
+      "Saturn Atmosphäre Wolkenbänder",
+      "Voyager 2 Raumsonde im Weltraum"
+     ],
+     "on_screen": "Saturn: Wolkenbänder und Atmosphäre",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "In der oberen Atmosphäre des Planeten untersuchte das Instrument RSS die Schichten, durch die die Sonde hindurchblickte. An der Oberfläche wurde eine Temperatur von 82 Kelvin gemessen, bei einem Druck von 70 Millibar. In größerer Tiefe lag die Temperatur bei 143 Kelvin, bei einem Druck von 1200 Millibar.",
+     "visual_query": [
+      "Saturn Atmosphäre Schichten Nahaufnahme",
+      "Planetenatmosphäre Tiefe Dunst"
+     ],
+     "on_screen": "RSS: Temperatur und Druck der Atmosphäre",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Ferne Lichter zeigten sich über dem Saturn, in den Polarregionen nördlich des 65. Breitengrades. Ähnliche Leuchterscheinungen entdeckte man auch im ultravioletten Bereich, in den mittleren Breitengraden. Dieses Phänomen tritt nur bei Sonneneinstrahlung auf und gibt bis heute Rätsel auf.",
+     "visual_query": [
+      "Polarlicht Planet Nacht",
+      "Ultraviolettes Leuchten Atmosphäre"
+     ],
+     "on_screen": "Polarlicht-ähnliche Phänomene am Saturn",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Die Sonde flog nach der Saturnpassage weiter, ihre Bahn führte sie nun in Richtung Uranus. Die Entscheidung dafür fiel erst nach dem Saturn, denn ursprünglich war dieser Weg nicht vorgesehen. Die Sonde sollte damit deutlich länger unterwegs sein als geplant.",
+     "visual_query": [
+      "Flugbahn Raumsonde Sonnensystem",
+      "Uranus blaugrüner Planet"
+     ],
+     "on_screen": "Weiter zum Uranus",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    }
+   ]
+  },
+  {
+   "title": "Ein Blick in die Atmosphäre",
+   "scenes": [
+    {
+     "narration": "Im Jahr 1980 näherte sich Voyager 1 dem Saturn, einem Planeten, der mit seinen Ringen wie ein stiller Begleiter im Dunkel schwebt. Die Sonde trug ein Instrument namens RSS, das nicht nur auf die Oberfläche blickte, sondern auch die Luft, die den Planeten umhüllt, behutsam durchleuchtete.",
+     "visual_query": [
+      "Saturn planet rings Voyager 1 1980",
+      "Voyager spacecraft radio science instrument drawing"
+     ],
+     "on_screen": "Saturn, 1980",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Mit Hilfe der Funksignale, die zwischen der Sonde und der Erde hin und her wanderten, ließ sich erkennen, wie sich die Dichte der Gase mit der Tiefe veränderte. Es war, als würde man durch ein sanftes, immer dichter werdendes Tuch hindurchsehen.",
+     "visual_query": [
+      "Saturn atmosphere cloud bands close up",
+      "radio signal Earth antenna dish Deep Space Network"
+     ],
+     "on_screen": "Funksignale durch die Atmosphäre",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "An der Oberfläche des Saturn maßen die Instrumente eine Temperatur von 82 Kelvin, das entspricht etwa minus 191 Grad Celsius. Der Druck lag dort bei 70 Millibar, eine stille, kühle Schicht, in der die Gase ganz ruhig zu schweben scheinen.",
+     "visual_query": [
+      "Saturn upper atmosphere haze blue",
+      "Saturn planet night side surface image"
+     ],
+     "on_screen": "82 K, 70 mbar",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Weiter in der Tiefe, dort wo der Druck auf 1200 Millibar anstieg, wurde eine Temperatur von 143 Kelvin gemessen, etwa minus 130 Grad Celsius. So ergab sich ein langsames Bild von Schicht um Schicht, das die Forscher behutsam zusammensetzten.",
+     "visual_query": [
+      "Saturn atmosphere layers cross section diagram",
+      "Saturn globe pale gold clouds"
+     ],
+     "on_screen": "143 K, 1200 mbar",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Nördlich des 65. Breitengrades zeigten sich Erscheinungen, die an Polarlichter erinnerten, und auch in den mittleren Breiten leuchtete es im ultravioletten Bereich. Dieses Schimmern wirkt wie ein fernes, geheimnisvolles Nachglühen, das noch nicht ganz verstanden ist.",
+     "visual_query": [
+      "Saturn aurora ultraviolet image",
+      "northern lights over Earth night sky"
+     ],
+     "on_screen": "Leuchten über dem Saturn",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Die Messung der oberen Atmosphäre des Saturn war für die Sonde eine besondere Aufgabe, denn ihre Flugbahn führte sie genau dort vorbei, wo das Licht der Sonne auf die Gashülle fällt. Das RSS-Instrument nutzte dafür die Funksignale, die durch die Atmosphäre hindurchzogen, bevor sie die Erde erreichten. So entstand ein Bild von der oberen Schicht, die sich langsam und still über dem Planeten ausbreitet.",
+     "visual_query": [
+      "Saturn Atmosphäre aus dem Weltraum",
+      "Raumsonde im Anflug auf Saturn",
+      "sanfter Dunst über einem Gasplaneten"
+     ],
+     "on_screen": "RSS-Instrument: Messung der oberen Atmosphäre",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    }
+   ]
+  },
+  {
+   "title": "Verlängerung einer Reise",
+   "scenes": [
+    {
+     "narration": "Die Entscheidung, die Mission der Voyager 2 über ihr ursprüngliches Ziel hinaus fortzusetzen, fiel bei der NASA nicht leichtfertig. Die Sonde war bereits acht Jahre unterwegs, als man Kurskorrekturen Richtung Uranus plante, und die Hoffnung, dass sie dort ankommen würde, war zunächst gering.",
+     "visual_query": [
+      "Voyager 2 spacecraft illustration",
+      "NASA mission control 1980s"
+     ],
+     "on_screen": "NASA, Voyager 2, Uranus",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Interne Studien schätzten die Chance, dass Voyager 2 den Uranus funktionsfähig erreichen würde, auf nur fünfundsechzig Prozent. Trotzdem bewilligte die NASA die Weiterführung, vor allem, weil neben den beiden Voyager-Sonden nur noch Viking 1 als aktive Planetensonde im All war.",
+     "visual_query": [
+      "Viking 1 spacecraft",
+      "Voyager spacecraft model Uranus flyby"
+     ],
+     "on_screen": "Zweimal fünfundsechzig Prozent Chance",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Die Kurskorrekturen begannen bereits im Frühjahr 1981. Der Aufwand am Boden war groß, denn die Bordcomputer der Sonde verfügten nur über sehr begrenzte Rechenkapazitäten. Allein die Arbeit auf der Erde kostete jährlich etwa dreißig Millionen US-Dollar.",
+     "visual_query": [
+      "Voyager spacecraft computer memory",
+      "Deep Space Network antenna dish"
+     ],
+     "on_screen": "Frühjahr 1981, Kurskorrekturen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Um die Reise bis zum Uranus zu ermöglichen, musste die Software stark überarbeitet werden. Ein Projektwissenschaftler brachte es treffend auf den Punkt: Die Sonde, die den Uranus erreicht, sei nicht mehr dieselbe, die die Erde verlassen hatte.",
+     "visual_query": [
+      "Voyager software code printout",
+      "Uranus blue-green planet image"
+     ],
+     "on_screen": "Eine veränderte Sonde",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Drei große Probleme waren zu lösen. Die Datenrate sank durch die große Entfernung auf etwa ein Viertel dessen, was am Saturn möglich gewesen war. Zudem lieferten die Radionuklidbatterien nur noch etwa vierhundert Watt, während für den Vollbetrieb vierhundertzwanzig Watt nötig gewesen wären.",
+     "visual_query": [
+      "radioisotope thermoelectric generator diagram",
+      "Deep Space Network dish antenna"
+     ],
+     "on_screen": "Datenrate und Energie",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Um mehr Daten zu empfangen, wurden zusätzliche Antennen hinzugeschaltet, sodass eine Datenrate von einundzwanzig Komma sechs Kilobit pro Sekunde erreicht werden konnte. Außerdem ersetzte man den bisherigen Fehlerkorrekturcode durch das Reed-Solomon-Verfahren, was die nutzbare Datenrate um siebzig Prozent steigerte.",
+     "visual_query": [
+      "Deep Space Network 34-meter antenna",
+      "Reed-Solomon error correction diagram"
+     ],
+     "on_screen": "Mehr Daten, weniger Ballast",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Auch die Bilder wurden anders behandelt. Statt acht Bit pro Bildpunkt sendete man nur noch drei Bit, die den Helligkeitsunterschied zum vorhergehenden Punkt beschrieben. Die Übertragung eines Bildes aus dem Uranussystem dauerte so etwa hundertvier Sekunden.",
+     "visual_query": [
+      "Voyager image data compression",
+      "Voyager camera imaging system"
+     ],
+     "on_screen": "Drei Bit statt acht",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Die Energie wurde über einen festen Zeitplan verteilt, der festlegte, wann welches Instrument arbeiten durfte. Eine besondere Schwierigkeit war das Magnetband, dessen Anlaufen die Sonde leicht erschütterte. Man plante, diesen kleinen Ruck mit gezielt eingesetzten Schubdüsen auszugleichen.",
+     "visual_query": [
+      "Voyager thruster nozzle",
+      "magnetic tape recorder reels"
+     ],
+     "on_screen": "Ein fester Zeitplan",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    }
+   ]
+  },
+  {
+   "title": "Ein Umbau unterwegs",
+   "scenes": [
+    {
+     "narration": "Als die Voyager-Sonden das Uranussystem erreichten, hatte sich vieles verändert. Die Software musste stark überarbeitet werden, denn die Sonde, die Uranus erreichte, war nicht mehr dieselbe, die die Erde verlassen hatte.",
+     "visual_query": [
+      "Voyager 2 spacecraft illustration",
+      "Uranus planet photograph Voyager 2"
+     ],
+     "on_screen": "Voyager 2, Uranus-Passage",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Drei große Probleme standen dabei im Vordergrund. Die Datenrate war wegen der großen Entfernung viermal niedriger als bei Saturn, die Radionuklidbatterien lieferten nur noch 400 Watt, und die Oberfläche des Uranus war so lichtschwach, dass längere Belichtungszeiten nötig wurden.",
+     "visual_query": [
+      "Radioisotope thermoelectric generator Voyager",
+      "Voyager spacecraft power system diagram"
+     ],
+     "on_screen": "Drei Probleme, reduzierte Datenrate",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Um die Übertragung zu verbessern, wurden zusätzliche Empfangsantennen zugeschaltet. Neben der 64-Meter-Antenne kamen eine 34-Meter- und eine weitere 64-Meter-Antenne hinzu, sodass die Datenrate auf 21,6 Kilobit pro Sekunde stieg.",
+     "visual_query": [
+      "Deep Space Network 64-meter antenna Goldstone",
+      "Deep Space Network antenna dish"
+     ],
+     "on_screen": "Zusätzliche Antennen des DSN",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Gleichzeitig wurde das Datenvolumen gesenkt. Der bisherige Golay-Fehlerkorrekturcode wurde durch das Reed-Solomon-Verfahren ersetzt, das bei ähnlicher Leistung deutlich weniger Datenrate beansprucht. Allein diese Maßnahme steigerte die nutzbare Datenrate um 70 Prozent.",
+     "visual_query": [
+      "Reed-Solomon code diagram",
+      "error correction coding illustration"
+     ],
+     "on_screen": "Reed-Solomon statt Golay",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Dieser Wechsel hatte allerdings einen Preis. Die Hardware für die Reed-Solomon-Codierung war nicht doppelt vorhanden, wie es bei der Golay-Codierung der Fall gewesen war. Die Ausfallsicherheit ging dadurch verloren.",
+     "visual_query": [
+      "Voyager flight data subsystem computer",
+      "spacecraft onboard computer memory"
+     ],
+     "on_screen": "Weniger Ausfallsicherheit",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Auch die großen Bilddateien wurden nun verlustbehaftet komprimiert. Da die Ecken eines Bildes neben den Planetenkanten kaum wichtige Informationen enthielten, sendete man pro Bildpunkt nur noch drei statt acht Bit, die den Helligkeitsunterschied zum vorherigen Punkt beschrieben.",
+     "visual_query": [
+      "Uranus Voyager 2 image 1986",
+      "image compression pixel illustration"
+     ],
+     "on_screen": "Bildkompression mit drei Bit",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "So dauerte die Übertragung eines Bildes aus dem Uranussystem schließlich 104 Sekunden. Das waren nur 15 Prozent mehr als bei Saturn, obwohl die Datenrate nun nur noch ein Viertel betrug.",
+     "visual_query": [
+      "Uranus blue-green atmosphere Voyager",
+      "Voyager 2 Uranus flyby 1986"
+     ],
+     "on_screen": "104 Sekunden pro Bild",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    }
+   ]
+  },
+  {
+   "title": "Der blaugrüne Planet",
+   "scenes": [
+    {
+     "narration": "Am 24. Januar 1986 näherte sich Voyager 2 dem Uranus, einem fernen Planeten, der in einem sanften Blaugrün schimmert. Die Beobachtungen hatten am 4. November 1985 begonnen, lange bevor die Sonde den Planeten erreichte.",
+     "visual_query": [
+      "Uranus planet blue-green",
+      "Voyager 2 spacecraft illustration"
+     ],
+     "on_screen": "Uranus, 24. Januar 1986",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Schon vor der Passage entdeckte die Sonde zehn bislang unbekannte Monde, kleine Begleiter, die bis dahin niemand gesehen hatte. Ihre Namen klingen wie Figuren aus Shakespeares Dramen, Puck, Juliet, Portia und Cordelia.",
+     "visual_query": [
+      "Uranus moons Puck Miranda",
+      "Uranus ring system image"
+     ],
+     "on_screen": "Zehn neue Monde",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Der Mond Perdita wurde erst dreizehn Jahre später auf den Aufnahmen der Sonde erkannt. Im Jahr 2003 bestätigte die Internationale Astronomische Union seine Existenz endgültig.",
+     "visual_query": [
+      "Uranus moon Perdita",
+      "International Astronomical Union logo"
+     ],
+     "on_screen": "Der Mond Perdita",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Im Abstand von etwa 81.500 Kilometern glitt die Sonde am Planeten vorbei. Ihre größte Annäherung galt dem Mond Miranda, den sie auf rund 29.000 Kilometer passierte.",
+     "visual_query": [
+      "Miranda moon Uranus",
+      "Voyager 2 flyby Uranus diagram"
+     ],
+     "on_screen": "81.500 km Vorbeiflug",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Die Aufnahmen des Uranussystems endeten am 25. Februar 1986. Damit war die Beobachtung dieser fernen Welt abgeschlossen, die bis heute von der Erde aus nur schwer zu erfassen ist.",
+     "visual_query": [
+      "Uranus planet Voyager image",
+      "Voyager 2 spacecraft in space"
+     ],
+     "on_screen": "Ende der Aufnahmen, Februar 1986",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Die Sonde näherte sich dem Uranus auf einer Bahn, die sie in einem Abstand von etwa 81.500 Kilometern an dem fernen Planeten vorbeiführte. Jede Beobachtung wurde auf diesen einen Moment hin vorbereitet.",
+     "visual_query": [
+      "Uranus planet blue-green atmosphere distant view",
+      "Voyager spacecraft approaching outer planet"
+     ],
+     "on_screen": "Uranus · 81.500 km",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Zu den Monden, die die Sonde bereits vor der Passage entdeckte, gehörten Puck, Juliet, Portia, Cressida, Desdemona, Rosalind, Belinda, Cordelia, Ophelia und Bianca. Sie bilden eine stille Gruppe kleiner Begleiter.",
+     "visual_query": [
+      "small moons orbiting Uranus rings dark",
+      "Uranus system moons night sky"
+     ],
+     "on_screen": "Zehn neu entdeckte Monde",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Der Mond Perdita blieb zunächst verborgen. Erst dreizehn Jahre später erkannte man ihn auf den Aufnahmen der Sonde, und im Jahr 2003 bestätigte die Internationale Astronomische Union seine Existenz endgültig.",
+     "visual_query": [
+      "faint moon slowly emerging from darkness space",
+      "astronomical images archive quiet observatory"
+     ],
+     "on_screen": "Perdita · 2003 bestätigt",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Die geringste Entfernung der Sonde bestand zum Mond Miranda, den sie auf etwa 29.000 Kilometer passierte. Diese Begegnung war der nächste Blick auf eine kleine, ferne Welt.",
+     "visual_query": [
+      "Miranda moon Uranus close flyby surface",
+      "icy moon surface cracked terrain distant"
+     ],
+     "on_screen": "Miranda · 29.000 km",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Die Aufnahmen des Uranussystems endeten am 25. Februar 1986. Danach blieb die Sonde auf ihrem Weg, und das Bild dieses blaugrünen Planeten blieb als stiller Abschluss der Beobachtung zurück.",
+     "visual_query": [
+      "calm blue-green planet fading into deep space",
+      "distant spacecraft drifting through starfield quietly"
+     ],
+     "on_screen": "25. Februar 1986",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    }
+   ]
+  },
+  {
+   "title": "Die Bahn nach Neptun",
+   "scenes": [
+    {
+     "narration": "Im Jahr 1986 zog Voyager 2 weiter in Richtung Neptun. Doch zuvor musste man sich auf eine Flugbahn einigen, denn jedes Teilteam hatte eigene Wünsche.",
+     "visual_query": [
+      "Voyager 2 spacecraft illustration",
+      "Neptune blue planet photograph"
+     ],
+     "on_screen": "Voyager 2 nach Uranus",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Die Atmosphärenforscher wollten möglichst nahe an den Planeten heran. Die Planetenwissenschaftler hätten die Sonde gern dicht an Triton geführt, den einzigen erreichbaren Mond. Die Teilchenforscher bevorzugten einen größeren Abstand.",
+     "visual_query": [
+      "Triton moon Neptune photograph",
+      "Voyager 2 flight path diagram"
+     ],
+     "on_screen": "Drei Interessen, eine Bahn",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Am Ende fand man einen Kompromiss, der auch die neu entdeckten Ringe des Neptun berücksichtigte. Die Route sollte die Sonde bis auf 4800 Kilometer an den Planeten heranführen.",
+     "visual_query": [
+      "Neptune rings Voyager 2 image",
+      "Neptune planet closeup blue"
+     ],
+     "on_screen": "Bis auf 4800 Kilometer",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Eine Passage des Mondes Triton war in einer Entfernung von 38.500 Kilometern vorgesehen. So sollte die Sonde einen der rätselhaften Begleiter des Neptun aus der Nähe betrachten können.",
+     "visual_query": [
+      "Triton moon surface image",
+      "Neptune and Triton photograph"
+     ],
+     "on_screen": "Triton in 38.500 Kilometern",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Im Sommer 1986 wurde diese Route freigegeben. Der Weg war damit festgelegt, und die Planung konnte in die entscheidende Phase gehen.",
+     "visual_query": [
+      "NASA mission control 1980s",
+      "Voyager flight planning diagram"
+     ],
+     "on_screen": "Sommer 1986 freigegeben",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Am 14. Februar 1987 wurden die Schubdüsen für eineinhalb Stunden aktiviert. Dieser Vorgang brachte die Sonde endgültig auf ihren Kurs zu Neptun.",
+     "visual_query": [
+      "Voyager spacecraft thruster illustration",
+      "Voyager 2 spacecraft model"
+     ],
+     "on_screen": "14. Februar 1987",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Im Sommer 1986 war der Weg festgelegt. Die Planung konnte nun in ihre entscheidende Phase gehen, und die Sonde bewegte sich ruhig auf das ferne Ziel zu.",
+     "visual_query": [
+      "Voyager Raumsonde im Weltraum vor dunklem Hintergrund",
+      "Neptun als blaublauer Planet mit feinen Ringen"
+     ],
+     "on_screen": "Die Route zum Neptun",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_2"
+    },
+    {
+     "narration": "Die Sonde trägt zwei mal sechs kleine Schubdüsen, die mit je 0,89 Newton Schub arbeiten. Sie erzeugen den Rückstoß, indem sie Hydrazin zersetzen, und halten die Sonde so sanft auf Kurs.",
+     "visual_query": [
+      "kleine Triebwerksdüse einer Raumsonde im Detail",
+      "Titan-Tank der Sonde im Inneren der zentralen Zelle"
+     ],
+     "on_screen": "Zwölf Schubdüsen für den Kurs",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Das Hydrazin wird in einem Tank aus Titan aufbewahrt, der in der Mitte der zentralen Zelle liegt. Ein Helium-Gas hilft dabei, den Druck im Tank zu halten, und der Tank muss beheizt werden, damit der Treibstoff nicht gefriert.",
+     "visual_query": [
+      "Titan-Tank mit Treibstoff in einer Raumsonde",
+      "warmes Licht auf einem metallenen Behälter im Dunkeln"
+     ],
+     "on_screen": "Der Treibstoff bleibt warm",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Mit jedem Jahr sinkt die Leistung der Radionuklidbatterien ein wenig. Deshalb mussten nach und nach einzelne Instrumente abgeschaltet werden, um genug Energie für die wichtigsten Systeme zu bewahren.",
+     "visual_query": [
+      "Radionuklidbatterie einer Raumsonde an einem langen Ausleger",
+      "langsam dunkler werdende Anzeigen in einem stillen Kontrollraum"
+     ],
+     "on_screen": "Die Energie wird behutsam eingeteilt",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    }
+   ]
+  },
+  {
+   "title": "Das Familienporträt",
+   "scenes": [
+    {
+     "narration": "Am 14. Februar 1990 richtete die Sonde ihren Blick ein letztes Mal zurück auf das Sonnensystem. Aus großer Entfernung entstand ein Fotomosaik, das sechs Planeten in Farbe zeigt.",
+     "visual_query": [
+      "Voyager family portrait mosaic 1990",
+      "solar system planets montage photograph"
+     ],
+     "on_screen": "14. Februar 1990, Familienporträt",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Wissenschaftlich hatte dieses Bild keinen größeren Wert. Doch es berührte viele Forscherinnen und Forscher und auch Menschen weit außerhalb der Fachwelt, und so trägt es bis heute den Namen Familienporträt.",
+     "visual_query": [
+      "Voyager family portrait solar system",
+      "Voyager spacecraft artist illustration"
+     ],
+     "on_screen": "Das Familienporträt",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Besonders eine Aufnahme wurde zum stillen Mittelpunkt dieser Bildreihe. Die Erde erscheint darin als winziger, blasser Punkt, schwebend in einem weiten Dunkel.",
+     "visual_query": [
+      "Pale Blue Dot Earth Voyager 1 photograph",
+      "Earth seen from Voyager distance"
+     ],
+     "on_screen": "Die Erde als Pale Blue Dot",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Die Sonde trug an Bord einen Ausleger, der die wissenschaftlichen Instrumente hielt. Von dort aus richtete sich eine bewegliche Plattform auf ihre Ziele aus, mit einer Genauigkeit von 2,5 Milliradiant.",
+     "visual_query": [
+      "Voyager Raumsonde Ausleger Instrumente",
+      "Scanplattform im Weltraum"
+     ],
+     "on_screen": "Scanplattform, 2,5 mrad Positionierungsgenauigkeit",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Elf Instrumente gehörten zur Ausrüstung jeder Sonde. Ihre Gesamtmasse betrug 104,8 Kilogramm, und sie benötigten zusammen 90 Watt elektrische Leistung.",
+     "visual_query": [
+      "Wissenschaftliche Instrumente Raumsonde",
+      "Sonde im dunklen Raum"
+     ],
+     "on_screen": "11 Instrumente, 104,8 kg",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Kameras des Imaging Science Systems arbeiteten im sichtbaren und im ultravioletten Licht. Eine Schmalwinkel-Kamera und eine Weitwinkelkamera bildeten gemeinsam das Auge der Sonde.",
+     "visual_query": [
+      "Kamera Weltraumteleskop Linse",
+      "Weitwinkel Objektiv Sternenhimmel"
+     ],
+     "on_screen": "Schmalwinkel- und Weitwinkelkamera",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Weitwinkelkamera nutzte eine Optik aus sechs strahlungsgehärteten Linsen, von denen eine den Sensor vor Staub schützte. So blickte sie ruhig über weite Bereiche des Alls.",
+     "visual_query": [
+      "Linsen Nahaufnahme Optik",
+      "Weiter Sternenhimmel Nebel"
+     ],
+     "on_screen": "Sechs strahlungsgehärtete Linsen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Bevor ein Bild vollständig ausgelesen war, vergingen mindestens 48 Sekunden. Der Sensor wandelte das Licht in Daten um, die Schritt für Schritt auf den Weg zur Erde gebracht wurden.",
+     "visual_query": [
+      "Digitaler Bildsensor Pixel",
+      "Lichtstrahlen auf Sensor"
+     ],
+     "on_screen": "Mindestens 48 Sekunden Auslesezeit",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Daten wurden auf ein Magnetband geschrieben, das 328 Meter lang war. Es konnte bis zu 100 Bilder digital speichern, bevor sie gesendet werden konnten.",
+     "visual_query": [
+      "Magnetband Spule Nahaufnahme",
+      "Alte Datenspeicher Technik"
+     ],
+     "on_screen": "328 m Magnetband, bis zu 100",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Verbindung zur Erde lief über eine auffällige Parabolantenne mit einem Durchmesser von 3,66 Metern. Sie musste genau auf unseren Planeten ausgerichtet sein, um eine Verbindung aufzubauen.",
+     "visual_query": [
+      "Parabolantenne Raumsonde Nahaufnahme",
+      "Antenne richtet sich zur Erde"
+     ],
+     "on_screen": "Parabolantenne, 3,66 m Durchmesser",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Über das X-Band flossen fast alle wissenschaftlichen Daten zur Erde, mit Raten von 2,5 bis 115,2 Kilobit pro Sekunde. Das S-Band diente vor allem den Kommandos.",
+     "visual_query": [
+      "Funksignal Erde Weltraum",
+      "Radioantenne Nacht"
+     ],
+     "on_screen": "X-Band: 2,5 bis 115,2 kBit/s",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Die Energie für die lange Reise stammte nicht aus Sonnenlicht, denn Solarzellen wären so weit draußen zu schwach gewesen. Drei Radionuklidbatterien wandelten die Wärme des Zerfalls in elektrische Energie um.",
+     "visual_query": [
+      "Radionuklidbatterie Nahaufnahme",
+      "Sonnenferne Dunkelheit im All"
+     ],
+     "on_screen": "Drei Radionuklidbatterien",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    },
+    {
+     "narration": "Jede dieser Batterien wog 39 Kilogramm. Beim Start standen insgesamt 470 Watt zur Verfügung, und diese Leistung ließ mit den Jahren langsam nach.",
+     "visual_query": [
+      "Batterie Gehäuse Beryllium",
+      "Langsam verblassendes Licht"
+     ],
+     "on_screen": "470 Watt beim Start",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager-Sonden"
+    }
+   ]
+  },
+  {
+   "title": "Pale Blue Dot",
+   "scenes": [
+    {
+     "narration": "Auf dem Bild der Erde ist kaum mehr als ein winziger Punkt zu sehen. Am 14. Februar 1990 richtete die Sonde Voyager 1 ihre Kamera zurück auf die Heimat, aus einer Entfernung von 6,4 Milliarden Kilometern.",
+     "visual_query": [
+      "Pale Blue Dot Voyager 1 1990 photo",
+      "Earth as a pale blue dot sunbeam",
+      "Voyager 1 camera image of Earth"
+     ],
+     "on_screen": "Pale Blue Dot, 14. Februar 1990",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Die Aufnahme gehörte zu einem letzten Blick des Kamerasystems, das zuvor das sogenannte Familienporträt von sechs Planeten erstellt hatte. Wissenschaftlich war sie kein großer Gewinn, doch sie wurde zu einem stillen Zeichen dafür, wie klein unsere Welt im Weltraum erscheint.",
+     "visual_query": [
+      "Voyager family portrait solar system mosaic",
+      "Earth from deep space photograph",
+      "Voyager imaging science system camera"
+     ],
+     "on_screen": "Das Familienporträt, 1990",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Besonders dieser Erdpunkt erregte viel Aufmerksamkeit. Im Jahr 2001 wurde das Bild zu einem der zehn besten Fotos der Weltraumwissenschaften gewählt, und es ist bis heute das Foto, das die Erde aus der größten Distanz zeigt.",
+     "visual_query": [
+      "Pale Blue Dot Earth distant view",
+      "Voyager 1 spacecraft illustration",
+      "Earth blue sphere in darkness"
+     ],
+     "on_screen": "Die größte Distanz, 6,4 Mrd. km",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Die Sonde hatte sich zu diesem Zeitpunkt längst auf ihrer letzten Reise befunden, der Voyager Interstellar Mission, die am 1. Januar 1990 begonnen hatte. Der Blick zurück gehörte damit zu einem Abschnitt, in dem die Sonde nicht mehr für Planetenbesuche gedacht war.",
+     "visual_query": [
+      "Voyager interstellar mission diagram",
+      "Voyager spacecraft in deep space",
+      "solar system outer planets orbit diagram"
+     ],
+     "on_screen": "Voyager Interstellar Mission, 1990",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Die Aufnahme zeigt die Erde als einen Punkt, der in der Weite des Alls fast verschwindet. Die Sonde Voyager 1 hatte zu diesem Zeitpunkt ihre Hauptaufgabe längst erfüllt. Ihr Weg führte weiter, Richtung Rand des Sonnensystems, und die Erde blieb dabei hinter ihr zurück wie ein ferner Lichtpunkt.",
+     "visual_query": [
+      "Erde als winziger blauer Punkt im Weltraum",
+      "Raumsonde gleitet langsam durch die Dunkelheit des Alls"
+     ],
+     "on_screen": "Pale Blue Dot · 6,4 Mrd.",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Im Jahr 2001 wurde dieses Bild zu einem der zehn besten Fotos der Weltraumwissenschaften gewählt. Man kann sich vorstellen, wie viele Menschen in diesem Punkt ihre eigene Heimat wiedererkennen, ohne dass ein einziges Detail sichtbar wäre.",
+     "visual_query": [
+      "Nahaufnahme eines Fotos der Erde aus großer Entfernung",
+      "ruhige Galerie mit alten Weltraumfotografien"
+     ],
+     "on_screen": "Ausgezeichnet 2001",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Die Sonde war zu dieser Zeit mit 98 AE zur Sonne unterwegs. Die Entfernung ist so groß, dass Signale von ihr nur mit großen Antennen auf der Erde empfangen werden können, wie im Jahr 2006 mit einer Parabolantenne der Sternwarte Bochum.",
+     "visual_query": [
+      "große Parabolantenne unter dem Sternenhimmel",
+      "Nachthimmel über einer Sternwarte"
+     ],
+     "on_screen": "Sternwarte Bochum · 2006",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    }
+   ]
+  },
+  {
+   "title": "Die interstellare Mission beginnt",
+   "scenes": [
+    {
+     "narration": "Am 1. Januar 1990 begann die letzte Phase der Mission der beiden Sonden: die sogenannte Voyager Interstellar Mission. Voyager 1 war längst am Saturn vorbei und flog weiter hinaus in die äußeren Bereiche des Sonnensystems, dem interstellaren Raum entgegen.",
+     "visual_query": [
+      "Voyager spacecraft illustration outer solar system",
+      "Voyager interstellar mission 1990 NASA"
+     ],
+     "on_screen": "1. Januar 1990",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Im Februar 1998 überholte Voyager 1 die Sonde Pioneer 10. Seitdem ist sie das am weitesten entfernte Objekt, das von Menschen geschaffen wurde, und zugleich dasjenige mit der höchsten Entweichgeschwindigkeit im Sonnensystem.",
+     "visual_query": [
+      "Pioneer 10 spacecraft drawing",
+      "Voyager 1 spacecraft model"
+     ],
+     "on_screen": "Februar 1998: Überholen von Pioneer 10",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Im Februar 1998 erreichte Voyager 1 einen Punkt, an dem sie die Sonde Pioneer 10 hinter sich ließ. Seitdem trägt sie den Rang des am weitesten entfernten von Menschen geschaffenen Objekts.",
+     "visual_query": [
+      "Voyager spacecraft drifting through dark interstellar space",
+      "Pioneer 10 spacecraft silhouette against stars"
+     ],
+     "on_screen": "Februar 1998: Voyager 1 überholt Pioneer",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Die Sonde ist zugleich das Objekt mit der höchsten Entweichgeschwindigkeit im Sonnensystem. Sie bewegt sich also schneller als alles andere von Menschen Geschaffene, weit hinaus von der Sonne fort.",
+     "visual_query": [
+      "spacecraft leaving the solar system, soft blue glow",
+      "distant sun seen as a small bright point in deep space"
+     ],
+     "on_screen": "Höchste Entweichgeschwindigkeit im Sonnensystem",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Voyager 1 hat in den vergangenen Jahrzehnten Abstand um Abstand gewonnen. Am 22. Dezember 2026 war sie seit 18.005 Tagen im All, etwa 172,67 Astronomische Einheiten von der Sonne entfernt.",
+     "visual_query": [
+      "slow gradual fade of a spacecraft trajectory across a starfield",
+      "calendar pages turning softly over an open night sky"
+     ],
+     "on_screen": "18.005 Tage unterwegs · etwa 172,67",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Jährlich wächst die Entfernung um rund 3,6 Astronomische Einheiten, was etwa 540 Millionen Kilometern entspricht. Man stellt sich dabei eine ruhige, stetige Bewegung vor, die sich über Jahre nie ganz zum Stillstand bringen lässt.",
+     "visual_query": [
+      "slow motion trail of light drifting through a dark void",
+      "quiet nebula glowing faintly in deep space"
+     ],
+     "on_schreen": "Jährlich rund 3,6 AE mehr Abstand",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1",
+     "on_screen": "slow motion trail of light drifting"
+    },
+    {
+     "narration": "Mit etwa 61.000 Kilometern pro Stunde entfernt sich die Sonde radial von der Sonne. Von der Erde aus gesehen liegt sie im Sternbild Schlangenträger.",
+     "visual_query": [
+      "gentle drifting spacecraft against a field of stars",
+      "constellation of Ophiuchus drawn softly across the night sky"
+     ],
+     "on_screen": "Ca. 61.000 km/h · Sternbild Schlangenträger",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    }
+   ]
+  },
+  {
+   "title": "Die Grenze der Heliosphäre",
+   "scenes": [
+    {
+     "narration": "Weiter draußen im unendlichen Raum, jenseits der großen Planeten, verändert sich die Umgebung der Sonde grundlegend. Hier trifft der Strom aus dem Sonneninneren auf die Materie zwischen den Sternen.",
+     "visual_query": [
+      "deep space stars background",
+      "solar wind boundary illustration"
+     ],
+     "on_screen": "Die Grenze des Sonnensystems",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Am sechzehnten Dezember zweitausendundvier erreicht Voyager 1 den sogenannten Termination Shock in einer Entfernung von vierundneunzig Astronomischen Einheiten von der Sonne.",
+     "visual_query": [
+      "spacecraft in deep space",
+      "nasa voyager artistic rendering"
+     ],
+     "on_screen": "16. Dezember 2004",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "An diesem unsichtbaren Punkt verlangsamt sich der Sonnenwind drastisch. Gleichzeitig verändert sich die Ausrichtung des Magnetfeldes abrupt, und seine Stärke nimmt spürbar zu.",
+     "visual_query": [
+      "magnetic field lines space",
+      "cosmic particles abstract"
+     ],
+     "on_screen": "Der Termination Shock",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Zusätzlich registrieren die Instrumente eine Zunahme schwerer Ionen und völlig neue Arten von Radiowellen aus der Tiefe des Kosmos.",
+     "visual_query": [
+      "radio waves cosmic visualization",
+      "energetic particles in space"
+     ],
+     "on_screen": "Neue Signale aus dem All",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Die Sonde gleitet nun weiter in die Heliohülle, jenen weiten Bereich, in dem sich die solare Strömung mit der interstellaren Materie vermischt und sanft ausklingt.",
+     "visual_query": [
+      "heliosheath boundary space",
+      "interstellar space art"
+     ],
+     "on_screen": "Die Heliohülle",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "In diesem weiten Bereich verlangsamt sich die solare Strömung spürbar und vermischt sich mit der feinen Materie des interstellaren Raumes. Die von den Radionuklidbatterien bereitgestellte Energie der Sonde nimmt dabei im Laufe der Jahre kontinuierlich ab.",
+     "visual_query": [
+      "deep space heliosheath gentle cosmic dust background",
+      "voyager spacecraft drifting through dark space peaceful"
+     ],
+     "on_screen": "Die Heliohülle von Voyager 1",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Jedes Jahr sinkt die Leistung um einen kleinen Betrag, bedingt durch den natürlichen Zerfall des Plutoniums und die Abnutzung der Thermoelemente.",
+     "visual_query": [
+      "deep space heliosheath gentle cosmic dust background",
+      "voyager spacecraft drifting through dark space peaceful"
+     ],
+     "on_screen": "Die Heliohülle von Voyager 1",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Um die lebenswichtigen Kommunikations- und Steuersysteme stets mit genügend Strom zu versorgen, müssen im Still der Nacht des Kosmos nach und nach immer mehr wissenschaftliche Instrumente und Funktionen abgeschaltet werden.",
+     "visual_query": [
+      "deep space heliosheath gentle cosmic dust background",
+      "voyager spacecraft drifting through dark space peaceful"
+     ],
+     "on_screen": "Die Heliohülle von Voyager 1",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    },
+    {
+     "narration": "Währenddessen zieht die Sonde auf ihrer einsamen Bahn weiter durch die Dunkelheit, fernab der wärmenden Sonne.",
+     "visual_query": [
+      "deep space heliosheath gentle cosmic dust background",
+      "voyager spacecraft drifting through dark space peaceful"
+     ],
+     "on_screen": "Die Heliohülle von Voyager 1",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Voyager_1"
+    }
+   ]
+  }
+ ]
+}

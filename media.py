@@ -112,7 +112,7 @@ def pixabay(q):
     key = env("PIXABAY_API_KEY")
     if not key: return []
     def go():
-        r = _get("pixabay", "https://pixabay.com/api/videos/", {"key": key, "q": q, "per_page": 8, "safesearch": "true"})
+        r = _get("pixabay", "https://pixabay.com/api/videos/", {"key": key, "q": q, "per_page": 24 if AMBIENT else 8, "safesearch": "true"})
         if r.status_code == 429: _dead.add("pixabay"); return None
         r.raise_for_status()
         out = []
@@ -123,7 +123,7 @@ def pixabay(q):
                         "title": (h.get("tags") or "")[:80], "author": h.get("user", "unknown"), "license": "Pixabay License",
                         "license_url": "https://pixabay.com/service/license-summary/", "page": h["pageURL"], "dur": h.get("duration")})
         return out
-    return _cached("pixabay", q, go) if "pixabay" not in _dead else []
+    return _cached("pixabay24" if AMBIENT else "pixabay", q, go) if "pixabay" not in _dead else []
 
 def nasa(q):
     if not SPACE.search(q): return []   # kosmik bo'lmagan mavzuga NASA rasmi mos kelmaydi
@@ -193,11 +193,28 @@ def need_count(narration):
     secs = len(narration.split()) / 2.3
     return 1 if secs < 14 else 2 if secs < 24 else 3
 
+def fill_cards(res):
+    """Uyqu videosi: klip yetmagan sahnaga matnli kartochka emas, eng uzoq vaqt ko'rinmagan klip qo'yiladi (joyida o'zgartiradi)."""
+    pool = {a["id"]: a for v in res.values() for a in v if a["kind"] != "card"}
+    if not pool: raise RuntimeError("uyqu videosi uchun bitta ham klip topilmadi")  # butun video kartochkadan iborat bo'lib chiqmasin
+    last = {k: -1 for k in pool}; keys = sorted(res, key=int); n = 0
+    nxt = {}  # klipning keyingi asl o'rni: yonma-yon takror chiqmasin
+    for k in keys:
+        for a in res[k]:
+            if a["kind"] != "card": nxt[a["id"]] = int(k)
+    for i, k in enumerate(keys):
+        if res[k][0]["kind"] == "card":
+            free = [x for x in pool if abs(nxt.get(x, -99) - int(k)) > 2 and (last[x] < 0 or i - last[x] > 2)] or list(pool)
+            res[k] = [pool[min(free, key=lambda x: last[x])]]; n += 1
+        for a in res[k]: last[a["id"]] = i
+    return n
+
 def find(scenes, mediadir, topic_hint=""):
     """scenes: [(idx, scene)] -> {idx: [asset,...]}; asset: {file, kind, ...credit maydonlari}. Hech narsa topilmasa kind='card'."""
     os.makedirs(mediadir, exist_ok=True)
     mp = os.path.join(mediadir, "assets.json")
     res = json.load(open(mp)) if os.path.exists(mp) else {}
+    if AMBIENT: res = {k: v for k, v in res.items() if v[0]["kind"] != "card"}  # kartochkalar qayta qidiriladi
     used, yt_used = set(), 0
     for v in res.values():
         for a in v: used.add(a.get("id")); yt_used += a.get("src") == "youtube"
@@ -243,6 +260,9 @@ def find(scenes, mediadir, topic_hint=""):
     todo = [(i, sc) for i, sc in scenes if str(i) not in res]
     with ThreadPoolExecutor(int(os.environ.get("EE_MEDIA_PAR", "4"))) as ex:  # tarmoq ishi; 4 dan ko'p — manbalar 429 beradi
         list(ex.map(lambda a: one(*a), todo))
+    if AMBIENT:
+        n = fill_cards(res); json.dump(res, open(mp, "w"), indent=1)
+        print(f"  [media] {len({a['id'] for v in res.values() for a in v})} xil klip, {n} sahnada takror", flush=True)
     return {int(k): v for k, v in res.items()}
 
 def credits(res, research_path, out):

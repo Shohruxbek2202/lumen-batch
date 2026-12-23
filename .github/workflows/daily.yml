@@ -52,6 +52,16 @@ jobs:
           [ -n "${{ inputs.minutes }}" ] && ARGS="$ARGS --minutes ${{ inputs.minutes }}"
           [ -n "$PUB" ] && ARGS="$ARGS --publish-at $PUB"
           if [ -n "${{ inputs.topic }}" ]; then python run.py $ARGS --topic "${{ inputs.topic }}"; else python run.py $ARGS; fi
+      - name: Nazorat kadrlari
+        if: always()
+        run: |
+          V=$(ls work/*/*/video.mp4 | head -1); D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V" | cut -d. -f1); mkdir -p nazorat
+          for i in $(seq 0 24); do ffmpeg -v error -y -ss $((D * (2 * i + 1) / 50)) -i "$V" -frames:v 1 -vf scale=384:-1 "nazorat/$(printf %02d $i).jpg"; done
+          ffmpeg -v error -y -i nazorat/%02d.jpg -vf tile=5x5 nazorat/jadval.jpg; cp work/*/*/thumb.jpg work/*/*/description.txt nazorat/; ls -la "$V" > nazorat/hajm.txt
+      - name: Nazorat (yuklash)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: nazorat, path: "nazorat/jadval.jpg\nnazorat/thumb.jpg\nnazorat/*.txt", retention-days: 14}
       - name: Natija (yuklanmasa)
         if: inputs.upload == 'no'
         uses: actions/upload-artifact@v4
