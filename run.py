@@ -56,6 +56,7 @@ def main():
 
     if a.upload and not a.no_upload:
         vid = upload.run(ch, wd, sc, final, P("thumb.jpg"), P("video.srt"), desc, "private", a.publish_at)
+        json.dump({"id": vid, "publish_at": a.publish_at}, open(P("uploaded.json"), "w"))
         topics.mark_used(ch, topic); ok(8, f"yuklandi PRIVATE https://youtu.be/{vid}")
     else:
         ok(8, "yuklash o'tkazildi (--upload yo'q)")
