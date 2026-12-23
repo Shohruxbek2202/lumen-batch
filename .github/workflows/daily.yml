@@ -43,7 +43,7 @@ jobs:
             else CH=c1; PUB="$(date -u -d tomorrow +%Y-%m-%d)T02:00:00Z"; fi
           else
             CH="${{ inputs.channel }}"; PUB=""
-            [ "${{ inputs.publish }}" = "yes" ] && PUB="$(date -u -d '+6 hours' +%Y-%m-%dT%H:00:00Z)"
+            if [ "${{ inputs.publish }}" = "yes" ]; then [ "$(date -u +%H)" -lt 15 ] && PUB="$(date -u +%Y-%m-%d)T19:00:00Z" || PUB="$(date -u -d tomorrow +%Y-%m-%d)T19:00:00Z"; fi
           fi
           [ -n "$CLAUDE_CODE_OAUTH_TOKEN" ] && export EE_CLAUDE=1 || export EE_CLAUDE=0
           case $CH in p1) echo "$TOK_P1" > /tmp/tok.json;; c1) echo "$TOK_C1" > /tmp/tok.json;; esac
