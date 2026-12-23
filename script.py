@@ -1,5 +1,5 @@
 # Ssenariy: research.json -> outline -> bo'limma-bo'lim sahnalar (narration, visual_query, on_screen, fact_source_url) -> script.json
-import json, re
+import json, os, re
 from common import llm_json
 
 WPM = 140
@@ -36,7 +36,9 @@ def build(topic, ch, minutes, research_path, out):
     def ok_outline(o):
         assert o["title"] and o["summary"] and 3 <= _words(o["thumb_text"]) <= 5, "thumb_text 3-5 words"
         assert len(o["sections"]) >= 3 and all(s.get("title") and s.get("focus") for s in o["sections"])
-    outline = llm_json(
+    Q = out + ".qism"  # LLM limiti yarmida tugasa, yozilgan boblar yo'qolmasin
+    P = json.load(open(Q)) if os.path.exists(Q) else {}
+    outline = P.get("outline") or llm_json(
         f"Topic: {topic}\n\nSOURCES:\n{src}\n\nPlan a documentary of {nsec} sections (a hook section first, an ending section last). "
         "Return JSON: {\"title\": catchy YouTube title <=90 chars, \"summary\": 2-3 sentence description, "
         "\"thumb_text\": 3-5 word punchy thumbnail text, \"tags\": [8 tags], "
@@ -44,8 +46,9 @@ def build(topic, ch, minutes, research_path, out):
         ok_outline, sysmsg)
     secs = outline["sections"][:nsec]
     per = total // len(secs)
-    out_secs, done = [], []
+    out_secs = P.get("secs", []); done = [x["title"] for x in out_secs]
     for i, s in enumerate(secs):
+        if i < len(out_secs): continue
         def ok_sec(o, per=per):
             sc = o["scenes"] = _split_long(o["scenes"])
             for x in sc:  # kichik nuqsonlarni rad etmay tuzatamiz (LLM chaqiruvini tejaydi)
@@ -86,10 +89,12 @@ def build(topic, ch, minutes, research_path, out):
             if x.get("fact_source_url") not in urls: x["fact_source_url"] = urls[0]
         out_secs.append({"title": s["title"], "scenes": o["scenes"]})
         done.append(s["title"])
+        json.dump({"outline": outline, "secs": out_secs}, open(Q, "w"), ensure_ascii=False)
         print(f"  bo'lim {i+1}/{len(secs)}: {len(o['scenes'])} sahna", flush=True)
     sc = {"topic": topic, "title": outline["title"][:100], "summary": outline["summary"], "thumb_text": outline["thumb_text"],
           "tags": outline.get("tags", [])[:15], "sections": out_secs}
     json.dump(sc, open(out, "w"), indent=1, ensure_ascii=False)
+    if os.path.exists(Q): os.remove(Q)
     return sc
 
 def flat(sc):

@@ -87,6 +87,8 @@ def _gemini(prompt, system, temperature):
 
 def _parse(text):
     text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M).strip()
+    if text.startswith("["):  # bepul modellar ba'zan {"scenes": [...]} o'rniga ro'yxatning o'zini beradi
+        return {"scenes": json.JSONDecoder().raw_decode(text)[0]}
     if not text.startswith("{"):  # ChatGPT web innerText: "JSON / Copy code" yorliqlari bilan keladi
         text = text[text.find("{"):]
     return json.JSONDecoder().raw_decode(text)[0]  # JSON'dan keyingi ortiqcha matnni tashlaydi ("Extra data")
