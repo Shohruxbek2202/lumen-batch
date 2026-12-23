@@ -60,6 +60,12 @@ def extras(yt, vid, thumb, srt, lang):
                              media_body=MediaFileUpload(srt, mimetype="application/octet-stream")).execute()
     except Exception as e: print(f"  captions skipped: {str(e)[:120]}")
 
+def check_long(ch, minutes):
+    """Telefon bilan tasdiqlanmagan kanalda >15 daqiqalik video yuklangach o'chiriladi: renderdan OLDIN to'xtaymiz."""
+    if minutes < 15: return
+    st = service(ch["token"]).channels().list(part="status", mine=True).execute()["items"][0]["status"].get("longUploadsStatus")
+    if st != "allowed": raise SystemExit(f"TO'XTADI: kanal uzun video yuklay olmaydi ({st}). youtube.com/verify da telefonni tasdiqlang.")
+
 def run(ch, folder, sc, final, thumb, srt, desc, privacy="private", publish_at=None):
     yt = service(ch["token"])
     vid = put(yt, final, sc["title"], desc, sc["tags"] + ch.get("hashtags", []), ch["lang"], ch["yt_category"], privacy, publish_at)

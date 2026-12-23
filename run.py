@@ -10,6 +10,7 @@ def main():
     ap.add_argument("--no-upload", action="store_true"); ap.add_argument("--publish-at", help="RFC3339 UTC; berilmasa publishAt yo'q")
     a = ap.parse_args()
     ch = common.channel(a.channel); minutes = a.minutes or ch["minutes"]
+    if a.upload and not a.no_upload: upload.check_long(ch, minutes)
     N, t_all = 8, time.time()
     def ok(n, msg): print(f"{n}/{N} OK {msg}  [{time.time() - t_all:.0f}s]", flush=True)
 
