@@ -44,11 +44,11 @@ def put(yt, video, title, description, tags, lang, category, privacy="private", 
     req = yt.videos().insert(part="snippet,status", body=body, media_body=MediaFileUpload(video, chunksize=8 * 1024 * 1024, resumable=True, mimetype="video/mp4"))
     resp, errors = None, 0
     while resp is None:
-        try: _, resp = req.next_chunk(num_retries=5)
+        try: _, resp = req.next_chunk(num_retries=5); errors = 0  # faqat ketma-ket uzilish sanaladi
         except (TimeoutError, ConnectionError) as e:
             errors += 1
-            if errors > 5: raise
-            print(f"  upload interrupted ({e!r}), resuming in {15 * errors}s"); time.sleep(15 * errors)
+            if errors > 12: raise
+            print(f"  upload interrupted ({e!r}), resuming in {15 * errors}s"); time.sleep(min(120, 15 * errors))
     return resp["id"]
 
 def extras(yt, vid, thumb, srt, lang):

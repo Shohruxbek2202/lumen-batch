@@ -13,7 +13,9 @@ on:
       upload: {description: "yuklansinmi (yes/no)", default: "yes"}
 permissions:
   contents: write
-concurrency: {group: daily-video, cancel-in-progress: false}
+concurrency:
+  group: "daily-${{ inputs.channel || (github.event.schedule == '15 5 * * *' && 'p1') || 'c1' }}"   # kanallar parallel, bitta kanal navbat bilan
+  cancel-in-progress: false
 jobs:
   make:
     runs-on: ubuntu-latest
