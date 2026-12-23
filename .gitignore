@@ -1,0 +1,15 @@
+work/
+.venv/
+__pycache__/
+pilot-jet/
+.env*
+*.env
+token*.json
+covers/*/_v1/
+.claude/
+.playwright-mcp/
+.DS_Store
+config/channels.yaml
+PLAN.md
+flow_covers.py
+covers/*-*

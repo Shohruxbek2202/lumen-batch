@@ -1,0 +1,7 @@
+edge-tts==7.4.2
+google-api-python-client==2.204.1
+google-auth==2.63.7
+google-auth-oauthlib==1.6.0
+pillow==13.0.0
+PyYAML==6.0.5
+requests==2.34.2
