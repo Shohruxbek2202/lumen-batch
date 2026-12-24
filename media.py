@@ -108,6 +108,8 @@ def commons(q):
         return out
     return [c for c in _cached("commons", q, go) if license_ok(c["license"])]
 
+QORQINCHLI = re.compile(r"halloween|horror|haunt|pumpkin|scary|spooky|creepy|ghost|witch|skull|zombie|christmas|anime|cartoon", re.I)  # uyqu videosida bo'lmasin
+
 def pixabay(q):
     key = env("PIXABAY_API_KEY")
     if not key: return []
@@ -117,13 +119,14 @@ def pixabay(q):
         r.raise_for_status()
         out = []
         for h in r.json().get("hits", []):
+            if AMBIENT and QORQINCHLI.search(h.get("tags") or ""): continue
             v = next((x for x in (h["videos"].get(k) for k in ("medium", "large")) if x and x.get("url") and x["width"] >= MIN_W), None)
             if not v: continue  # medium=1080p (~3 MB), large=4K (10-27 MB) faqat medium yo'q bo'lsa
             out.append({"src": "pixabay", "kind": "video", "id": f"pix{h['id']}", "url": v["url"], "w": v["width"], "h": v["height"],
                         "title": (h.get("tags") or "")[:80], "author": h.get("user", "unknown"), "license": "Pixabay License",
                         "license_url": "https://pixabay.com/service/license-summary/", "page": h["pageURL"], "dur": h.get("duration")})
         return out
-    return _cached("pixabay24" if AMBIENT else "pixabay", q, go) if "pixabay" not in _dead else []
+    return _cached("pixabay24t" if AMBIENT else "pixabay", q, go) if "pixabay" not in _dead else []
 
 def nasa(q):
     if not SPACE.search(q): return []   # kosmik bo'lmagan mavzuga NASA rasmi mos kelmaydi

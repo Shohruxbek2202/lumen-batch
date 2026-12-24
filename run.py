@@ -24,7 +24,8 @@ def main():
     if ch.get("thumb_style") == "sleep": os.environ["EE_NO_CAPTIONS"] = "1"
     if a.bolak:
         k, n = map(int, a.bolak.split("/")); sc = json.load(open(P("script.json")))
-        return assemble.render_bolak(sc, script.flat(sc), {int(i): x for i, x in json.load(open(P("assets.json"))).items()}, P("audio"), wd, k, n)
+        f = script.flat(sc); tts.run([(f"s{i:03d}", f[i][2]["narration"]) for i in range(k, len(f), n)], P("audio"), ch["voice"], ch.get("rate", "-4%"))  # ovoz ham bo'linadi: Edge TTS bitta IP'ni sekinlashtiradi
+        return assemble.render_bolak(sc, f, {int(i): x for i, x in json.load(open(P("assets.json"))).items()}, P("audio"), wd, k, n)
 
     if not os.path.exists(P("research.json")):
         research.run(topic, ch["wiki_lang"], P("research.json"), maxchars=14000 if minutes >= 10 else 7000)
@@ -34,7 +35,7 @@ def main():
     flat = script.flat(sc)
     ok(3, f"script.json: {len(sc['sections'])} bo'lim, {len(flat)} sahna, {sum(len(x['narration'].split()) for _, _, x in flat)} so'z")
 
-    tts.run([(f"s{i:03d}", x["narration"]) for i, (_, _, x) in enumerate(flat)], P("audio"), ch["voice"], ch.get("rate", "-4%"))
+    if not a.tayyorla: tts.run([(f"s{i:03d}", x["narration"]) for i, (_, _, x) in enumerate(flat)], P("audio"), ch["voice"], ch.get("rate", "-4%"))
     ok(4, "ovoz")
 
     os.environ["EE_YT_TOKEN"] = ch["token"]

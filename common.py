@@ -21,7 +21,7 @@ FONT_BOLD = font("Montserrat-Bold.ttf")      # drawtext yo'q (ffmpeg freetype'si
 FONT_XBOLD = font("Montserrat-ExtraBold.ttf")
 UA = "explainer-engine/0.1 (educational documentary pipeline)"
 sys.path.insert(0, os.path.expanduser("~/dev/shorts-control-hub"))
-FREE_MODELS = os.environ.get("EE_FREE_MODELS", "gpt-oss-120b,gpt-oss-20b").split(",")  # 2026-12-23 sinov: "auto" sahnalarni matn qilib qaytaradi; bu ikkisi JSON aniq
+FREE_MODELS = os.environ.get("EE_FREE_MODELS", "gpt-oss-20b,gpt-oss-120b").split(",")  # 2026-12-23 sinov: "auto" sahnalarni matn qilib qaytaradi; bu ikkisi JSON aniq
 
 
 def env(key, files=("~/dev/shorts-control-hub/.env", "~/dev/channel-shorts-pipeline/.env")):
@@ -114,11 +114,23 @@ def _chatgpt(prompt, system):
     return out
 
 
+def _claude_ruxsat():
+    """Claude faqat zaxira: kuniga ko'pi bilan EE_CLAUDE_KUN ta chaqiruv (hamma kanal birga)."""
+    f = os.path.expanduser("~/.cache/ee_claude_kun.json"); kun = time.strftime("%Y-%m-%d")
+    try: n = json.load(open(f)).get(kun, 0)
+    except (OSError, ValueError): n = 0
+    if n >= int(os.environ.get("EE_CLAUDE_KUN", "30")): raise RuntimeError("Claude kunlik chegarasi tugadi")
+    os.makedirs(os.path.dirname(f), exist_ok=True); json.dump({kun: n + 1}, open(f, "w"))
+
+
 def _claude(prompt, system):
     """Claude Code CLI (obuna limiti, API pul emas) — kuniga ~1 video uchun yetadi."""
     import subprocess
-    r = subprocess.run(["claude", "-p", "--model", os.environ.get("EE_CLAUDE_MODEL", "haiku"), "--tools", ""],
-                       input=f"{system or ''}\n\n{prompt}\n\nReply with ONLY the JSON object, no explanation.",
+    # MCP/skill/CLAUDE.md yuklanmasin: ularsiz 527 000 o'rniga ~700 token (2026-12-24 o'lchandi)
+    r = subprocess.run(["claude", "-p", "--model", os.environ.get("EE_CLAUDE_MODEL", "haiku"), "--tools", "",
+                        "--setting-sources", "", "--strict-mcp-config", "--disable-slash-commands", "--no-session-persistence",
+                        "--system-prompt", system or "You are a precise JSON generator."],
+                       input=f"{prompt}\n\nReply with ONLY the JSON object, no explanation.",
                        capture_output=True, text=True, timeout=600, cwd="/tmp")
     if r.returncode or not r.stdout.strip():
         raise RuntimeError(f"claude CLI: {(r.stderr or r.stdout)[:200]}")
@@ -130,8 +142,6 @@ def llm_json(prompt, validate=None, system=None, temperature=0.7, tries=8):
     last = None
     for i in range(tries):
         outs = []
-        if os.environ.get("EE_CLAUDE", "1") == "1":  # 2026-12-23: Claude obunasi birinchi (sifatli, JSON aniq)
-            outs.append(lambda: _claude(prompt, system))
         if os.environ.get("CHATGPT", "1") == "1":  # 2026-12-22: ChatGPT web birinchi (bepul API limitlari tez tugaydi)
             outs.append(lambda: _chatgpt(prompt, system))
         try:
@@ -145,6 +155,8 @@ def llm_json(prompt, validate=None, system=None, temperature=0.7, tries=8):
         except Exception:
             pass
         outs.append(lambda: _gemini(prompt, system, temperature))
+        if i and os.environ.get("EE_CLAUDE", "1") == "1":  # 2026-12-24 Shohrux: Claude kam ishlatilsin, faqat bepullari bir aylana yiqilsa
+            outs.append(lambda: (_claude_ruxsat(), _claude(prompt, system))[1])
         for fn in outs:
             try:
                 obj = _parse(fn())
