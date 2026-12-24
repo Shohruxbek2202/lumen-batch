@@ -1,5 +1,5 @@
 name: daily
-run-name: "daily ${{ inputs.channel || (github.event.schedule == '15 5 * * *' && 'p1') || 'c1' }}"
+run-name: "${{ inputs.upload == 'no' && 'sinov' || 'daily' }} ${{ inputs.channel || (github.event.schedule == '15 5 * * *' && 'p1') || 'c1' }}"
 on:
   schedule:
     - cron: "15 5 * * *"     # p1: 19:00 UTC chiqadi
@@ -18,9 +18,13 @@ concurrency:
   group: "daily-${{ inputs.channel || (github.event.schedule == '15 5 * * *' && 'p1') || 'c1' }}"   # kanallar parallel, bitta kanal navbat bilan
   cancel-in-progress: false
 jobs:
-  make:
+  tayyorla:   # ssenariy, ovoz, kadrlar
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 120
+    outputs:
+      ch: ${{ steps.v.outputs.ch }}
+      pub: ${{ steps.v.outputs.pub }}
+      bor: ${{ steps.v.outputs.bor }}
     env:
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
     steps:
@@ -35,12 +39,14 @@ jobs:
         if: env.CLAUDE_CODE_OAUTH_TOKEN != ''
         run: npm i -g -s @anthropic-ai/claude-code
       - name: Video
+        id: v
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           TOK_P1: ${{ secrets.YT_TOKEN_P1 }}
           TOK_C1: ${{ secrets.YT_TOKEN_C1 }}
           CHATGPT: "0"
+          TOPIC: ${{ inputs.topic }}
           GH_TOKEN: ${{ github.token }}
         run: |
           SCHED="${{ github.event_name == 'schedule' }}"; PUB=""
@@ -48,7 +54,7 @@ jobs:
           if [ "$SCHED" = "true" ]; then  # GitHub cron'i soatlab kechikishi mumkin: shu kanal bugun (Toshkent) allaqachon yasagan bo'lsa, ikkinchisi kerak emas
             KUN="$(TZ=Asia/Tashkent date +%Y-%m-%dT00:00:00%z)"; KUN="$(date -u -d "$KUN" +%Y-%m-%dT%H:%M:%SZ)"
             BOR="$(gh run list -w daily.yml -L 20 --json databaseId,displayTitle,createdAt,conclusion -q "[.[]|select(.displayTitle==\"daily $CH\" and .createdAt>=\"$KUN\" and .conclusion!=\"failure\" and .conclusion!=\"cancelled\" and (.databaseId|tostring)!=\"$GITHUB_RUN_ID\")]|length")"
-            if [ "$BOR" != "0" ]; then echo "bugun allaqachon bor"; exit 0; fi
+            if [ "$BOR" != "0" ]; then echo "bugun allaqachon bor"; echo "bor=yoq" >> "$GITHUB_OUTPUT"; exit 0; fi
           fi
           if [ "$SCHED" = "true" ] || [ "${{ inputs.publish }}" = "yes" ]; then
             if [ "$CH" = "c1" ]; then PUB="$(date -u -d tomorrow +%Y-%m-%d)T02:00:00Z"
@@ -60,8 +66,66 @@ jobs:
           export EE_TOKEN_FILE=/tmp/tok.json
           ARGS="$CH"; [ "${{ inputs.upload }}" != "no" ] && ARGS="$ARGS --upload"
           [ -n "${{ inputs.minutes }}" ] && ARGS="$ARGS --minutes ${{ inputs.minutes }}"
+          ARGS="$ARGS --tayyorla"
+          if [ -n "$TOPIC" ]; then python run.py $ARGS --topic "$TOPIC"; else python run.py $ARGS; fi
+          { echo "ch=$CH"; echo "pub=$PUB"; echo "bor=ha"; } >> "$GITHUB_OUTPUT"; cp "state/topics_$CH.json" work/; du -sh work
+      - uses: actions/upload-artifact@v4
+        if: steps.v.outputs.bor == 'ha'
+        with: {name: tayyor, path: work/, retention-days: 1, compression-level: 0}
+  render:     # sahnalar 5 ta mashinada parallel
+    needs: tayyorla
+    if: needs.tayyorla.outputs.bor == 'ha'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      matrix: {k: [0, 1, 2, 3, 4]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q -r requirements.txt
+      - run: mkdir -p config && printf '%s' "$CFG" > config/channels.yaml
+        env: {CFG: "${{ secrets.EE_CHANNELS_YAML }}"}
+      - uses: actions/download-artifact@v4
+        with: {name: tayyor, path: work}
+      - name: Render
+        run: python run.py "${{ needs.tayyorla.outputs.ch }}" --bolak ${{ matrix.k }}/5 --topic "$(cat work/mavzu.txt)"
+      - uses: actions/upload-artifact@v4
+        with: {name: "klip-${{ matrix.k }}", path: "work/**/clips/scene*.mov", retention-days: 1, compression-level: 0, if-no-files-found: error}
+  make:       # yig'ish, nazorat, yuklash
+    needs: [tayyorla, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q -r requirements.txt
+      - run: mkdir -p config && printf '%s' "$CFG" > config/channels.yaml
+        env: {CFG: "${{ secrets.EE_CHANNELS_YAML }}"}
+      - uses: actions/download-artifact@v4
+        with: {name: tayyor, path: work}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "klip-*", path: /tmp/klip}
+      - name: Yig'ish va yuklash
+        env:
+          TOK_P1: ${{ secrets.YT_TOKEN_P1 }}
+          TOK_C1: ${{ secrets.YT_TOKEN_C1 }}
+          CH: ${{ needs.tayyorla.outputs.ch }}
+          PUB: ${{ needs.tayyorla.outputs.pub }}
+          EE_CLAUDE: "0"
+          CHATGPT: "0"
+        run: |
+          cp "work/topics_$CH.json" state/
+          D="$(dirname "$(ls work/*/*/script.json | head -1)")/clips"; mkdir -p "$D"; find /tmp/klip -name 'scene*.mov' -exec mv {} "$D"/ \;; ls "$D" | wc -l; df -h . | tail -1
+          case $CH in p1) echo "$TOK_P1" > /tmp/tok.json;; c1) echo "$TOK_C1" > /tmp/tok.json;; esac
+          export EE_TOKEN_FILE=/tmp/tok.json
+          ARGS="$CH"; [ "${{ inputs.upload }}" != "no" ] && ARGS="$ARGS --upload"
+          [ -n "${{ inputs.minutes }}" ] && ARGS="$ARGS --minutes ${{ inputs.minutes }}"
           [ -n "$PUB" ] && ARGS="$ARGS --publish-at $PUB"
-          if [ -n "${{ inputs.topic }}" ]; then python run.py $ARGS --topic "${{ inputs.topic }}"; else python run.py $ARGS; fi
+          python run.py $ARGS --topic "$(cat work/mavzu.txt)"
       - name: Nazorat kadrlari
         if: always()
         run: |

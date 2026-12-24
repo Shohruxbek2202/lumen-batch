@@ -128,6 +128,15 @@ def cues(narration, words, offset, D):
     flush()
     return out
 
+def render_bolak(sc, flat, assets, audio_dir, workdir, k, n):
+    """Har n-sahnani yasaydi (k dan boshlab): parallel mashinalar uchun. Keyin build() tayyor kliplarni qayta yasamaydi."""
+    tmp = os.path.join(workdir, "clips"); os.makedirs(tmp, exist_ok=True)
+    for idx in range(k, len(flat), n):
+        si, first, scene = flat[idx]; clip = os.path.join(tmp, f"scene{idx:03d}.mov")
+        if not os.path.exists(clip):
+            scene_clip(idx, scene, assets[idx], first, sc["sections"][si]["title"], si + 1, os.path.join(audio_dir, f"s{idx:03d}.mp3"), clip + ".tmp.mov", tmp); os.replace(clip + ".tmp.mov", clip)
+        print(f"  [bolak {k + 1}/{n}] {idx + 1}/{len(flat)} sahna", flush=True)
+
 def build(sc, flat, assets, audio_dir, workdir, final):
     tmp = os.path.join(workdir, "clips"); os.makedirs(tmp, exist_ok=True)
     t0, clips, srt, chapters = 0.0, [], [], []
