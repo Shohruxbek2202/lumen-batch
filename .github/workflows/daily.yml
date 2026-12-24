@@ -142,7 +142,13 @@ jobs:
         with: {name: natija, path: "work/*/*/thumb.jpg\nwork/*/*/video.mp4", retention-days: 2}
       - name: Holatni saqlash
         if: always()
+        env: {CH: "${{ needs.tayyorla.outputs.ch }}"}
         run: |
           git config user.name "github-actions[bot]"; git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add state; git diff --staged --quiet && exit 0
-          git commit -qm "state: mavzu ishlatildi [skip ci]"; git pull -q --rebase origin main; git push -q
+          ls work/*/*/uploaded.json >/dev/null 2>&1 || exit 0   # yuklanmagan mavzu navbatda qoladi
+          for i in 1 2 3; do   # har safar main'ning eng yangi nusxasida belgilanadi: conflict bo'lmaydi
+            git fetch -q --depth 1 origin main && git checkout -q -f -B saqla origin/main
+            python -c "import common, topics; c = common.channel('$CH'); L = topics.load(c); t = open('work/mavzu.txt').read(); any(x['title'] == t for x in L) or __import__('json').dump(L + [dict(title=t, used=False)], open(topics.path(c), 'w'), indent=1, ensure_ascii=False); topics.mark_used(c, t)"
+            git add state; git diff --staged --quiet && exit 0
+            git commit -qm "state: mavzu ishlatildi [skip ci]"; git push -q origin saqla:main && exit 0; sleep 5
+          done; exit 1

@@ -66,8 +66,21 @@ def check_long(ch, minutes):
     st = service(ch["token"]).channels().list(part="status", mine=True).execute()["items"][0]["status"].get("longUploadsStatus")
     if st != "allowed": raise SystemExit(f"TO'XTADI: kanal uzun video yuklay olmaydi ({st}). youtube.com/verify da telefonni tasdiqlang.")
 
+def bosh_kun(yt, publish_at):
+    """Shu kunga (UTC) boshqa video rejalangan bo'lsa, keyingi bo'sh kunga suradi: bitta kunda ikkita uzun video chiqmasin."""
+    import datetime as dt
+    up = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    ids = [x["contentDetails"]["videoId"] for x in yt.playlistItems().list(part="contentDetails", playlistId=up, maxResults=50).execute().get("items", [])]
+    band = {v["status"]["publishAt"][:10] for v in (yt.videos().list(part="status,processingDetails", id=",".join(ids)).execute()["items"] if ids else []) if v["status"].get("publishAt") and v["status"].get("uploadStatus") in ("processed", "uploaded")}
+    t = dt.datetime.strptime(publish_at, "%Y-%m-%dT%H:%M:%SZ")
+    while t.strftime("%Y-%m-%d") in band: t += dt.timedelta(days=1)
+    return t.strftime("%Y-%m-%dT%H:%M:%SZ")
+
 def run(ch, folder, sc, final, thumb, srt, desc, privacy="private", publish_at=None):
     yt = service(ch["token"])
+    if publish_at:
+        t = bosh_kun(yt, publish_at)
+        if t != publish_at: print(f"  {publish_at[:10]} band, {t[:10]} ga qo'yildi", flush=True); publish_at = t
     vid = put(yt, final, sc["title"], desc, sc["tags"] + ch.get("hashtags", []), ch["lang"], ch["yt_category"], privacy, publish_at)
     extras(yt, vid, thumb, srt, ch["lang"])
     return vid
