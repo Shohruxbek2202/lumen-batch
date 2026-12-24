@@ -36,6 +36,8 @@ def service(token):
 
 def put(yt, video, title, description, tags, lang, category, privacy="private", publish_at=None):
     from googleapiclient.http import MediaFileUpload
+    from google.auth.exceptions import TransportError
+    from httplib2 import HttpLib2Error
     body = {"snippet": {"title": title[:100], "description": description[:4900], "tags": tags[:30], "categoryId": category,
                         "defaultLanguage": lang, "defaultAudioLanguage": lang},
             "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}}
@@ -45,7 +47,7 @@ def put(yt, video, title, description, tags, lang, category, privacy="private", 
     resp, errors = None, 0
     while resp is None:
         try: _, resp = req.next_chunk(num_retries=5); errors = 0  # faqat ketma-ket uzilish sanaladi
-        except (TimeoutError, ConnectionError) as e:
+        except (OSError, HttpLib2Error, TransportError) as e:  # DNS uzilishi ham shu yerda: davom etadi, chala video qolmaydi
             errors += 1
             if errors > 12: raise
             print(f"  upload interrupted ({e!r}), resuming in {15 * errors}s"); time.sleep(min(120, 15 * errors))
