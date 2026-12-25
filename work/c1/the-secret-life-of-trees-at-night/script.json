@@ -1,0 +1,2587 @@
+{
+ "topic": "The Secret Life of Trees at Night",
+ "title": "The Secret Life of Trees at Night",
+ "summary": "Discover the quiet nighttime world of trees. Learn how these gentle giants rest, communicate in the dark, and prepare for the new day.",
+ "thumb_text": "Secret Life of Trees",
+ "tags": [
+  "trees",
+  "nature",
+  "documentary",
+  "sleep",
+  "botany",
+  "forests",
+  "nighttime",
+  "relaxation"
+ ],
+ "sections": [
+  {
+   "title": "Introduction",
+   "scenes": [
+    {
+     "narration": "The sun sets slowly behind the hills. The forest grows still and quiet. A hidden world awakens in the dark.",
+     "visual_query": [
+      "sunset behind forest",
+      "quiet dark forest"
+     ],
+     "on_screen": "Quiet Nighttime Forest",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Trees stand tall in the dim light. Their branches reach up toward the evening sky. Millions of leaves rest in the cool air.",
+     "visual_query": [
+      "tall trees evening sky",
+      "tree branches leaves"
+     ],
+     "on_screen": "Trees in Twilight",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Billions of trees cover the earth. They have lived here for hundreds of millions of years. Their ancient shapes cast long shadows.",
+     "visual_query": [
+      "forest canopy aerial",
+      "ancient tree trunk"
+     ],
+     "on_screen": "Ancient Forests",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Deep underground, roots spread out in silence. They anchor the heavy trunks firmly in the earth. Water and nutrients move upward through hidden pathways.",
+     "visual_query": [
+      "tree roots underground",
+      "roots in soil"
+     ],
+     "on_screen": "Roots Below Ground",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Tough bark wraps around each trunk. It protects the living wood from the outside world. The forest rests through the peaceful night.",
+     "visual_query": [
+      "tree bark texture",
+      "protected tree trunk"
+     ],
+     "on_screen": "Protective Bark",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Secret signals travel quietly between the trees. Fungal networks connect roots across the dark soil. Chemical messages flow gently in the night.",
+     "visual_query": [
+      "mycorrhizal fungi network",
+      "forest soil roots"
+     ],
+     "on_screen": "Underground Networks",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "Some flowers open only after sunset. They wait in the dark for visiting bats and moths. The night brings its own gentle life to the canopy.",
+     "visual_query": [
+      "night blooming flower",
+      "bat pollination"
+     ],
+     "on_screen": "Flowers in the Dark",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    },
+    {
+     "narration": "Forests moderate the climate and shelter many creatures. They stand as quiet guardians of the earth. The secret life of trees continues in the peaceful dark.",
+     "visual_query": [
+      "peaceful forest canopy",
+      "trees in moonlight"
+     ],
+     "on_screen": "Resting Woods",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Deep below the surface, roots connect to a hidden network of fungal threads. This ancient partnership has existed since the first plants grew on dry land. The threads share water and minerals across the dark soil. Above ground, gentle whispers pass between leaves through the night air. Trees stand quietly in the cool darkness, resting until the morning sun returns.",
+     "visual_query": [
+      "dark forest soil underground root fungal network",
+      "trees standing quiet in cool darkness forest night"
+     ],
+     "on_screen": "Secret Life of Trees",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  },
+  {
+   "title": "What is a Tree",
+   "scenes": [
+    {
+     "narration": "A tree is a perennial plant. It lives for a long time, often spanning many years.",
+     "visual_query": [
+      "mature tree in forest",
+      "tall perennial plant"
+     ],
+     "on_screen": "Perennial plant life",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "At the center of its form is an elongated trunk. This main stem provides the primary upward support.",
+     "visual_query": [
+      "tree trunk texture",
+      "elongated tree stem"
+     ],
+     "on_screen": "Elongated trunk",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "The trunk reaches upward, holding branches clear of the ground. These wooden structures stretch out into the open air.",
+     "visual_query": [
+      "tree branches reaching up",
+      "wooden tree structure"
+     ],
+     "on_screen": "Branches and wood",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Spreading outward from the branches are countless leaves. They rest quietly in the gentle breeze.",
+     "visual_query": [
+      "green tree leaves",
+      "foliage on branches"
+     ],
+     "on_screen": "Leaves",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Together, the trunk, branches, and leaves form the familiar shape of a tree.",
+     "visual_query": [
+      "complete tree silhouette",
+      "tree form in nature"
+     ],
+     "on_screen": "What is a tree",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Beneath the soil, hidden from view, the roots of the tree reach outward. They anchor the heavy trunk firmly in the ground. Fine, single-celled root hairs absorb moisture and essential nutrients from the earth.",
+     "visual_query": [
+      "tree roots spreading underground in soft soil",
+      "detailed view of fine root hairs and fungal threads"
+     ],
+     "on_screen": "Roots and Underground Networks",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Deep in the soil, these roots often meet the delicate threads of fungi. Together, they form a quiet partnership. The tree shares food made by its leaves. In return, the fungal network helps gather water and minerals from the dark earth.",
+     "visual_query": [
+      "tree roots spreading underground in soft soil",
+      "detailed view of fine root hairs and fungal threads"
+     ],
+     "on_screen": "Roots and Underground Networks",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "As the sun sets and evening arrives, the world shifts. Many plants and flowers follow a daily rhythm. Some open their petals only in the daylight, while others bloom under the cover of night. The gentle cycle of day and night guides the quiet life of every tree.",
+     "visual_query": [
+      "calm forest as dusk settles and shadows grow long",
+      "close up of tree leaves resting peacefully at twilight"
+     ],
+     "on_screen": "The Evening Rhythm",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    }
+   ]
+  },
+  {
+   "title": "Ancient Origins",
+   "scenes": [
+    {
+     "narration": "Long before quiet canopies filled the world, the earliest trees began to take shape. Deep in the ancient past, these first woody forms emerged from simple ancestors.",
+     "visual_query": [
+      "ancient forest landscape",
+      "prehistoric plant fossils"
+     ],
+     "on_screen": "Ancient Origins",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "The earliest trees evolved around four hundred million years ago. They reached upward into the ancient air, beginning a long history of towering growth.",
+     "visual_query": [
+      "early tree evolution",
+      "primitive plant stems"
+     ],
+     "on_screen": "400 Million Years Ago",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "This slow transformation allowed plants to compete for sunlight on a grand scale. Stems grew strong and tall, setting the stage for the vast forests we know today.",
+     "visual_query": [
+      "tall forest trees",
+      "sunlight through canopy"
+     ],
+     "on_screen": "Competing for Sunlight",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Below the surface, hidden roots began to branch and spread out widely. They anchored the trees in the earth and extracted moisture and nutrients from the soil. Deep in the ancient ground, these roots encountered fungal networks.",
+     "visual_query": [
+      "ancient tree roots spreading in dark soil",
+      "mycorrhizal fungi network glowing softly underground"
+     ],
+     "on_screen": "Ancient Origins",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Fossil evidence shows that roots have been associated with mycorrhizal fungi since the early Paleozoic, four hundred million years ago, when the first vascular plants colonized dry land.",
+     "visual_query": [
+      "ancient tree roots spreading in dark soil",
+      "mycorrhizal fungi network glowing softly underground"
+     ],
+     "on_screen": "Ancient Origins",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "This ancient partnership allowed the fungus to obtain carbon from the tree, while the tree acquired essential minerals. A quiet, subterranean web was born.",
+     "visual_query": [
+      "ancient tree roots spreading in dark soil",
+      "mycorrhizal fungi network glowing softly underground"
+     ],
+     "on_screen": "Ancient Origins",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "As daylight fades across the ancient landscape, a different rhythm takes hold in the forest. Plants respond to the shift from day to night. Many flowers open during the daytime while others choose the darkness to bloom.",
+     "visual_query": [
+      "night blooming cereus flower opening in darkness",
+      "baobab tree flowers blooming at dusk"
+     ],
+     "on_screen": "Night Bloom",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    },
+    {
+     "narration": "The timing of these blossoms relates directly to foraging pollinators. Sunflowers open during the day to welcome bees. Meanwhile, the night-blooming cereus opens in darkness to attract large sphinx moths. The baobab tree relies on fruit bats for pollination. Its flowers start blooming in the late afternoon.",
+     "visual_query": [
+      "night blooming cereus flower opening in darkness",
+      "baobab tree flowers blooming at dusk"
+     ],
+     "on_screen": "Night Bloom",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    }
+   ]
+  },
+  {
+   "title": "Billions of Trees",
+   "scenes": [
+    {
+     "narration": "Beyond the early beginnings of ancient forests, our planet holds a vast and quiet population.",
+     "visual_query": [
+      "dense green forest canopy",
+      "mossy forest floor"
+     ],
+     "on_screen": "A Vast Population",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Scientists estimate that there are around three trillion mature trees currently living in the world.",
+     "visual_query": [
+      "tall mature forest trees",
+      "sunlight through tree trunks"
+     ],
+     "on_screen": "Three Trillion Trees",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "These silent giants span across continents, shaping the landscapes beneath the open sky.",
+     "visual_query": [
+      "forest landscape aerial view",
+      "woodland horizon view"
+     ],
+     "on_screen": "Global Forests",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "From the tropics to the cold north, they stand in their billions, quietly breathing together.",
+     "visual_query": [
+      "tropical rainforest canopy",
+      "boreal forest pine trees"
+     ],
+     "on_screen": "Billions of Trees",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Each mature tree represents a long story of growth, survival, and ancient resilience.",
+     "visual_query": [
+      "ancient tree trunk detail",
+      "thick tree bark texture"
+     ],
+     "on_screen": "A Long Story",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Together they form the living breath of our world, resting gently in the quiet air.",
+     "visual_query": [
+      "sunlight filtering through leaves",
+      "calm forest twilight"
+     ],
+     "on_screen": "Living Breath",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Nearly half of these three trillion trees grow in the warm, rich soils of the tropics and sub-tropics. Another portion stands proudly in the temperate zones, while vast boreal forests hold the rest in the cold, far north.",
+     "visual_query": [
+      "lush tropical rainforest aerial view",
+      "temperate forest canopy in autumn",
+      "boreal forest snow covered pines"
+     ],
+     "on_screen": "Global Forest Distribution",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Every mature tree carries a long history. Some have lived for thousands of years, standing as some of the oldest living organisms on our planet.",
+     "visual_query": [
+      "ancient gnarled tree trunk close up",
+      "old growth forest peaceful light",
+      "ancient tree rings texture"
+     ],
+     "on_screen": "Ancient Resilience",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "As daylight fades, these billions of trees shift together into the quiet stillness of the night, resting deeply beneath the open sky.",
+     "visual_query": [
+      "forest under starry night sky",
+      "peaceful woodland silhouette at dusk",
+      "gentle moonlight filtering through leaves"
+     ],
+     "on_screen": "Resting Beneath the Stars",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    },
+    {
+     "narration": "Scientists estimate that nearly half of these mature trees grow in the tropics and sub-tropics. Another portion stands in the temperate zones. Boreal forests hold the rest in the cold, far north.",
+     "visual_query": [
+      "vast tropical rainforest canopy",
+      "cold northern boreal forest aerial view"
+     ],
+     "on_screen": "Distribution of Three Trillion Trees",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Scientists estimate that approximately three trillion mature trees live on Earth today. These quiet giants are distributed across the continents, with roughly forty six percent growing in the warm soils of the tropics and sub tropics.",
+     "visual_query": [
+      "vast global forest distribution map",
+      "mature tropical forest canopy aerial view"
+     ],
+     "on_screen": "Three Trillion Trees Worldwide",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  },
+  {
+   "title": "Roots Below",
+   "scenes": [
+    {
+     "narration": "Below the surface of the quiet earth, a hidden world reaches out. Roots branch and spread far and wide through the dark soil.",
+     "visual_query": [
+      "tree roots underground soil",
+      "forest soil root network"
+     ],
+     "on_screen": "Roots Below",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "These underground networks work steadily in the stillness. They serve to anchor the tall tree securely against the gentle night winds.",
+     "visual_query": [
+      "tree roots holding soil",
+      "anchoring tree roots"
+     ],
+     "on_screen": "Anchoring the Tree",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "In the quiet dark, the roots continue their gentle work. They extract moisture and essential nutrients from the damp earth below.",
+     "visual_query": [
+      "tree roots absorbing water",
+      "soil moisture roots"
+     ],
+     "on_screen": "Extracting Moisture",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Near the tips of the finer roots, tiny single cell root hairs rest in immediate contact with soil particles. These delicate hairs gently absorb water and dissolved nutrients like potassium from the earth. Down in the soil, the roots meet the hyphae of fungi, forming a quiet partnership that has existed since the early Paleozoic four hundred million years ago.",
+     "visual_query": [
+      "macro shot of tree root hairs touching soil particles",
+      "gentle close up of fungal hyphae in dark damp earth"
+     ],
+     "on_screen": "Root hairs and fungi",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "This mutualistic network links different trees together beneath the surface. The tree shares the sweet products of its photosynthesis with the fungus. In return, the fungal network transfers minerals and quiet signals from one place to another, helping to protect the trees in the silent dark.",
+     "visual_query": [
+      "soft glowing microscopic view of mycorrhizal network",
+      "peaceful dark soil underground texture"
+     ],
+     "on_screen": "Underground networks",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Deep in the soil, the roots require oxygen to breathe. Only a few special species, like mangroves and the pond cypress, can live in permanently waterlogged ground. For most trees, the roots go about their silent work in the damp earth, drawing what the plant needs to stand tall and strong.",
+     "visual_query": [
+      "mangrove roots in water at night",
+      "underground tree roots in dark soil"
+     ],
+     "on_screen": "Roots in Waterlogged Soil",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  },
+  {
+   "title": "Leaves and Light",
+   "scenes": [
+    {
+     "narration": "High above the ground, the shoots of the tree bear leaves. These leaves capture light energy from the sun.",
+     "visual_query": [
+      "tree leaves sunlight canopy",
+      "green leaves reaching for light"
+     ],
+     "on_screen": "Leaves and Light",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "In the gentle warmth of the day, a quiet transformation takes place. The leaves take in light and convert it into sugars.",
+     "visual_query": [
+      "sunlight filtering through green leaves",
+      "leaves conducting photosynthesis"
+     ],
+     "on_screen": "Converting Light to Sugar",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "This vital process is known as photosynthesis. It creates the fundamental food that feeds the tree's growth and development.",
+     "visual_query": [
+      "close up of green leaf veins",
+      "tree foliage in daylight"
+     ],
+     "on_screen": "Photosynthesis",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "The sugars flow from the canopy down through the living tissues. Every branch and root receives the energy it needs.",
+     "visual_query": [
+      "tree trunk and branches",
+      "vascular tissue in trees"
+     ],
+     "on_screen": "Nourishing the Tree",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Water continually evaporates from the leaves in the process of transpiration. This gentle upward pull draws moisture from the deep roots.",
+     "visual_query": [
+      "water droplets on green leaves",
+      "morning dew on forest canopy"
+     ],
+     "on_screen": "Transpiration",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Through light and water, the leaves sustain the living tree. They quietly work together until the sun begins to set.",
+     "visual_query": [
+      "sunset through forest trees",
+      "peaceful woodland canopy"
+     ],
+     "on_screen": "Sustaining Life",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "During the sunlit hours, trees perform the work of removing carbon dioxide from the surrounding air. They store large quantities of carbon safely within their growing tissues. This quiet exchange helps to moderate the climate.",
+     "visual_query": [
+      "sunlight filtering through green tree canopy",
+      "forest leaves capturing afternoon light"
+     ],
+     "on_screen": "Photosynthesis and Carbon Storage",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "As the canopy absorbs the sunlight, it also provides cool shade and shelter below. The leaves rely on these steady hours of daylight to fuel their continuous transformation. Soon, the long shadows of evening stretch across the forest floor.",
+     "visual_query": [
+      "sunlight filtering through green tree canopy",
+      "forest leaves capturing afternoon light"
+     ],
+     "on_screen": "Photosynthesis and Carbon Storage",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "During these daylight hours, leaves capture the sun's light. They convert this energy into simple sugars. These sugars feed the tree's ongoing growth and development, sustaining every living cell.",
+     "visual_query": [
+      "green tree leaves capturing sunlight",
+      "close up of tree canopy in daylight"
+     ],
+     "on_screen": "Photosynthesis in Canopy",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  },
+  {
+   "title": "Hardwoods and Softwoods",
+   "scenes": [
+    {
+     "narration": "Most tree species belong to a broad group known as angiosperms. Botanists often refer to these flowering plants as hardwoods.",
+     "visual_query": [
+      "angiosperm tree leaves broad",
+      "hardwood forest canopy daylight"
+     ],
+     "on_screen": "Angiosperms and Hardwoods",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Many of the remaining trees belong to another ancient group called gymnosperms. These trees are commonly known as softwoods.",
+     "visual_query": [
+      "gymnosperm pine needles close up",
+      "softwood conifer forest trees"
+     ],
+     "on_screen": "Gymnosperms and Softwoods",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Hardwood species often feature broad leaves and complex cellular structures. They form the vast majority of all known tree species worldwide.",
+     "visual_query": [
+      "broadleaf hardwood tree bark",
+      "dense green forest canopy"
+     ],
+     "on_screen": "Broadleaf Hardwoods",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Softwood trees often carry their seeds in open structures like cones. Many of them keep tough waxy needles throughout the year.",
+     "visual_query": [
+      "pine cones on tree branch",
+      "conifer needles macro view"
+     ],
+     "on_screen": "Conifers and Softwoods",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Both hardwoods and softwoods have successfully adapted their wood to build tall trunks. This woody tissue provides the strength they need.",
+     "visual_query": [
+      "tall tree trunk texture",
+      "woody plant stem rings"
+     ],
+     "on_screen": "Trunk and Wood Structure",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "As the quiet night settles over the forest, both types rest side by side. Their different structures remain still in the darkness.",
+     "visual_query": [
+      "dark forest at night silhouette",
+      "peaceful woodland evening shadows"
+     ],
+     "on_screen": "Resting Woods at Night",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Softwood trees often include most conifers. They produce seeds in open structures like pine cones. Many of them wear tough waxy leaves such as pine needles. Hardwood trees are mostly eudicots. Their seeds contain two cotyledons.",
+     "visual_query": [
+      "pine tree cones in forest at night",
+      "pine needles close up"
+     ],
+     "on_screen": "Gymnosperms and Angiosperms",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Some tree species belong to old lineages called basal angiosperms. Other trees grow as monocots. The palm is one such example. It forms a tall trunk without true secondary growth.",
+     "visual_query": [
+      "tall palm tree silhouette at night",
+      "starlight through tree canopy"
+     ],
+     "on_screen": "Diverse Forms",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Most tree species across the world are angiosperms. The majority of these flowering plants are eudicots. Their seeds contain two cotyledons. Other angiosperm trees belong to older lineages known as basal angiosperms.",
+     "visual_query": [
+      "eudicot tree leaves resting in forest shade",
+      "basal angiosperm tree resting in quiet dark woods"
+     ],
+     "on_screen": "Hardwood Lineages",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  },
+  {
+   "title": "Growing Tall",
+   "scenes": [
+    {
+     "narration": "Trees evolved trunks and branches as a way to tower above other plants. This growth habit helps them compete for precious sunlight.",
+     "visual_query": [
+      "tall forest canopy sunlight",
+      "tree trunk reaching upward"
+     ],
+     "on_screen": "Growing Tall",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Different groups of plants developed this form through parallel evolution. They respond to similar environmental challenges by reaching high into the air.",
+     "visual_query": [
+      "ancient tree branches",
+      "forest canopy from below"
+     ],
+     "on_screen": "Parallel Evolution",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Thicker stems composed of specialized cells add structural strength and durability. This allows trees to grow much taller than many other plants.",
+     "visual_query": [
+      "thick tree bark texture",
+      "strong wooden tree trunk"
+     ],
+     "on_screen": "Structural Strength",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Strong stems support sprawling foliage high above the ground. Leaves catch light energy and convert it into food for steady growth.",
+     "visual_query": [
+      "leaves catching sunlight",
+      "tree crown and foliage"
+     ],
+     "on_screen": "Foliage and Light",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Wood gives structural strength to the main stem of most types of tree. This internal support allows the plant to stand firm as it grows larger and reaches toward the sun. A complex vascular system distributes water, nutrients, and other vital chemicals throughout the entire organism. Without these specialized tissues, trees could never attain such magnificent statures.",
+     "visual_query": [
+      "close up of tree wood rings and bark texture",
+      "sunlight filtering through a tall forest canopy"
+     ],
+     "on_screen": "Tree Structure and Growth",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Water travels high up the stem from the roots through the xylem. This movement relies on capillary action as moisture continually evaporates from the leaves during the process of transpiration. Roots anchor the tree firmly in the soil while extracting necessary moisture and nutrients. Below the ground, the hidden root network spreads out widely in quiet darkness.",
+     "visual_query": [
+      "roots spreading underground in soft soil",
+      "water droplets on green leaves in a quiet forest"
+     ],
+     "on_screen": "Roots and Water Transport",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Through secondary growth, the woody trunk thickens over time by growing outwards. A protective layer of bark surrounds this living stem. This outer covering serves as a barrier, safeguarding the tree as it quietly reaches toward the sky.",
+     "visual_query": [
+      "close up of tree bark texture",
+      "thick tree trunk in quiet forest"
+     ],
+     "on_screen": "Secondary Growth",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  },
+  {
+   "title": "Vascular Systems",
+   "scenes": [
+    {
+     "narration": "Deep within the tree, a vital network is at work. This vascular system carries materials from one part of the plant to another.",
+     "visual_query": [
+      "tree vascular tissue microscopic view",
+      "cross section of tree trunk wood"
+     ],
+     "on_screen": "Vascular Systems",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Water and essential nutrients move across the living tissues. Without this complex plumbing, trees could never reach such magnificent sizes.",
+     "visual_query": [
+      "water droplets on green leaves",
+      "tall forest canopy looking up"
+     ],
+     "on_screen": "Transporting Water",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Trees draw water high up the stem through the xylem. They pull moisture from the roots by simple capillary action.",
+     "visual_query": [
+      "tree roots in soil",
+      "tree trunk texture close up"
+     ],
+     "on_screen": "The Xylem Network",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "This upward journey happens because water continually evaporates from the leaves. This natural process is known as transpiration.",
+     "visual_query": [
+      "sunlight through tree leaves",
+      "forest canopy against sky"
+     ],
+     "on_screen": "Transpiration Process",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "If insufficient water is available to the branches, the leaves will sadly die. Every living cell stays connected through this system.",
+     "visual_query": [
+      "dry leaves on forest floor",
+      "green forest peaceful shadows"
+     ],
+     "on_screen": "Connected Living Cells",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "In woody plants, a special layer allows this vascular tissue to expand. It produces steady growth year after quiet year.",
+     "visual_query": [
+      "tree growth rings cross section",
+      "bark texture close up"
+     ],
+     "on_screen": "Vascular Cambium",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "The network connects every root, stem, and leaf into one harmonious whole. It moves chemicals gently through the silent night.",
+     "visual_query": [
+      "peaceful forest at dusk",
+      "tree branches silhouette"
+     ],
+     "on_screen": "Quiet Circulation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Fluid pressure shifts quietly inside the woody tissue. This movement transmits stress signals across the entire organism. Water columns respond to changing conditions in the surrounding earth and air. Beneath the surface, roots gather moisture from soil particles.",
+     "visual_query": [
+      "microscopic view of plant vascular tissue",
+      "roots absorbing moisture in dark soil"
+     ],
+     "on_screen": "Vascular Networks",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Single cell root hairs make intimate contact with the soil. They absorb water and essential minerals in quiet harmony. Fungal networks underground link different trees together. These mutualistic relationships help transfer water and signals from one place to another.",
+     "visual_query": [
+      "microscopic view of plant vascular tissue",
+      "roots absorbing moisture in dark soil"
+     ],
+     "on_screen": "Vascular Networks",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Every delicate pathway operates smoothly in the darkness. Moisture circulates continuously to sustain the silent giant.",
+     "visual_query": [
+      "microscopic view of plant vascular tissue",
+      "roots absorbing moisture in dark soil"
+     ],
+     "on_screen": "Vascular Networks",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  },
+  {
+   "title": "Bark Protection",
+   "scenes": [
+    {
+     "narration": "For most trees, the outer trunk is surrounded by a layer of bark. This outer covering serves as a protective barrier for the living tissues hidden inside.",
+     "visual_query": [
+      "tree bark texture close up",
+      "rough tree trunk surface"
+     ],
+     "on_screen": "Protective Bark Layer",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "In woody plants, the cork cambium gives rise to thickened cork cells. These specialized cells help to protect the surface of the plant.",
+     "visual_query": [
+      "cork oak bark cross section",
+      "tree bark macro photography"
+     ],
+     "on_screen": "Cork Cambium Protection",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "This tough outer layer provides essential defense for the tree. It stands quietly against the elements as day turns slowly into a calm night.",
+     "visual_query": [
+      "tranquil forest at night",
+      "dark peaceful woodland trunk"
+     ],
+     "on_screen": "Quiet Forest Night",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "This woody growth expands with the help of the vascular cambium, producing new layers year after year. As the trunk expands outwards, the outer epidermis gently ruptures. The cork cambium forms beneath the phloem to mend and protect the growing surface. This secondary growth continues in the quiet dark, maintaining the tree's sturdy outer form.",
+     "visual_query": [
+      "close up of tree bark texture at night",
+      "macro shot of tree trunk layers"
+     ],
+     "on_screen": "Secondary Growth and Cork Cambium",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Within this protective shell, woody tissue lends great strength to the tall stem. A vast network of vascular tissue weaves through the plant, linking every living cell in the dark. It carries essential water and nutrients quietly from the deep roots up to the highest branches, sustaining the tree as it rests.",
+     "visual_query": [
+      "tree trunk standing tall in the moonlight",
+      "internal wood rings of a tree trunk"
+     ],
+     "on_screen": "Vascular Support Network",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "As darkness settles, this protective system works silently. The cork cells within the bark reduce water loss, keeping precious moisture deep inside. The barrier shields tender tissues from harsh weather and damage. Year after year, this remarkable system strengthens.",
+     "visual_query": [
+      "cork cells protecting bark",
+      "water loss prevention",
+      "tree bark texture",
+      "nighttime protection"
+     ],
+     "on_screen": "Close-up of tree bark showing protective",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "The tree stands firm in the calm night, surrounded by its layers of defense. The bark remains a steadfast guardian. Within this protective shell, the living wood rests undisturbed as the night deepens.",
+     "visual_query": [
+      "tree at night",
+      "bark guardian",
+      "protective layers",
+      "sleeping tree"
+     ],
+     "on_screen": "Silhouetted tree in nighttime forest, then",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  },
+  {
+   "title": "Evergreen and Deciduous",
+   "scenes": [
+    {
+     "narration": "Trees are either evergreen or deciduous. Evergreens keep their foliage green throughout the entire year.",
+     "visual_query": [
+      "evergreen pine tree branches",
+      "green pine needles close up"
+     ],
+     "on_screen": "Evergreen Trees",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Most conifers are evergreens, holding onto their protective needles through changing seasons.",
+     "visual_query": [
+      "conifer pine tree forest",
+      "pine cones on evergreen branch"
+     ],
+     "on_screen": "Conifers and Pines",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Deciduous trees follow a different path. They shed their leaves at the end of the growing season.",
+     "visual_query": [
+      "deciduous tree dropping leaves",
+      "autumn leaves falling branch"
+     ],
+     "on_screen": "Deciduous Leaves",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "After shedding their leaves, deciduous trees enter a quiet dormant period without foliage.",
+     "visual_query": [
+      "bare deciduous trees winter",
+      "sleeping forest winter branches"
+     ],
+     "on_screen": "Dormant Period",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "There are exceptions to the rule. Larches are deciduous conifers that drop their needles each autumn.",
+     "visual_query": [
+      "larch tree autumn needles",
+      "golden larch branches fall"
+     ],
+     "on_screen": "Larch Trees",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Some cypress species also shed small leafy shoots annually in a process known as cladoptosis.",
+     "visual_query": [
+      "bald cypress tree swamp",
+      "cypress needles water"
+     ],
+     "on_screen": "Cypress Shoots",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Evergreen trees keep foliage that persists and remains green throughout the year. Most conifers fall into this group. They hold onto protective needles through changing seasons. In tropical regions with monsoon climates, different species of broad-leaved trees dominate the forest.",
+     "visual_query": [
+      "dense green evergreen forest canopy at dusk",
+      "silhouette of acacia tree in twilight savanna"
+     ],
+     "on_screen": "Evergreen and Deciduous",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Some of these broad-leaved tropical trees are deciduous. They drop their leaves as drier periods alternate with wet periods. Other trees adapt to dry savanna climates where rainfall is insufficient to support dense forests. Acacia and baobab trees live well in these drier areas.",
+     "visual_query": [
+      "dense green evergreen forest canopy at dusk",
+      "silhouette of acacia tree in twilight savanna"
+     ],
+     "on_screen": "Evergreen and Deciduous",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Their leaves and branches rest quietly in the dark as night falls across the landscape.",
+     "visual_query": [
+      "dense green evergreen forest canopy at dusk",
+      "silhouette of acacia tree in twilight savanna"
+     ],
+     "on_screen": "Evergreen and Deciduous",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Some trees rest their branches quietly in the dark as night falls across the landscape. The baobab tree blooms in the late afternoon. Its flowers are visited by fruit bats and are dead within twenty-four hours.",
+     "visual_query": [
+      "baobab tree at dusk",
+      "fruit bat near night blooming flower"
+     ],
+     "on_screen": "Baobab Bloom",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    }
+   ]
+  },
+  {
+   "title": "Global Distribution",
+   "scenes": [
+    {
+     "narration": "Out of an estimated three trillion trees across the entire globe, nearly half of them grow quietly within the warm tropics and subtropics.",
+     "visual_query": [
+      "tropical rainforest canopy aerial view",
+      "lush subtropical forest trees"
+     ],
+     "on_screen": "Nearly half in tropics",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "A smaller portion rests inside the temperate zones, while wide belts of coniferous boreal forests hold the remaining share.",
+     "visual_query": [
+      "temperate woodland trees",
+      "coniferous boreal forest landscape"
+     ],
+     "on_screen": "Temperate and boreal forests",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "These living populations span across continents, creating vast canopies that shelter countless forms of life as night falls.",
+     "visual_query": [
+      "dense forest canopy silhouette",
+      "trees at dusk"
+     ],
+     "on_screen": "Global tree populations",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "South America holds the highest diversity of known tree species on Earth, followed by Eurasia, Africa, North America, and Oceania.",
+     "visual_query": [
+      "South American rainforest trees",
+      "diverse forest woodland"
+     ],
+     "on_screen": "Highest diversity in South America",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Every region contributes its own unique species, shaped by climate, moisture, and the quiet passage of day into night.",
+     "visual_query": [
+      "forest at twilight",
+      "mixed woodland trees"
+     ],
+     "on_screen": "Shaped by climate",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Together, these global forests form a continuous living blanket over the land, resting under the quiet evening stars.",
+     "visual_query": [
+      "forest under starry night sky",
+      "peaceful woodland night"
+     ],
+     "on_screen": "Global forests at night",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Roughly one point three nine trillion of these trees stand within warm tropical and subtropical zones. Another six hundred and ten billion grow in temperate areas. Further north, wide bands of coniferous boreal forests hold about seven hundred and forty billion trees. These mature giants shape the global landscape. Each region supports its own distinct tree species, ranging from hardwood angiosperms to softwoods and conifers.",
+     "visual_query": [
+      "dense tropical forest canopy from above",
+      "boreal pine forest aerial view"
+     ],
+     "on_screen": "Global Tree Distribution",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Most trees reproduce by seeds. Flowering plants keep their seeds safely inside fruit. Conifers carry their delicate seeds within protective cones. Tree ferns instead produce tiny spores.",
+     "visual_query": [
+      "pine cone on a branch close up",
+      "small tree fern spores under leaves"
+     ],
+     "on_screen": "How Trees Reproduce",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  },
+  {
+   "title": "Boreal Forests",
+   "scenes": [
+    {
+     "narration": "In the far north of the northern hemisphere, moist taiga forms a wide blanket of green across the landscape. This northern coniferous forest is known as the boreal forest.",
+     "visual_query": [
+      "boreal forest aerial view",
+      "taiga landscape trees"
+     ],
+     "on_screen": "Boreal Forests",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "The taiga stands as the world's largest land biome. It covers a vast portion of the global forest area, shaping the quiet northern wilderness.",
+     "visual_query": [
+      "coniferous forest mist",
+      "northern taiga trees"
+     ],
+     "on_screen": "World's Largest Land Biome",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Long cold winters of the far north are unsuitable for steady plant growth. Trees must adapt to this harsh climate by growing rapidly during the short summer season.",
+     "visual_query": [
+      "pine trees snow",
+      "winter forest taiga"
+     ],
+     "on_screen": "Short Summer Season",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "During the brief summer, temperatures rise and the days are very long. Conifers make the most of this fleeting warmth to gather light.",
+     "visual_query": [
+      "summer taiga sunlight",
+      "conifer needles close up"
+     ],
+     "on_screen": "Long Summer Days",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Under the dense cover of these northern evergreens, light is very limited. Very little plant life grows on the quiet forest floor.",
+     "visual_query": [
+      "dark forest floor",
+      "mossy taiga ground"
+     ],
+     "on_screen": "Limited Light Below",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Though green plants struggle for light near the ground, fungi may abound in the cool soil, forming a silent network beneath the trees.",
+     "visual_query": [
+      "forest mushrooms taiga",
+      "fungi on forest floor"
+     ],
+     "on_screen": "Fungi Abound",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Beneath the soil, fungal threads weave a silent web. These mycorrhizal associates form a mutualistic bond with the conifer roots. The trees share the food they make with the fungi. In return, the underground network helps gather vital minerals from the earth.",
+     "visual_query": [
+      "macro shot of forest soil and fungal hyphae",
+      "conifer tree roots growing in cool dark soil"
+     ],
+     "on_screen": "Mycorrhizal Networks in Soil",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "This living network connects different trees together in the darkness. Signals and nutrients pass quietly from one place to another. The forest floor rests in the cool night air, bound by these ancient underground pathways.",
+     "visual_query": [
+      "soft focus forest floor at dusk",
+      "subtle light filtering through tall pine trees"
+     ],
+     "on_screen": "Silent Connections Beneath the Trees",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  },
+  {
+   "title": "Temperate Woodlands",
+   "scenes": [
+    {
+     "narration": "Where rainfall is evenly spread across temperate regions, temperate broadleaf and mixed forests grow quietly in the soft light.",
+     "visual_query": [
+      "temperate broadleaf forest",
+      "mixed woodland canopy"
+     ],
+     "on_screen": "Temperate Woodlands",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "These calm woodlands are widely typified by familiar species like sturdy oak and towering beech trees.",
+     "visual_query": [
+      "oak tree trunk",
+      "beech forest in daylight"
+     ],
+     "on_screen": "Oak and Beech",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Birch and maple trees also share these peaceful habitats, standing tall as the seasons gently change around them.",
+     "visual_query": [
+      "birch tree forest",
+      "maple tree leaves"
+     ],
+     "on_screen": "Birch and Maple",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "As daylight slowly fades from the temperate zone, these mixed forests settle into a quiet and restful state.",
+     "visual_query": [
+      "sunset temperate woodland",
+      "forest canopy at dusk"
+     ],
+     "on_screen": "Evening Descent",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "In the gentle darkness, the broad leaves of the forest rest softly, protected by their thick layers of protective bark.",
+     "visual_query": [
+      "tree bark texture close up",
+      "broad leaves at night"
+     ],
+     "on_screen": "Resting Foliage",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Deep below the surface, the wide roots of these ancient trees continue their quiet work in the cool soil.",
+     "visual_query": [
+      "tree roots in soil",
+      "underground root network"
+     ],
+     "on_screen": "Roots Below",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Fungal networks weave silently among the roots, connecting the oak, beech, and maple in a gentle embrace.",
+     "visual_query": [
+      "mycorrhizal fungi hyphae",
+      "mushroom in forest soil"
+     ],
+     "on_screen": "Fungal Networks",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Through the quiet night, the temperate forest remains still, resting peacefully until the light of a new day returns.",
+     "visual_query": [
+      "peaceful forest at night",
+      "moonlit woodland path"
+     ],
+     "on_screen": "Sleeping Woods",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Through the soil, the wide root systems of these ancient trees connect with the fine hyphae of underground fungi, forming a quiet and enduring partnership that has lasted for hundreds of millions of years. The trees share the food they make through sunlight with the fungi, while the underground network helps gather water and essential nutrients from the cool earth.",
+     "visual_query": [
+      "underground tree roots and fungal hyphae in temperate soil",
+      "microscopic view of mycorrhizal network in forest floor"
+     ],
+     "on_screen": "Beneath the Temperate Forest Floor",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  },
+  {
+   "title": "Fungal Networks",
+   "scenes": [
+    {
+     "narration": "Beneath the soil, roots encounter the hyphae of fungi. Many of these are known as mycorrhiza. They form a mutualistic relationship with the tree roots.",
+     "visual_query": [
+      "tree roots in soil",
+      "mycorrhizal fungi hyphae"
+     ],
+     "on_screen": "Roots and Fungi",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Some fungi are specific to a single tree species. Others are generalists and associate with many species across the quiet forest floor.",
+     "visual_query": [
+      "forest floor fungi",
+      "mushroom hyphae underground"
+     ],
+     "on_screen": "Generalist Fungi",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "The tree acquires minerals such as phosphorus from the fungus. In return, the fungus obtains the carbohydrate products of photosynthesis from the tree.",
+     "visual_query": [
+      "tree nutrients soil",
+      "fungus hyphae close up"
+     ],
+     "on_screen": "Nutrient Exchange",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "The hyphae of the fungus can link different trees together. A vast underground network is formed, transferring nutrients and signals from one place to another.",
+     "visual_query": [
+      "underground fungal network",
+      "tree root mycorrhiae"
+     ],
+     "on_screen": "Fungal Networks",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "The fungus promotes the growth of the roots. It helps protect the trees against predators and pathogens in the cool, dark soil.",
+     "visual_query": [
+      "tree root growth",
+      "soil microorganisms"
+     ],
+     "on_screen": "Root Protection",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "It can also limit damage done to a tree by pollution. The fungus accumulates heavy metals safely within its tissues.",
+     "visual_query": [
+      "forest soil texture",
+      "fungal mycelium"
+     ],
+     "on_screen": "Natural Defense",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Fossil evidence shows that roots have been associated with mycorrhizal fungi since the early Paleozoic, four hundred million years ago.",
+     "visual_query": [
+      "ancient forest fossils",
+      "paleozoic plant fossils"
+     ],
+     "on_screen": "Ancient Partnership",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "In the cool darkness of the forest floor, some trees establish another hidden partnership below the ground. Alder trees form a symbiotic relationship with a filamentous bacterium known as Frankia. This tiny organism can fix nitrogen from the air. It converts the nitrogen into ammonia for the tree. These partners create actinorhizal root nodules on the roots in the quiet earth.",
+     "visual_query": [
+      "underground tree root nodules microscopic view",
+      "forest soil close up peaceful macro"
+     ],
+     "on_screen": "Frankia and Tree Roots",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  },
+  {
+   "title": "Underground Communication",
+   "scenes": [
+    {
+     "narration": "Below the quiet forest floor, a hidden world rests in stillness. Roots reach out through the dark soil, forming vast living connections. In this subterranean space, trees are never truly alone.",
+     "visual_query": [
+      "tree roots underground soil",
+      "forest floor roots close up"
+     ],
+     "on_screen": "Subterranean Roots",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Connected root systems allow neighboring plants to share vital signals. When one plant encounters stress, chemical cues travel quietly through the soil to nearby trees, carrying important messages.",
+     "visual_query": [
+      "plant roots connected network",
+      "soil and tree roots"
+     ],
+     "on_screen": "Sharing Signals",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "Roots synthesize and release a wide array of organic compounds. These include solutes and volatile substances that move from one root to another in the darkness.",
+     "visual_query": [
+      "organic compounds plant roots",
+      "root tips in soil"
+     ],
+     "on_screen": "Organic Compounds",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "Unstressed plants can sense these warnings from their neighbors. They receive the stress cues and can relay the signal onward to other trees in the woodland community.",
+     "visual_query": [
+      "forest trees underground network",
+      "tree roots in earth"
+     ],
+     "on_screen": "Relaying Signals",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "This shared awareness helps prepare the forest for challenges to come. Through quiet underground pathways, trees communicate and respond as a single, unified living system.",
+     "visual_query": [
+      "peaceful forest at night",
+      "tree roots in dark soil"
+     ],
+     "on_screen": "Unified Forest",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "Beneath the soil, a complex network thrives. Fungal hyphae weave through the earth, linking different trees together. This mutualistic relationship bridges the gap between separate plants. The tree provides the fungus with the carbohydrate products of photosynthesis.",
+     "visual_query": [
+      "fungal hyphae network in forest soil close up",
+      "tree roots connected by mycorrhizal fungi underground"
+     ],
+     "on_screen": "Mycorrhizal Networks",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "In return, the fungus supplies essential minerals like phosphorus. This shared web transfers signals and nutrients from one place to another. It helps promote root growth and offers protection against pathogens and predators.",
+     "visual_query": [
+      "fungal hyphae network in forest soil close up",
+      "tree roots connected by mycorrhizal fungi underground"
+     ],
+     "on_screen": "Mycorrhizal Networks",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Through these ancient pathways, the forest floor remains a place of constant, silent connection.",
+     "visual_query": [
+      "fungal hyphae network in forest soil close up",
+      "tree roots connected by mycorrhizal fungi underground"
+     ],
+     "on_screen": "Mycorrhizal Networks",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  },
+  {
+   "title": "Chemical Cues",
+   "scenes": [
+    {
+     "narration": "Deep beneath the surface, roots are constantly active. They synthesize a wide array of organic compounds, quietly shaping the world around them in the dark.",
+     "visual_query": [
+      "tree roots underground",
+      "soil and tree roots"
+     ],
+     "on_screen": "Chemical Cues Below Ground",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "These chemical signals include various solutes released directly into the soil. They help plants communicate and sense their environment without a single sound.",
+     "visual_query": [
+      "plant roots in soil macro",
+      "root system close up"
+     ],
+     "on_screen": "Solutes in the Soil",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "Roots also release volatile compounds into the soil matrix. Among these are terpenes, which travel through the microscopic spaces between soil particles.",
+     "visual_query": [
+      "tree root tips microscopic",
+      "soil particles and roots"
+     ],
+     "on_screen": "Volatile Terpenes",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "In the quiet of the night, these chemical messengers drift outward. They form a hidden language of the soil, connecting neighboring trees in the dark.",
+     "visual_query": [
+      "forest soil at night",
+      "underground fungal network"
+     ],
+     "on_screen": "Messages in the Dark",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "These signals travel through networks beneath the ground. Mycorrhizal fungi create pathways connecting neighboring trees. Fungal threads form a web, linking tree to tree. Through these connections, one tree sends warnings to another. When a tree senses danger or stress, it releases signals through its roots. Nearby trees receive these messages and prepare themselves.",
+     "visual_query": [
+      "mycorrhizal fungi networks",
+      "tree roots connected",
+      "fungal threads in soil",
+      "trees linked underground"
+     ],
+     "on_screen": "Underground Networks",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "They may close their stomata. They may strengthen their defenses. Even unstressed trees can sense and respond to the stress signals released by their struggling neighbors. This allows them to anticipate difficulties before they arrive. A tree under drought stress sends chemical cues into the soil. Neighboring trees detect these cues and begin their own defensive preparations.",
+     "visual_query": [
+      "plant stress response",
+      "stomatal closure",
+      "tree drought defense",
+      "root stress signals"
+     ],
+     "on_screen": "Stress Signals",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "The network transmits not just warnings but also nutrients and minerals. Trees exchange resources through this underground conversation. What appears as a silent forest floor hums with constant exchange. In this hidden world beneath our feet, trees share knowledge and support one another through the quiet hours of night.",
+     "visual_query": [
+      "mycorrhizal nutrient transfer",
+      "tree resource sharing",
+      "underground plant communication",
+      "root exchange network"
+     ],
+     "on_screen": "Resource Exchange",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  },
+  {
+   "title": "Volatile Compounds",
+   "scenes": [
+    {
+     "narration": "Plants release many types of volatile organic compounds into the air. These airborne signals are produced through distinct chemical pathways.",
+     "visual_query": [
+      "forest canopy mist morning",
+      "green tree leaves close up"
+     ],
+     "on_screen": "Volatile Organic Compounds",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "Most of these compounds have low molecular mass. They are hydrophobic and possess high vapor pressures in the surrounding air.",
+     "visual_query": [
+      "pine needles with dew drops",
+      "soft morning light through trees"
+     ],
+     "on_screen": "Low Molecular Mass",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "Chemical signals fall into four broad categories. They include fatty acid derivatives and terpenoids.",
+     "visual_query": [
+      "forest leaves soft focus",
+      "tree branches gentle breeze"
+     ],
+     "on_screen": "Chemical Pathways",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "Other categories feature phenylpropanoids and amino acid derivatives. Each group serves a role in ecological interactions.",
+     "visual_query": [
+      "woodland floor quiet nature",
+      "moss on tree bark"
+     ],
+     "on_screen": "Diverse Compounds",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "When a plant emits these vapors, nearby organisms respond. Some signals attract predators to reduce herbivore damage.",
+     "visual_query": [
+      "soft green foliage close up",
+      "calm forest trees quiet"
+     ],
+     "on_screen": "Attracting Predators",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "Other airborne messages help induce chemical defenses in neighboring plants. This prepares them before an attack occurs.",
+     "visual_query": [
+      "peaceful woodland trees misty",
+      "gentle leaves in forest"
+     ],
+     "on_screen": "Neighboring Defenses",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "The exact blend of volatiles varies from species to species. Quiet messages drift softly through the quiet air.",
+     "visual_query": [
+      "serene forest canopy soft light",
+      "calm nature woodland scene"
+     ],
+     "on_screen": "Quiet Signals",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "Volatile organic compounds also guide parasitic plants across the dark earth. Dodder seedlings sense these chemical cues to locate their hosts. They grow directly toward the scent of a tomato plant in the quiet night. These airborne messages reveal how complex interactions unfold invisibly in the dark. The gentle chemistry of the forest continues without pause.",
+     "visual_query": [
+      "dodder seedling growing toward host plant in dark",
+      "close up of forest floor at night with gentle lighting"
+     ],
+     "on_screen": "Chemical Guidance in the Dark",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "When herbivores feed upon plants, the damaged leaves release volatile organic compounds into the atmosphere. Nearby plants perceive these airborne signals through cellular receptors. Within seconds, the neighboring plants experience a rapid depolarization in cell potential.",
+     "visual_query": [
+      "green leaves in dim forest light",
+      "macro shot of plant leaf surface"
+     ],
+     "on_screen": "Airborne Signals",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    }
+   ]
+  },
+  {
+   "title": "Airborne Signals",
+   "scenes": [
+    {
+     "narration": "As darkness falls across the forest, a secret language fills the air. Trees communicate through invisible chemical messengers drifting between leaves. These airborne compounds carry warnings and information through the quiet night. The trees are speaking to their neighbors without words.",
+     "visual_query": [
+      "forest canopy at night",
+      "glowing leaves in darkness"
+     ],
+     "on_screen": "Airborne Signals",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "These chemical messengers are called volatile organic compounds, or VOCs. They come from four distinct families of molecules found throughout nature. Each compound is light and delicate enough to float easily on the slightest breeze, carrying signals between plants through the warm, still night air.",
+     "visual_query": [
+      "chemical molecule structure",
+      "tree leaves releasing vapor"
+     ],
+     "on_screen": "Volatile Organic Compounds",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "Plants can recognize each other by their unique chemical signature. A parasitic plant called dodder can sense tomato plants from quite great distances. It grows steadily toward the tomato's smell, finding its host in complete darkness. It can even tell different plant species apart.",
+     "visual_query": [
+      "dodder parasitic plant",
+      "tomato plant in garden"
+     ],
+     "on_screen": "Plant Recognition: Dodder",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "When danger arrives at a tree's leaves, the tree sends urgent warnings to all its neighbors. An insect begins eating a tomato leaf. The tree releases volatile signals. These warnings rise into the air and drift to neighboring plants nearby.",
+     "visual_query": [
+      "insect eating leaf",
+      "tomato plant pest"
+     ],
+     "on_screen": "Herbivory Warning",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "The neighboring plants don't wait for danger to reach them slowly. Within mere seconds of sensing the chemical warning, their cells begin to change. A wave of electrical activity spreads through their leaves and stems. They prepare their strong defenses before attack ever arrives.",
+     "visual_query": [
+      "plant cell structure",
+      "electrical signals in plants"
+     ],
+     "on_screen": "Cellular Response",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "Through the quiet night, the forest hums with invisible conversation and connection. Each tree listens very carefully to its neighbors' chemical signals. Each one responds with speed and precision. The trees remain alert and alive in the deep darkness.",
+     "visual_query": [
+      "forest trees connected network",
+      "moonlit forest canopy"
+     ],
+     "on_screen": "Forest Communication Network",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    }
+   ]
+  },
+  {
+   "title": "Terpenoid Messages",
+   "scenes": [
+    {
+     "narration": "Terpenoids are a large family of biological molecules. They contain over twenty-two thousand different compounds. They facilitate communication between plants, insects, mammals, fungi, microorganisms, and other plants.",
+     "visual_query": [
+      "pine tree forest macro",
+      "pine resin droplets close up"
+     ],
+     "on_screen": "Terpenoid Molecules",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "These complex natural compounds serve important roles in the quiet forest. They act as both attractants and repellants for various visiting insects during the quiet hours.",
+     "visual_query": [
+      "pine shoot beetle on bark",
+      "scots pine needles close up"
+     ],
+     "on_screen": "Attractants and Repellants",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "For example, pine shoot beetles are attracted to certain monoterpenes produced by Scots pines. At the same time, other specific terpenoids successfully repel them.",
+     "visual_query": [
+      "scots pine branch in forest",
+      "pine forest soft light"
+     ],
+     "on_screen": "Scots Pine Terpenes",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "Volatile organic compounds drift softly through the nocturnal air. These chemical messengers are of low molecular mass. They are hydrophobic and carry high vapor pressures. Plants rely on these whispers to share information across the dark woodland. When insects feed on leaves, nearby vegetation catches the scent. The drifting molecules arrive at cellular receptors on neighboring plants. A gentle response begins within seconds.",
+     "visual_query": [
+      "subtle mist rising through forest canopy at night",
+      "close up of leaves glowing softly in moonlight"
+     ],
+     "on_screen": "Volatile Organic Compounds",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "This chemical conversation extends deep into the damp earth below. Roots synthesize and release a quiet variety of organic solutes and volatiles. Through the soil, fungal networks link different trees together. These underground pathways transfer nutrients and chemical signals from one silent giant to another. A forest breathes as a single unified system, resting under the pale stars.",
+     "visual_query": [
+      "soft focus of tree roots spreading through dark forest soil",
+      "delicate fungal threads glowing faintly underground"
+     ],
+     "on_screen": "Below-Ground Networks",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Terpenoids help plants share chemical messages with fungi and microorganisms living in the dark soil. These biological molecules guide interactions across the woodland. They connect silent giants to the complex web of life resting beneath the quiet forest.",
+     "visual_query": [
+      "fungi hyphae soil roots dark",
+      "microorganisms soil forest night"
+     ],
+     "on_screen": "Terpenoid Messages",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    }
+   ]
+  },
+  {
+   "title": "Electrical Signaling",
+   "scenes": [
+    {
+     "narration": "Trees have the ability to use electrical signaling to communicate from their leaves to their stems and down to their roots.",
+     "visual_query": [
+      "tree trunk cross section",
+      "tree leaves and roots"
+     ],
+     "on_screen": "Electrical Signaling in Trees",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "Scientists first examined plants like ferns in the late 1800s because they showed excitation patterns similar to animal nerves.",
+     "visual_query": [
+      "fern frond close up",
+      "historical botanical illustration"
+     ],
+     "on_screen": "Excitation Patterns",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "A plant may produce these electrical signals in response to wounding, temperature extremes, high salt conditions, and drought.",
+     "visual_query": [
+      "tree bark texture",
+      "drought stressed tree"
+     ],
+     "on_screen": "Responses to Stimuli",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "Plants use two main types of electrical signals. The first type is the action potential, which acts in an all-or-nothing manner.",
+     "visual_query": [
+      "plant cell membrane diagram",
+      "green leaf cells"
+     ],
+     "on_screen": "Action Potentials",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "The second type is the variation potential. This signal is slower, is not all-or-nothing, and can trigger several action potentials.",
+     "visual_query": [
+      "tree vascular system diagram",
+      "phloem cells microscopic view"
+     ],
+     "on_screen": "Variation Potentials",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "Long-distance electrical signaling in plants is carried out through the vascular network, connecting all the various plant organs.",
+     "visual_query": [
+      "tree branches canopy",
+      "wood grain vascular tissue"
+     ],
+     "on_screen": "Vascular Networks",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "This intricate internal communication helps the quiet woodland maintain its delicate balance through the quiet hours.",
+     "visual_query": [
+      "quiet forest at night",
+      "moonlit tree canopy"
+     ],
+     "on_screen": "Resting Woods",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "In the quiet dark, a plant may produce these electrical signals in response to various stimuli, such as temperature extremes or drought conditions. When an action potential fires, a short burst of calcium ions enters the cell through open channels.",
+     "visual_query": [
+      "macro close up of plant cell membrane under microscope illustration",
+      "calcium ion channels opening in plant root cells at night animation"
+     ],
+     "on_screen": "Electrical Signaling in Plant Cells",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "This temporary influx helps activate voltage gated chloride channels, causing chloride ions to leave and allowing the cell to depolarize. As the night deepens, these microscopic pulses travel across cellular membranes through plasmodesmatal connections, quietly coordinating internal responses without disturbing the peaceful forest.",
+     "visual_query": [
+      "macro close up of plant cell membrane under microscope illustration",
+      "calcium ion channels opening in plant root cells at night animation"
+     ],
+     "on_screen": "Electrical Signaling in Plant Cells",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    }
+   ]
+  },
+  {
+   "title": "Rapid Responses",
+   "scenes": [
+    {
+     "narration": "In the quiet darkness, when a tree faces danger, something swift awakens within. Electrical signals flow through its tissues, moving much faster than chemical messages could travel. This remarkable speed allows trees to protect themselves almost instantaneously from harm.",
+     "visual_query": [
+      "tree in darkness",
+      "electrical impulses visualization"
+     ],
+     "on_screen": "Rapid Responses",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "A tree's response to wounding unfolds in distinct phases. First comes an immediate surge of electrical activity within each cell. Protective genes begin to activate instantly. This rapid beginning is followed by slower chemical responses. The electrical signals initiate the tree's fastest defenses.",
+     "visual_query": [
+      "plant cell close-up",
+      "cellular stress response"
+     ],
+     "on_screen": "Defensive Phases Unfold",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "Deep within each cell, calcium ions hold a secret. When danger arrives, these ions move swiftly across the cell membrane. This movement creates electrical signals that flow through the entire tree's tissues. Signals travel along special pathways, reaching every distant corner.",
+     "visual_query": [
+      "calcium ions cell membrane",
+      "ion channels microscopic"
+     ],
+     "on_screen": "Calcium Ion Movement",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "The speed difference is truly remarkable. When a tomato plant senses herbivory, its neighboring plants respond within seconds through electrical signals. By contrast, chemical pathways move much more slowly. This speed gives trees precious moments to build defenses before harm can spread.",
+     "visual_query": [
+      "tomato plant leaf damage",
+      "insect herbivory close-up"
+     ],
+     "on_screen": "Seconds Not Hours",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "These electrical messages travel through the phloem, the tree's delicate transport network. They cover great distances throughout the entire plant's body. Recent research shows that pressure changes in the vascular system also carry stress signals, reinforcing the tree's coordinated defensive response.",
+     "visual_query": [
+      "tree cross-section phloem",
+      "vascular system detail"
+     ],
+     "on_screen": "Vascular Network Transmits",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "One electrical impulse triggers many responses at once. Stomata close to conserve water. Leaves may shift position. Genes for protective compounds activate. The tree mobilizes resources. All this unfolds while chemical signals would only be beginning their journey.",
+     "visual_query": [
+      "stomata opening closing leaf",
+      "tree leaf protective response"
+     ],
+     "on_screen": "Coordinated Defense Cascade",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    }
+   ]
+  },
+  {
+   "title": "Hydraulic Pressure",
+   "scenes": [
+    {
+     "narration": "Deep within the silent woods, invisible forces move through the quiet night. Changes in negative pressure inside the plant vasculature play a vital role. They act as a hidden messenger.",
+     "visual_query": [
+      "tree vascular system xylem",
+      "plant stem cross section microscope"
+     ],
+     "on_screen": "Vascular pressure",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Scientists propose a unified model for these quiet woods. Shifts in negative pressure transmit mechanical and chemical stress signals across long distances in the dark.",
+     "visual_query": [
+      "tree trunk texture bark",
+      "forest canopy at night"
+     ],
+     "on_screen": "Stress signals",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "These pressure disturbances can trigger tiny calcium fluxes. They also guide gene expression responses as the forest rests under the stars.",
+     "visual_query": [
+      "plant cells under microscope",
+      "root system underground"
+     ],
+     "on_screen": "Calcium fluxes",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "This hydraulic communication helps the entire organism react. It coordinates quiet responses to drought, wounding, and other environmental stressors.",
+     "visual_query": [
+      "forest roots in soil",
+      "tall trees at dusk"
+     ],
+     "on_screen": "Organism reactions",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Even in total darkness, the tree remains connected to itself. Pressure waves quietly maintain order throughout the resting canopy.",
+     "visual_query": [
+      "peaceful forest night",
+      "moonlit tree branches"
+     ],
+     "on_screen": "Resting canopy",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "The silent vasculature responds to unseen pressures. It is a slow, gentle dialogue happening entirely out of sight.",
+     "visual_query": [
+      "tree trunk close up",
+      "mossy forest floor night"
+     ],
+     "on_screen": "Silent dialogue",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Through these subtle shifts, the sleeping forest prepares for tomorrow. The gentle pulse of hydraulic pressure remains steady until dawn.",
+     "visual_query": [
+      "sunrise through forest trees",
+      "quiet morning woodland"
+     ],
+     "on_screen": "Steady pulse",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Water moves upward through the woody stem by capillary action. This draws moisture from the deep roots as liquid continually evaporates from the leaves through transpiration.",
+     "visual_query": [
+      "close up of water droplets on tree leaves",
+      "sunlight filtering through tree canopy"
+     ],
+     "on_screen": "Capillary Action and Transpiration",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Inside the woody stem, the vascular system interconnects all living cells. Water, nutrients, and other chemicals are distributed around the plant. Without this network, trees could not grow as large as they do. The vascular cambium allows the expansion of vascular tissue, producing woody growth as the forest rests.",
+     "visual_query": [
+      "close up tree trunk bark texture",
+      "moss on tree bark in dark forest"
+     ],
+     "on_screen": "Vascular System",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  },
+  {
+   "title": "Day and Night Cycles",
+   "scenes": [
+    {
+     "narration": "Many plant and animal behaviors alternate between day and night. This pattern forms a twenty-four-hour cycle of activity and rest.",
+     "visual_query": [
+      "sunlit forest canopy",
+      "forest at night"
+     ],
+     "on_screen": "Day and Night Cycles",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    },
+    {
+     "narration": "Activities depend on environmental factors like temperature and the risk of predation. These cycles follow endogenous rhythms within living organisms.",
+     "visual_query": [
+      "forest sunlight beams",
+      "tree shadows forest floor"
+     ],
+     "on_screen": "Natural Rhythms",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    },
+    {
+     "narration": "Plants that open their flowers during the daytime are described as diurnal. Other plants bloom during the darkness of night.",
+     "visual_query": [
+      "flowers open in sunlight",
+      "flower blooming at night"
+     ],
+     "on_screen": "Diurnal and Nocturnal Blooms",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    },
+    {
+     "narration": "The timing of flower opening often relates to foraging pollinators. Sunflowers open during the day to attract bees.",
+     "visual_query": [
+      "sunflower field daytime",
+      "bee on sunflower"
+     ],
+     "on_screen": "Daytime Pollinators",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    },
+    {
+     "narration": "In contrast, night-blooming plants open after sunset. Some species rely on large sphinx moths or other nocturnal visitors.",
+     "visual_query": [
+      "night blooming flower",
+      "moth near flower"
+     ],
+     "on_screen": "Night Pollinators",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    },
+    {
+     "narration": "The baobab is pollinated by fruit bats. It starts blooming in the late afternoon.",
+     "visual_query": [
+      "baobab tree sunset",
+      "fruit bat flying"
+     ],
+     "on_screen": "Baobab and Bats",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    },
+    {
+     "narration": "These flowers have a brief life. They are dead within twenty-four hours.",
+     "visual_query": [
+      "wilting flower close up",
+      "flower petals dropping"
+     ],
+     "on_screen": "Transient Blooms",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    },
+    {
+     "narration": "As daylight fades, forests undergo a profound transition. Trees shift their biological priorities from food production to rest. Leaves that spent the sunny hours capturing light energy and converting it into sugars through photosynthesis now slow their work.",
+     "visual_query": [
+      "forest canopy at dusk",
+      "deciduous tree leaves at twilight",
+      "evergreen tree crown against evening sky"
+     ],
+     "on_screen": "Day and Night Cycles",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "This daily rhythm is written into the lives of woody perennials that can reach several thousand years of age. Some trees are deciduous, shedding their leaves at the end of the growing season. Others are evergreen, keeping their green foliage throughout the year.",
+     "visual_query": [
+      "forest canopy at dusk",
+      "deciduous tree leaves at twilight",
+      "evergreen tree crown against evening sky"
+     ],
+     "on_screen": "Day and Night Cycles",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "The spreading top of a tree, including its branches and leaves, forms the crown. High above the forest floor, these leafy crowns create a continuous canopy layer as night settles in over the woods.",
+     "visual_query": [
+      "forest canopy at dusk",
+      "deciduous tree leaves at twilight",
+      "evergreen tree crown against evening sky"
+     ],
+     "on_screen": "Day and Night Cycles",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  },
+  {
+   "title": "Flowers in the Dark",
+   "scenes": [
+    {
+     "narration": "Many plants open their flowers during the daytime. These diurnal plants follow the rhythm of the sun. Other plants bloom when the sun goes down.",
+     "visual_query": [
+      "sunflowers blooming day",
+      "diurnal flowers open"
+     ],
+     "on_screen": "Diurnal Flowers",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    },
+    {
+     "narration": "Plants that bloom during the nighttime are nocturnal. The timing of flower opening relates to the time at which preferred pollinators forage.",
+     "visual_query": [
+      "night blooming flowers",
+      "nocturnal plant blossoms"
+     ],
+     "on_screen": "Night-Blooming Plants",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    },
+    {
+     "narration": "Sunflowers open during the day to attract bees. In contrast, the night-blooming cereus opens at night to attract large sphinx moths.",
+     "visual_query": [
+      "sunflower bee",
+      "night blooming cereus flower"
+     ],
+     "on_screen": "Day and Night Pollinators",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    },
+    {
+     "narration": "Most angiosperm plants are visited by various insects. A flower adapts its phenology to the most effective pollinators active in the dark.",
+     "visual_query": [
+      "angiosperm flower night",
+      "nocturnal insect pollination"
+     ],
+     "on_screen": "Adapting to Pollinators",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    },
+    {
+     "narration": "The baobab is one such remarkable tree. It is pollinated by fruit bats and starts blooming in the late afternoon hours.",
+     "visual_query": [
+      "baobab tree flower",
+      "baobab blossom night"
+     ],
+     "on_screen": "The Baobab Tree",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    },
+    {
+     "narration": "These nocturnal blossoms have a very brief life. The flowers are dead within twenty-four hours after they open in the dark.",
+     "visual_query": [
+      "baobab flower close up",
+      "wilting night flower"
+     ],
+     "on_screen": "Brief Nocturnal Life",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    },
+    {
+     "narration": "In the cool darkness, flowers adjust their timing to meet the creatures of the night. Across the world, forests hold diverse species, from towering hardwoods to quiet palms. Each tree finds its own rhythm in the dark, waiting for the moon to rise while leaves capture the gentle night air.",
+     "visual_query": [
+      "night forest canopy calm",
+      "soft moonlight on tree leaves"
+     ],
+     "on_screen": "Nighttime in the Forest",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Forests hold vast numbers of mature trees across the planet. Most of these tree species are angiosperms. These flowering plants have their seeds enclosed inside fruit. Other trees are gymnosperms, carrying their seeds in open structures like cones. Each quiet tree quietly shapes its own world.",
+     "visual_query": [
+      "forest canopy at twilight",
+      "pine cones on a tree branch"
+     ],
+     "on_screen": "Angiosperms and Gymnosperms",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  },
+  {
+   "title": "Bat Pollination",
+   "scenes": [
+    {
+     "narration": "As the daylight fades into the quiet evening, some remarkable trees begin to prepare for the night. They open their delicate blossoms just as the sun goes down.",
+     "visual_query": [
+      "evening tree canopy silhouette",
+      "blooming tree flowers at dusk"
+     ],
+     "on_screen": "Flowers in the Dark",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    },
+    {
+     "narration": "Trees like the grand baobab start to bloom in the late afternoon. Their timing is carefully matched to the habits of nighttime visitors.",
+     "visual_query": [
+      "baobab tree silhouette sunset",
+      "baobab tree flowers"
+     ],
+     "on_screen": "Baobab Tree Blooming",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    },
+    {
+     "narration": "These night-blooming flowers are specially adapted for pollinators like fruit bats. The blossoms open up to welcome them as the forest settles into darkness.",
+     "visual_query": [
+      "fruit bat near tree flowers",
+      "nocturnal tree blossom close up"
+     ],
+     "on_screen": "Bat Pollination",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    },
+    {
+     "narration": "Life continues in the quiet canopy after dark. The baobab flowers complete their brief and gentle cycle, lasting only for a single day before fading away.",
+     "visual_query": [
+      "baobab flower at night",
+      "night forest canopy"
+     ],
+     "on_screen": "A Brief Cycle",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    },
+    {
+     "narration": "Most flowering plants are diurnal, opening their colorful petals during the daytime to welcome busy bees. But nocturnal plants like the baobab adapt their phenology to nocturnal visitors. Their delicate blooms are carefully timed for fruit bats. These twilight flowers open in the late afternoon. They complete their brief cycle within twenty four hours before gently fading away in the morning light.",
+     "visual_query": [
+      "night blooming baobab tree flowers",
+      "fruit bats pollinating flowers at night"
+     ],
+     "on_screen": "Night Pollination",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "In these drier savanna regions where the canopy stays open, sunlight reaches the ground below. Grass and scrub cover the earth in these spaces. Acacia and baobab trees thrive in this climate where rain is less frequent. They are well adapted to live in these drier areas of the world.",
+     "visual_query": [
+      "acacia and baobab trees in open savanna",
+      "grass and scrub under open canopy"
+     ],
+     "on_screen": "Savanna Adaptation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  },
+  {
+   "title": "Forest Habitats",
+   "scenes": [
+    {
+     "narration": "Trees and forests offer a home for many different kinds of living things. They provide vital space for numerous species of plants and animals to thrive.",
+     "visual_query": [
+      "dense forest canopy",
+      "wildlife in woods"
+     ],
+     "on_screen": "Forest Habitats",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Some environments grow exceptionally rich in variety. Tropical rainforests stand among the most biodiverse habitats found anywhere in the world.",
+     "visual_query": [
+      "tropical rainforest green",
+      "lush jungle foliage"
+     ],
+     "on_screen": "Biodiverse Rainforests",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Standing quietly in the dark, the quiet woods provide gentle shelter. Countless creatures find refuge within the branching arms of ancient trees.",
+     "visual_query": [
+      "trees at night",
+      "forest shadows"
+     ],
+     "on_screen": "Quiet Shelter",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Deep within these woodlands, countless living things find what they need to survive. The rich canopy above provides shade and protective shelter for various species. Down below, the earth supports delicate flora and bustling fauna alike.",
+     "visual_query": [
+      "dense forest canopy from below at twilight",
+      "forest floor with small plants and gentle shadows"
+     ],
+     "on_screen": "Habitats in the Forest",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Some forest environments grow exceptionally rich in variety. South America holds a large share of the world's tree species, housing remarkable biodiversity among its rolling green landscapes.",
+     "visual_query": [
+      "lush green South American rainforest at dusk",
+      "diverse foliage resting quietly in soft light"
+     ],
+     "on_screen": "Biodiverse Woodlands",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Across the globe, from tropical regions to temperate zones, trees form stable communities. They create quiet homes where plants and animals share the gentle darkness of the night.",
+     "visual_query": [
+      "wide temperate forest under a calm night sky",
+      "tranquil tree branches swaying softly in the dark"
+     ],
+     "on_screen": "Quiet Habitats",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Deep within the forest, towering trees create a stable community under the dark sky. Their woody trunks provide vital structural strength. Below the earth, a network of roots anchors each plant firmly in place. These roots reach deep into the soil to gather moisture and necessary nutrients. Nearby, delicate flora and resting fauna share this quiet nocturnal habitat.",
+     "visual_query": [
+      "forest roots in the dark soil",
+      "mossy tree trunk at night"
+     ],
+     "on_screen": "Forest Habitats",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  },
+  {
+   "title": "Climate Moderation",
+   "scenes": [
+    {
+     "narration": "Trees play a significant role in moderating the climate. They gently remove carbon dioxide from the surrounding atmosphere.",
+     "visual_query": [
+      "forest canopy daylight",
+      "green tree leaves close up"
+     ],
+     "on_screen": "Climate Moderation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "As they stand quietly in the forest, trees store large quantities of carbon safely within their tissues.",
+     "visual_query": [
+      "thick tree trunk bark",
+      "wood rings cross section"
+     ],
+     "on_screen": "Carbon Storage",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Forests cover vast areas of the planet, housing trillions of trees that quietly absorb carbon. This carbon is locked safely within woody tissues, helping to regulate the global climate. Beneath the soil, a hidden world supports this growth.",
+     "visual_query": [
+      "dense green forest canopy at dusk",
+      "close up of tree roots in rich forest soil"
+     ],
+     "on_screen": "Climate Moderation and Underground Networks",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Root systems anchor each tree while actively drawing up moisture and essential nutrients from the earth. Fungi intertwine with these roots in a quiet, mutual partnership. The fungal threads transfer minerals to the tree, while receiving the sweet products of photosynthesis in return.",
+     "visual_query": [
+      "dense green forest canopy at dusk",
+      "close up of tree roots in rich forest soil"
+     ],
+     "on_screen": "Climate Moderation and Underground Networks",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "This ancient network stretches far beneath the dark forest floor, linking separate trees together in a shared community. Through this underground web, trees and fungi exchange nourishment in the stillness of the night.",
+     "visual_query": [
+      "dense green forest canopy at dusk",
+      "close up of tree roots in rich forest soil"
+     ],
+     "on_screen": "Climate Moderation and Underground Networks",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Forests stretch across diverse regions of our world. Tropical and subtropical zones hold nearly half of all mature trees. Temperate and boreal forests add billions more to this vast living network. Trillions of trees stand quietly under the night sky. Each one plays a part in capturing carbon from the air.",
+     "visual_query": [
+      "dense forest canopy under moonlight",
+      "tranquil nighttime woods wide shot"
+     ],
+     "on_screen": "Global Forest Cover",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Forests face ongoing challenges in the modern world. In many regions, woodlands shrink as people clear land for agriculture. Yet these enduring plants continue to regulate the air and moderate the climate.",
+     "visual_query": [
+      "dense forest canopy under moonlight",
+      "gentle mist moving through dark woods"
+     ],
+     "on_screen": "Climate Moderation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  },
+  {
+   "title": "Long Lives",
+   "scenes": [
+    {
+     "narration": "Trees tend to be long-lived organisms in the natural world. They stand quietly through changing seasons and passing years.",
+     "visual_query": [
+      "ancient tree trunk forest",
+      "tall forest canopy trees"
+     ],
+     "on_screen": "Long Lives",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Some individual trees can reach several thousand years old. They witness centuries unfold while remaining deeply rooted in the quiet earth.",
+     "visual_query": [
+      "ancient bristlecone pine tree",
+      "old gnarled tree bark"
+     ],
+     "on_screen": "Ancient Trees",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "This immense longevity allows them to stand as living testaments to time. They grow slowly and steadily through the quiet darkness.",
+     "visual_query": [
+      "tree rings cross section",
+      "forest at night moonlight"
+     ],
+     "on_screen": "Centuries of Growth",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Their durable wood and protective bark help shield them through the ages. They endure while generations of other plants come and go.",
+     "visual_query": [
+      "thick tree bark texture",
+      "deep forest woods"
+     ],
+     "on_screen": "Enduring Resilience",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "In the still night air, these ancient pillars rest. They hold memories of a distant past within their massive trunks.",
+     "visual_query": [
+      "massive tree trunk night",
+      "dark quiet forest"
+     ],
+     "on_screen": "Quiet Giants",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Their long lives connect the ancient earth to the present moment. They remain peaceful silent guardians of the sleeping forest.",
+     "visual_query": [
+      "peaceful forest canopy",
+      "trees under starry night"
+     ],
+     "on_screen": "Silent Guardians",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Some individuals among these woody plants can reach ages spanning several thousand years. They grow slowly and steadily as perennial organisms with elongated stems. Through secondary growth, their massive trunks thicken outward year after year. Durable wood provides the strength needed to tower high above other plants. Protective bark shields the living tissues from harm as centuries pass quietly.",
+     "visual_query": [
+      "ancient tree trunk close up night",
+      "thick bark and wood rings soft light"
+     ],
+     "on_screen": "Centuries of Growth",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Some individuals among these woody plants can reach ages spanning several thousand years. They grow slowly and steadily as perennial organisms with elongated stems. Through secondary growth, their massive trunks thicken outward year after year. Durable wood provides the strength needed to tower high above other plants. Protective bark shields the living tissues from harm as centuries pass quietly.",
+     "visual_query": [
+      "ancient tree trunk closeup bark",
+      "tall forest trees reaching upward"
+     ],
+     "on_screen": "Ancient Trees",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  },
+  {
+   "title": "Quiet Canopies",
+   "scenes": [
+    {
+     "narration": "High above the forest floor, the uppermost layer of the woods forms a vast and gentle realm. This peaceful zone is known as the canopy.",
+     "visual_query": [
+      "forest canopy aerial view",
+      "treetops against sky"
+     ],
+     "on_screen": "Quiet Canopies",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Here, the spreading tops of the trees meet one another. Branches and leaves interlock to create a continuous, rolling expanse of green.",
+     "visual_query": [
+      "interlocking tree crowns",
+      "forest canopy from above"
+     ],
+     "on_screen": "Spreading Tree Crowns",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "In the deepening quiet of the evening, the high canopy settles into stillness. The leaves rest after a long day of gathering sunlight.",
+     "visual_query": [
+      "tree leaves at dusk",
+      "peaceful forest canopy"
+     ],
+     "on_screen": "Resting Foliage",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Gentle breezes move softly through the uppermost branches. The crowns sway in slow motion under the darkening night sky.",
+     "visual_query": [
+      "treetops swaying gently",
+      "night sky through branches"
+     ],
+     "on_screen": "Night Breezes",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "This high ceiling shelters the entire woodland below. In the quiet darkness, the upper forest rests in deep and peaceful slumber.",
+     "visual_query": [
+      "dark forest canopy",
+      "peaceful woodland at night"
+     ],
+     "on_screen": "Protected Woods",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Deep in the canopy, the leaves rest after capturing light energy through photosynthesis. They convert this sunlight into sugars, providing food for the tree's growth and development. Now, under the dark sky, that food production pauses. The crown of the tree remains quiet and still.",
+     "visual_query": [
+      "forest canopy at night",
+      "tree leaves in moonlight",
+      "interlocking tree branches overhead"
+     ],
+     "on_screen": "Quiet Canopies",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Strong woody tissues give the tall branches structural strength. This allows them to spread their foliage far above the ground. In this calm upper layer, water and nutrients continue to move slowly through the plant's vascular system.",
+     "visual_query": [
+      "forest canopy at night",
+      "tree leaves in moonlight",
+      "interlocking tree branches overhead"
+     ],
+     "on_screen": "Quiet Canopies",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "The canopy stands as a peaceful green expanse, resting safely in the quiet night.",
+     "visual_query": [
+      "forest canopy at night",
+      "tree leaves in moonlight",
+      "interlocking tree branches overhead"
+     ],
+     "on_screen": "Quiet Canopies",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  },
+  {
+   "title": "Resting Woods",
+   "scenes": [
+    {
+     "narration": "As the sun goes down, the forest settles into stillness. The busy hours of daylight fade away. A calm atmosphere spreads through the trees.",
+     "visual_query": [
+      "forest at dusk",
+      "trees in twilight"
+     ],
+     "on_screen": "Resting Woods",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    },
+    {
+     "narration": "The broad branches and spreading crowns become quiet. Leaves that captured sunlight all day now rest in the cooling night air.",
+     "visual_query": [
+      "tree crown silhouette",
+      "leaves at night"
+     ],
+     "on_screen": "Quiet Crowns",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Deep below the surface, the wide-spreading root systems slow their active uptake. The hidden network of roots and fungi enters a peaceful state.",
+     "visual_query": [
+      "tree roots underground",
+      "forest soil night"
+     ],
+     "on_screen": "Underground Rest",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "The protective layers of bark stand silent sentinel. The tall trunks, made of strong woody tissue, hold their positions in the dark.",
+     "visual_query": [
+      "tree bark texture",
+      "dark tree trunk"
+     ],
+     "on_screen": "Protective Bark",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Inside the vascular pathways, the movement of water slows down. The entire woody plant rests from the demands of transpiration.",
+     "visual_query": [
+      "wood grain close up",
+      "forest shadow"
+     ],
+     "on_screen": "Vascular Rest",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Billions of mature trees stand together in the dark. From the temperate woodlands to the great boreal forests, the woods grow completely still.",
+     "visual_query": [
+      "boreal forest night",
+      "dark woodland canopy"
+     ],
+     "on_screen": "Billions of Trees",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Ancient living organisms find peace in the night. The forest rests quietly, waiting for the return of the morning light.",
+     "visual_query": [
+      "ancient tree at night",
+      "starry night forest"
+     ],
+     "on_screen": "Sleeping Forest",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "In the dark stillness, massive root networks lie linked together beneath the soil. Mycorrhizal fungi form a mutualistic relationship with the tree roots, creating a quiet underground web. The fungus helps protect the trees and transfers nutrients in the silent earth.",
+     "visual_query": [
+      "forest floor roots and fungi at night",
+      "baobab tree at dusk"
+     ],
+     "on_screen": "Resting Woods",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Some plants open their flowers during the daytime while others bloom at night. The baobab starts blooming in the late afternoon, pollinated by fruit bats. Its flowers are dead within twenty-four hours.",
+     "visual_query": [
+      "forest floor roots and fungi at night",
+      "baobab tree at dusk"
+     ],
+     "on_screen": "Resting Woods",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Around the world, millions of mature trees stand quietly in the cooling dark, resting until the morning sun returns.",
+     "visual_query": [
+      "forest floor roots and fungi at night",
+      "baobab tree at dusk"
+     ],
+     "on_screen": "Resting Woods",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  },
+  {
+   "title": "Sleeping Forest",
+   "scenes": [
+    {
+     "narration": "As darkness falls, the forest enters a state of rest. The bustling activity of the day gives way to stillness. Yet beneath the quiet surface, unseen processes continue gently in the dark.",
+     "visual_query": [
+      "dark forest canopy at night",
+      "tranquil nighttime woods"
+     ],
+     "on_screen": "Sleeping Forest",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Deep in the soil, roots remain active in the dark. They quietly absorb moisture and nutrients. Fungal networks silently transfer resources from one tree to another without pause.",
+     "visual_query": [
+      "tree roots underground",
+      "mycorrhizal fungal network"
+     ],
+     "on_screen": "Subterranean Activity",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Inside the woody trunks, hydraulic pressure slowly adjusts. Water continues its long journey upward through the xylem. Vascular systems maintain their delicate balance through the quiet night hours.",
+     "visual_query": [
+      "tree trunk cross section",
+      "wood vascular tissue"
+     ],
+     "on_screen": "Vascular Systems",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Chemical cues and electrical signals drift softly through the tissues. These internal messages help the tree maintain its steady homeostasis. The living cells remain interconnected in the dark.",
+     "visual_query": [
+      "plant cells microscopic view",
+      "tree bark texture"
+     ],
+     "on_screen": "Internal Signaling",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "Some specialized flowers bloom in the dark to welcome nocturnal visitors. Fruit bats and moths arrive to feed and pollinate. Life persists in the shadows under the quiet canopy.",
+     "visual_query": [
+      "night blooming flowers",
+      "bat pollination at night"
+     ],
+     "on_screen": "Night Pollination",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    },
+    {
+     "narration": "The sleeping forest rests in deep tranquility. Millions of years of evolution have shaped this quiet rhythm. Trees endure and grow, holding carbon and moderating the climate through the night.",
+     "visual_query": [
+      "peaceful forest silhouette",
+      "starry night over trees"
+     ],
+     "on_screen": "Quiet Rhythms",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Some trees rely on specific timing for reproduction as darkness takes over. The baobab begins to bloom in the late afternoon. This night-blooming process adapts to welcome fruit bats as pollinators. These flowers complete their cycle quickly. They are dead within twenty-four hours.",
+     "visual_query": [
+      "baobab tree flowers blooming at dusk",
+      "fruit bat visiting a night-blooming flower"
+     ],
+     "on_screen": "Night-Blooming Trees",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    }
+   ]
+  },
+  {
+   "title": "Conclusion",
+   "scenes": [
+    {
+     "narration": "As the night deepens, the vast forest rests quietly under the canopy. Trillions of trees stand tall in the darkness, anchored by their deep roots.",
+     "visual_query": [
+      "forest canopy at night",
+      "tree roots underground"
+     ],
+     "on_screen": "Quiet Forest Canopies",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Deep below the surface, hidden networks of fungi link the trees together. They silently transfer nutrients and subtle signals from one living tree to another.",
+     "visual_query": [
+      "mycorrhizal fungal network",
+      "tree roots in soil"
+     ],
+     "on_screen": "Underground Fungal Networks",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "In the cool air, faint chemical cues drift between the branches. Trees have shared airborne signals and responded to their environment for millions of years.",
+     "visual_query": [
+      "pine tree branches night",
+      "misty forest trees"
+     ],
+     "on_screen": "Airborne Signals",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Plant_communication"
+    },
+    {
+     "narration": "Some blossoms open only in the dark. They wait for night pollinators like bats to arrive, continuing their ancient cycles under the stars.",
+     "visual_query": [
+      "night blooming flowers",
+      "bat pollination tree"
+     ],
+     "on_screen": "Flowers in the Dark",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Diurnality"
+    },
+    {
+     "narration": "Through changing seasons and quiet nights, trees moderate the climate and shelter countless species, persisting as ancient guardians of the earth.",
+     "visual_query": [
+      "ancient tree trunk",
+      "forest silhouette night"
+     ],
+     "on_screen": "Long Lives of Trees",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "This is the secret life of trees. They stand in quiet endurance, breathing life into our world through both the bright day and the still night.",
+     "visual_query": [
+      "tall forest trees",
+      "sunlight through trees"
+     ],
+     "on_screen": "The Secret Life of Trees",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    },
+    {
+     "narration": "Some baobab trees start blooming in the late afternoon. Their flowers are visited by fruit bats and are dead within twenty-four hours. For millions of years, trees have used wood to provide structural strength to their trunks. This allows them to tower above other plants to compete for sunlight. They grow long-lived and tall, reaching several thousand years old.",
+     "visual_query": [
+      "baobab tree blooming at dusk",
+      "tall forest canopy under starry night"
+     ],
+     "on_screen": "Ancient Longevity",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Tree"
+    }
+   ]
+  }
+ ]
+}
