@@ -1,0 +1,2472 @@
+{
+ "topic": "The Last Days of the Dinosaurs",
+ "title": "The Last Days of the Dinosaurs: 66 Million Years of Change",
+ "summary": "A gentle journey through the final moments of the dinosaurs, the asteroid that ended them, and the new life that rose from the ashes. From the rise of the Mesozoic to the quiet dawn of mammals, this documentary paints the calm after the storm.",
+ "thumb_text": "Dark Sky, Dead Giants",
+ "tags": [
+  "dinosaurs",
+  "K-Pg extinction",
+  "Chicxulub",
+  "Mesozoic",
+  "mass extinction",
+  "asteroid impact",
+  "climate change",
+  "marine life"
+ ],
+ "sections": [
+  {
+   "title": "Hook: The Last Breath of Giants",
+   "scenes": [
+    {
+     "narration": "Long before the hush of modern night, the Earth was a vast realm of towering giants. Dinosaurs walked, roared, and nested across continents, their lives painting the planet with thunderous footsteps and hopeful skies for hundreds of all.",
+     "visual_query": [
+      "dinosaurs walking",
+      "fossil trackway",
+      "sky over plains"
+     ],
+     "on_screen": "Age of Dinosaurs",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "Yet, around sixty‑six million years ago, a quiet darkness fell. A colossal stone from the heavens struck Earth, seeding a thin, iridium‑laden layer that would shroud sunlit worlds and dim the sunrise for all night to tomorrow.",
+     "visual_query": [
+      "asteroid impact",
+      "iridium layer",
+      "darkened sky"
+     ],
+     "on_screen": "66 million years ago",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The impact carved a 180‑kilometre crater on the Yucatán Peninsula. Within minutes, granite shattered, and sulphur‑rich vapours swirled, spiralling into a veil that would choke the green breath of oceans and forests for all life.",
+     "visual_query": [
+      "Chicxulub crater",
+      "granite fragments",
+      "sulphur vapor cloud"
+     ],
+     "on_screen": "Chicxulub Impact",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Within weeks a dimming winter pressed upon the world, silencing 75% of life. Non‑avian giants, their great bones and thunder, fell silent, while the smallest feathered kin, the ancestors of birds, endured the hush for future for new history.",
+     "visual_query": [
+      "dimming winter",
+      "feathered dinosaurs"
+     ],
+     "on_screen": "End of Giants",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Cold air drifted across continents, oceans turned acidic, and the glittering plankton, the base of every meal, vanished. Yet life, stubborn and patient, began to seep through cracks, awaiting a new dawn for future world.",
+     "visual_query": [
+      "acidic oceans",
+      "plankton loss",
+      "crack earth"
+     ],
+     "on_screen": "Ocean Acidification",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "From the ashes the feathered survivors fluttered, their wings catching light through the soot‑clouds. Small mammals too emerged from burrows, their quiet steps echoing the rhythm of a planet slowly healing for new life future again.",
+     "visual_query": [
+      "feathered survivors",
+      "small mammals",
+      "burrow exit"
+     ],
+     "on_screen": "Feathered Survivors",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "Slowly the world sighed. The quiet hum of rivers, the rustle of new seedlings, and the song of distant birds stitched a tapestry of renewal. In this gentle silence a new chapter began for.",
+     "visual_query": [
+      "river hum",
+      "new seedlings",
+      "song of birds"
+     ],
+     "on_screen": "New Dawn",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    }
+   ]
+  },
+  {
+   "title": "The Age of Dinosaurs",
+   "scenes": [
+    {
+     "narration": "The Mesozoic era stretched from about 252 million years ago to 66 million years ago. It began after the greatest mass extinction, when the planet's seas and lands were reshaped by the breakup of the supercontinent Pangaea.",
+     "visual_query": [
+      "Mesozoic era timeline",
+      "Pangaea breakup map"
+     ],
+     "on_screen": "Mesozoic Era (252–66 Ma)",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "As the continents drifted apart, new oceans opened and sea levels rose. The climate warmed, creating a greenhouse world where tropical forests spread across the warm interior, while deserts marked the distant interiors of early Pangaea.",
+     "visual_query": [
+      "Pangaea breakup diagram",
+      "Greenhouse climate illustration"
+     ],
+     "on_screen": "Continental Drift & Greenhouse",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Dinosaurs first appeared in the mid‑Triassic, a few million years after the great die‑off. By the Late Triassic, they had taken over the land, outcompeting the earlier reptiles and establishing themselves as the dominant terrestrial animals.",
+     "visual_query": [
+      "Triassic dinosaur fossils",
+      "Early dinosaur skeleton"
+     ],
+     "on_screen": "Rise of Dinosaurs",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "The Jurassic period saw giants roam the earth. Long‑necked sauropods grazed vast fern prairies, while fierce theropods hunted them in the towering. Birds began to appear, feathered descendants of small theropods, hinting at future flight and the towering sky.",
+     "visual_query": [
+      "Sauropod skeleton",
+      "Theropod skull"
+     ],
+     "on_screen": "Jurassic Giants",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "During the Cretaceous, flowering plants replaced most conifers, reshaping the food web. Dinosaurs such as Tyrannosaurus, Triceratops and hadrosaurs filled the niches, and birds diversified into many small, feathered forms that still roam today's skies.",
+     "visual_query": [
+      "Tyrannosaurus skeleton",
+      "Triceratops skull"
+     ],
+     "on_screen": "Cretaceous Dinosaurs",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "At 66 million years ago, a massive asteroid struck the Yucatán Peninsula, creating the Chicxulub crater. This impact released a cloud of dust that blocked sunlight, causing an impact winter that ended the reign of non‑avian dinosaurs.",
+     "visual_query": [
+      "Chicxulub crater map",
+      "Impact dust cloud illustration"
+     ],
+     "on_screen": "K–Pg Impact",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Only the avian dinosaurs survived the extinction, evolving into the birds we know today. Small mammals remained, their size limited, while reptiles like crocodiles and turtles persisted, setting the stage for life in the new Cenozoic world.",
+     "visual_query": [
+      "Modern bird feathered skeleton",
+      "Crocodile fossil"
+     ],
+     "on_screen": "Survivors & New Age",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    }
+   ]
+  },
+  {
+   "title": "Dawn of the Mesozoic",
+   "scenes": [
+    {
+     "narration": "The Mesozoic era unfurled roughly 252 million years ago, a new chapter that followed the Permian–Triassic extinction, Earth's largest mass die‑off, when ninety‑six percent of marine species vanished and continents began to drift apart.",
+     "visual_query": [
+      "Mesozoic era timeline",
+      "Pangaea supercontinent"
+     ],
+     "on_screen": "Mesozoic Era",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Pangaea, the single supercontinent, started to rift, its massive crust cracking into Laurasia in the north and Gondwana in the south. New ocean basins opened slowly, reshaping coastlines dramatically and setting the stage for future seas.",
+     "visual_query": [
+      "Pangaea rift animation",
+      "Laurasia Gondwana map"
+     ],
+     "on_screen": "Pangaea Breaks",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "The climate of the early Mesozoic was a scorching greenhouse, with high atmospheric CO₂ and polar ice. Heat and endless baked vast interior deserts, while tropical rainforests flourished along emerging coastlines, sustaining a growing diversity of life.",
+     "visual_query": [
+      "Greenhouse climate illustration",
+      "CO2 greenhouse effect"
+     ],
+     "on_screen": "Greenhouse Climate",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "In the earliest Triassic, deserts stretched across Pangaea’s interior, home to hardy survivors like Lystrosaurus and extinct amphibians. These pioneers revived ecosystems that had been devastated by the Great Dying, slowly rebuilding marine communities as well.",
+     "visual_query": [
+      "Lystrosaurus fossils",
+      "Triassic desert landscape"
+     ],
+     "on_screen": "Triassic Desert",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "By the Late Triassic, they had become the dominant terrestrial vertebrates across the drifting continents, outcompeting all other reptiles and establishing new ecosystems that would shape the Mesozoic vast green world of life forever.",
+     "visual_query": [
+      "Early dinosaur skeleton",
+      "Triassic fauna"
+     ],
+     "on_screen": "Dominant Dinosaurs",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Gymnosperms like cycads, ginkgoes, and conifers dominated the Mesozoic forests, their towering trunks and broad leaves forming deep lush canopies. Flowering plants would not appear until the early Cretaceous, long after dinosaurs had claimed the bright skies.",
+     "visual_query": [
+      "Gymnosperm forest",
+      "cycad tree"
+     ],
+     "on_screen": "Gymnosperm Forest",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Thus the dawn of the Mesozoic set the stage for a green, warm world in vast where reptiles ruled, continents drifted, and life would soon blossom into the spectacular age of dinosaurs that would dominate for 186 million years bright.",
+     "visual_query": [
+      "Dinosaurs roaming",
+      "Mesozoic landscapes"
+     ],
+     "on_screen": "Dinosaurs Roam",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    }
+   ]
+  },
+  {
+   "title": "Triassic Revival",
+   "scenes": [
+    {
+     "narration": "After the Permian die‑off, the Triassic dawns. In Pangaea’s vast interior, deserts stretch under a hot sky, and the first reptiles stir from cooling seas toward new horizons in the shifting wilderness.",
+     "visual_query": [
+      "Triassic desert landscape",
+      "Pangaea interior map",
+      "hot sky panorama"
+     ],
+     "on_screen": "Triassic Dawn",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "The first dinosaurs appear in the Early Triassic, alongside Lystrosaurus and other survivors. These small, bipedal reptiles hold erect legs, hinting at a future dominance over the land in a warming world.",
+     "visual_query": [
+      "early dinosaur skeleton",
+      "Lystrosaurus fossil",
+      "bipedal reptile illustration"
+     ],
+     "on_screen": "First Dinosaurs",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "Early ecosystems balance on fragile scales. Amphibians, fish, and algae thrive in flooded basins, while insect life buzzes over the sparse pine forests that begin to blanket the drying interior first time.",
+     "visual_query": [
+      "Paleotropical forest",
+      "Amphibian pool",
+      "insect swarm"
+     ],
+     "on_screen": "Early Ecosystems",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Crocodilians emerge, stretching long snouts across riverbanks, while dinosaur clades begin to diversify. Competition with large amphibians intensifies, reshaping freshwater habitats into corridors that favor reptilian speed and agility in the basin.",
+     "visual_query": [
+      "crocodilian river",
+      "dinosaurs crossing",
+      "freshwater habitat"
+     ],
+     "on_screen": "Reptile Rivalry",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "A hot greenhouse climate crowns the Triassic, with deserts baked by low rainfall. Red beds and evaporite deposits like halite mark the dry interior, yet brief Carnian pluvial events bring brief rains.",
+     "visual_query": [
+      "red bed sediment",
+      "halite evaporite",
+      "Carnian rain illustration"
+     ],
+     "on_screen": "Dry Interior",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Herrerasaurus strides the sand, a small theropod with sharp claws. Nearby, early sauropodomorphs lumber slowly, hinting at future giants while both share a world scarred by fire and dust in the desert.",
+     "visual_query": [
+      "Herrerasaurus model",
+      "sauropodomorph skeleton",
+      "herbivore early dinosaur"
+     ],
+     "on_screen": "Early Giants",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "Tiny mammals, barely fifteen kilograms, roam alongside dinosaurs, their bodies small but brains grow. Insects thrive, feeding on algae and pollen, while trees of conifers and cycads slowly reclaim the scorched earth.",
+     "visual_query": [
+      "small mammal fossil",
+      "conifer tree",
+      "insect feeding on pollen"
+     ],
+     "on_screen": "Mammal & Insect",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "Thus the Triassic revival breathes life into a barren continent. From beginnings, dinosaurs and their allies begin to weave a tapestry of diverse ecosystems, setting the stage for the Age of Dinosaurs.",
+     "visual_query": [
+      "Triassic landscape panorama",
+      "dinosaur track marks",
+      "barren continent"
+     ],
+     "on_screen": "Triassic Revival",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    }
+   ]
+  },
+  {
+   "title": "Jurassic Seas and Skies",
+   "scenes": [
+    {
+     "narration": "During the Early Jurassic, seas rose, flooding coastal plains and creating shallow habitats. Tropical humidity increased, reshaping the planet’s climate and giving rise to new marine ecosystems that supported diverse life forms.",
+     "visual_query": [
+      "Early Jurassic sea level rise diagram",
+      "tropical humid climate illustration"
+     ],
+     "on_screen": "Early Jurassic seas",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Marine reptiles thrived in these seas. Plesiosaurs glided with long necks, ichthyosaurs swam sleekly, and ammonites multiplied, filling the underwater world with diverse predators and scavengers living in coral reefs.",
+     "visual_query": [
+      "plesiosaur skeleton",
+      "ichthyosaur swimming"
+     ],
+     "on_screen": "Marine reptiles",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "The first true crocodiles emerged, dominating freshwater habitats and pushing large amphibians toward extinction, asserting their role as formidable predators of the era, shaping river ecosystems.",
+     "visual_query": [
+      "first true crocodile fossil",
+      "crocodile evolution timeline"
+     ],
+     "on_screen": "First true crocodiles",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Rising seas carved the Atlantic seaway, linking continents and providing a corridor for marine reptiles, fostering new ecological interactions across the expanding shallow waters that connected distant shores.",
+     "visual_query": [
+      "Atlantic seaway map",
+      "shallow sea corridor"
+     ],
+     "on_screen": "Atlantic seaway",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Early mammals appeared: small mammaliaforms like Castorocauda adapted to swimming, while Fruitafossor foraged for insects, carving out their own ecological niches in diverse habitats across floodplains.",
+     "visual_query": [
+      "Castorocauda skeleton",
+      "Fruitafossor illustration"
+     ],
+     "on_screen": "Early mammals",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Mammals remained small in the Mesozoic, rarely exceeding a domestic cat’s weight, thriving in the shadows of giant reptiles and exploiting niches larger predators could not reach, especially in forests.",
+     "visual_query": [
+      "small Mesozoic mammal",
+      "Mesozoic mammal size comparison"
+     ],
+     "on_screen": "Mammals small",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "Marine reptiles and early mammals coexisted, with reptiles hunting fish and large prey, while mammals scavenged carrion, ate insects, and burrowed, showcasing diverse survival strategies across varied ecosystems and seasonal food webs.",
+     "visual_query": [
+      "marine reptile ecosystem",
+      "Mesozoic marine food web"
+     ],
+     "on_screen": "Coexistence",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Rising shallow seas influenced terrestrial flora; conifers and cycads dominated forests, while increasing humidity supported early flowering plants that would later replace gymnosperms as the dominant life form on Earth, reshaping ecosystems.",
+     "visual_query": [
+      "Mesozoic conifer forest",
+      "cycad fossil"
+     ],
+     "on_screen": "Mesozoic flora",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    }
+   ]
+  },
+  {
+   "title": "Rise of the Giant Herbivores",
+   "scenes": [
+    {
+     "narration": "In the warm, humid skies of the Middle Jurassic, the earth was a tapestry of towering trees and swaying ferns. Here, the first giants walked, their long necks brushing the treetops as they grazed and whispering.",
+     "visual_query": [
+      "Jurassic forest ferns",
+      "sauropod silhouette"
+     ],
+     "on_screen": "Middle Jurassic Giants",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Brachiosaurus, with its high shoulder height, could reach the tallest conifers. Its massive body, supported by sturdy legs, moved slowly through the forest, leaving deep footprints that would later be preserved in stone.",
+     "visual_query": [
+      "Brachiosaurus skeleton",
+      "conifer forest"
+     ],
+     "on_screen": "Brachiosaurus",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "Diplodocus, slender and elongated, swept across fern prairies. Its long tail acted as a counterbalance, and its jaws were adapted to strip leaves from low branches. It moved with a rhythmic, almost graceful gait.",
+     "visual_query": [
+      "Diplodocus skeleton",
+      "fern prairie"
+     ],
+     "on_screen": "Diplodocus",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "The forests themselves were a mosaic of coniferous trees, cycads, and ginkgoes, interspersed with ferns that carpeted the forest floor. The air was thick with the scent of resin and damp earth.",
+     "visual_query": [
+      "coniferous forest",
+      "cycad plant"
+     ],
+     "on_screen": "Forest Mosaic",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "These towering herbivores fed on the lowest branches and ground foliage, indirectly shaping the forest structure. Their massive droppings fertilized the soil, encouraging new growth and creating a cycle of renewal.",
+     "visual_query": [
+      "sauropod droppings",
+      "forest soil"
+     ],
+     "on_screen": "Herbivore Cycle",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "While predators like Allosaurus prowled the same landscapes, the sauropods moved in herds, their numbers providing safety. Together, they painted a picture of a balanced ecosystem in the age of dinosaurs.",
+     "visual_query": [
+      "Allosaurus predator",
+      "herd of sauropods"
+     ],
+     "on_screen": "Herbivore & Predator",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "These colossal creatures ruled the land until the end of the Mesozoic. Their footprints and bones remain as silent witnesses to a time when giants walked beneath a canopy of endless green.",
+     "visual_query": [
+      "fossil footprints",
+      "Mesozoic era"
+     ],
+     "on_screen": "Last Giants",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    }
+   ]
+  },
+  {
+   "title": "The Feathered Dawn",
+   "scenes": [
+    {
+     "narration": "In the late Jurassic skies, the first feathered dinosaurs took to the air. Small, bipedal, and covered with hair‑like filaments, they were the ancestors of all modern birds in the sky.",
+     "visual_query": [
+      "Archaeopteryx skeleton",
+      "feathered dinosaur in flight"
+     ],
+     "on_screen": "First feathered dinosaurs",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "Archaeopteryx, discovered in Germany, bridges the gap. Its fossil shows a mix of reptilian teeth and a feathered wing, proving that flight evolved within theropod dinosaurs in the Late Jurassic epoch time.",
+     "visual_query": [
+      "Archaeopteryx fossil",
+      "German Late Jurassic rock"
+     ],
+     "on_screen": "Archaeopteryx discovery",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "Feathers began as insulating bristles, later forming aerodynamic membranes. The lightweight skeleton and strong breast muscles enabled powered flight, while the high metabolism of theropods matched the energy demands of the sky.",
+     "visual_query": [
+      "feathered wing membrane",
+      "lightweight dinosaur skeleton"
+     ],
+     "on_screen": "Feather evolution",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "Later, toothless birds emerged in the Cretaceous, shedding jaws for a beak. Their feather diversity expanded, allowing niches from forest gliders to large oceanic divers, marking a new era of avian life.",
+     "visual_query": [
+      "toothless bird beak",
+      "Cretaceous bird fossil"
+     ],
+     "on_screen": "Toothless birds",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "Feathers served as camouflage, display, and thermoregulation. Some dinosaurs used bright plumage for mating rituals, while feathered skin helped maintain body temperature in the fluctuating climates of the Mesozoic in the.",
+     "visual_query": [
+      "feather camouflage",
+      "bird plumage display"
+     ],
+     "on_screen": "Feathers functions",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "Over millions of years, most dinosaur lineages vanished, but avian dinosaurs endured. Their small size, high metabolism, and flight allowed survival through mass extinctions, making birds the only living dinosaurs in the modern.",
+     "visual_query": [
+      "surviving avian dinosaur",
+      "bird flight evolution"
+     ],
+     "on_screen": "Avian survival",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "Paleontologists have catalogued over 900 distinct dinosaur genera, yet birds remain the only living representatives. Fossil feathers, wing bones, and skeletal features confirm that birds are modern feathered dinosaurs in the present.",
+     "visual_query": [
+      "fossil feathers",
+      "wing bone fossil"
+     ],
+     "on_screen": "Fossil evidence",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "Today, birds roam every continent, from Arctic tundra to tropical reefs. Their evolutionary journey from feathered dinosaurs reminds us that adaptation and resilience can turn ancient giants into gentle, flight‑enabled companions today.",
+     "visual_query": [
+      "modern bird diversity",
+      "bird species worldwide"
+     ],
+     "on_screen": "Modern birds",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    }
+   ]
+  },
+  {
+   "title": "The Late Cretaceous World",
+   "scenes": [
+    {
+     "narration": "In the waning glow of the Cretaceous, the planet cooled slowly. Temperatures fell, seas receded, and new ecological niches opened, setting stage for a flourishing of life as ancient giants adapted to the change dramatically gradually in the ancient world of",
+     "visual_query": [
+      "Late Cretaceous fossil site",
+      "Cretaceous cooling diagram",
+      "ancient dinosaur landscape"
+     ],
+     "on_screen": "Late Cretaceous",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Flowering plants, once rare, burst into dominance. Angiosperms spread across continents, replacing conifers. Their rapid diversification offered fresh food for herbivores, reshaping forests into a mosaic of blossoms and new habitats in the late Cretaceous",
+     "visual_query": [
+      "flowering plant fossil",
+      "angiosperm leaf fossil",
+      "Cretaceous forest"
+     ],
+     "on_screen": "Flowering Plants",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Among dinosaurs, giants continued to roam. Tyrannosaurus rex prowled plains, while Triceratops grazed near rivers. Smaller bipedal herbivores like hadrosaurs filled gaps, each species carving its own niche in the evolving landscape of the Late",
+     "visual_query": [
+      "Tyrannosaurus skeleton",
+      "Triceratops skull",
+      "hadrosaur herd"
+     ],
+     "on_screen": "Dinosaur Diversity",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "The cooling trend sharpened seasons; polar regions grew frigid, while equatorial zones retained warmth. Dinosaurs adapted: some shifted to semi-aquatic habits, others developed thicker fur or feathered insulation, a subtle shift in evolutionary strategy in the late epoch",
+     "visual_query": [
+      "polar ice age illustration",
+      "Cretaceous climate change",
+      "seasonal Cretaceous"
+     ],
+     "on_screen": "Cooling Trend",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Marine realms saw mosasaurs dominate, while plesiosaurs lingered in cooler waters. Coral reefs, once vibrant, faced decline as warm-water species vanished. Yet benthic foraminifera persisted, slowly rebuilding the ocean's hidden floor in the late Cretaceous",
+     "visual_query": [
+      "mosasaur skeleton",
+      "pliosaurs fossil",
+      "Cretaceous coral reef"
+     ],
+     "on_screen": "Marine Life",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Birds, the smallest dinosaurs, expanded rapidly. Enantiornithe and ornithurine forms branched into diverse niches, from soaring predators to ground foragers. Their feathered bodies allowed flight, a key advantage amid changing climates in the late epoch",
+     "visual_query": [
+      "bird skeleton",
+      "enantiornithe fossil",
+      "ornithurine bird"
+     ],
+     "on_screen": "Birds",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "As ecosystems evolved, mammals—tiny, nocturnal, and mostly herbivorous—began to occupy vacant niches. Multituberculates roamed forests, while primitive metatherians hunted insects, marking the first steps toward the diverse mammalian world of tomorrow in the late Cretaceous period",
+     "visual_query": [
+      "multituberculate skull",
+      "metatherian fossil",
+      "Cretaceous mammal"
+     ],
+     "on_screen": "Mammals",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    }
+   ]
+  },
+  {
+   "title": "Dominant Megafauna",
+   "scenes": [
+    {
+     "narration": "In the late Cretaceous, vast plains stretched across what is now North America. Here, towering dinosaurs roamed beneath a warm, greenhouse sky. Their footprints marked riverbanks, and the air thrummed with the calls of distant predators and migrating herds, and the distant mountains softly, gently.",
+     "visual_query": [
+      "late Cretaceous plains",
+      "Cretaceous dinosaur footprints",
+      "warm greenhouse sky"
+     ],
+     "on_screen": "Late Cretaceous Plains",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "At the apex of the food chain stood Tyrannosaurus rex, a massive biped with razor‑sharp teeth and powerful jaws. It stalked its prey across the same plains, its presence a reminder of the fierce competition that shaped the era through the dense forests.",
+     "visual_query": [
+      "Tyrannosaurus rex skeleton",
+      "Tyrannosaurus hunting scene",
+      "Cretaceous predator"
+     ],
+     "on_screen": "Tyrannosaurus rex",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "Large and sturdy, Triceratops walked in herds, its thick frill and three horns a shield against the predators that stalked the plains. These herbivores grazed on low‑lying ferns and early flowering plants, sustaining the ecosystem's balance in the warm grasslands.",
+     "visual_query": [
+      "Triceratops herd",
+      "Triceratops frill",
+      "Cretaceous herbivore"
+     ],
+     "on_screen": "Triceratops herd",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "Ankylosaurus, armored with a bony club, moved slowly across the same grasslands. Its plated back and tail shielded it from the sharp teeth of tyrants, turning even the fiercest attack into a cautious retreat through the dusty plains.",
+     "visual_query": [
+      "Ankylosaurus skeleton",
+      "Ankylosaurus tail club",
+      "Cretaceous armored dinosaur"
+     ],
+     "on_screen": "Ankylosaurus",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "The late Cretaceous was a tapestry of giants. Sauropods stretched toward the canopy, while hadrosaurs grazed the lowlands. Predators like tyrants and smaller theropods chased the herds, their battles echoing across the warm, humid skies into the twilight dusk.",
+     "visual_query": [
+      "Sauropod forest",
+      "Hadrosaur grazing",
+      "Cretaceous predator-prey"
+     ],
+     "on_screen": "Dinosaur Interactions",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "For millions of years, these giants shaped the world, leaving tracks that whisper through the ages. Their quiet, rhythmic existence would soon be interrupted by a sudden, silent storm that would rewrite Earth's destiny deep beneath the earth's crust.",
+     "visual_query": [
+      "dinosaur tracks",
+      "quiet Cretaceous landscape",
+      "storm impact"
+     ],
+     "on_screen": "Quiet Before Storm",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    }
+   ]
+  },
+  {
+   "title": "Plants of the Era",
+   "scenes": [
+    {
+     "narration": "During the Mesozoic, forests were dominated by gymnosperms—cycads, ginkgoes, and araucarian conifers. These towering evergreens filled the green canopy while the climate stayed hot and humid.",
+     "visual_query": [
+      "conifer forest",
+      "cycad forest"
+     ],
+     "on_screen": "Mesozoic Forests",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "The Early Cretaceous, around 140 million years ago, saw the first flowering plants. Their rapid evolution replaces many older gymnosperms, reshaping ecosystems and opening new niches for herbivorous dinosaurs.",
+     "visual_query": [
+      "early angiosperm fossils",
+      "flowering plant evolution"
+     ],
+     "on_screen": "Early Cretaceous Flowering",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Conifers remained common, but their dominance waned. Angiosperms grew in abundance, extending their reach across lowland dense forests, coastal tall plains, and even some regions.",
+     "visual_query": [
+      "conifer canopy",
+      "angiosperm forest"
+     ],
+     "on_screen": "Conifer Decline",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "The diversification of flowering plants introduced new leaf shapes, seed types, and fruit forms, altering the food web and encouraging specialized herbivores to evolve.",
+     "visual_query": [
+      "leaf shape diversity",
+      "fruit form evolution"
+     ],
+     "on_screen": "Flowering Diversification",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "At the K–Pg boundary, plant life suffered a blow, with 75% of species lost. Many gymnosperm lineages vanished, but several angiosperm groups survived.",
+     "visual_query": [
+      "K–Pg boundary clay",
+      "plant extinction layer"
+     ],
+     "on_screen": "K–Pg Plant Loss",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The surviving angiosperms helped Earth’s biosphere recover, providing a stable source of food and shelter for emerging mammals, birds, and reptiles.",
+     "visual_query": [
+      "angiosperm ecosystem",
+      "mammal herbivore"
+     ],
+     "on_screen": "Angiosperm Recovery",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Gymnosperm groups such as ginkgoales, cycads, and bennettitales declined sharply. Their fossils become rarer toward the late Cretaceous, marking a clear shift in forest composition.",
+     "visual_query": [
+      "ginkgo fossil",
+      "cycad fossil"
+     ],
+     "on_screen": "Gymnosperm Decline",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Conifers persist in temperate zones, the majority of forests are dominated by angiosperms, a legacy of the Cretaceous plant revolution.",
+     "visual_query": [
+      "modern forest canopy",
+      "angiosperm tree"
+     ],
+     "on_screen": "Modern Angiosperms",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Conifers still continued to thrive in high‑altitude and arid environments, where their deep root systems exploited scarce water.",
+     "visual_query": [
+      "arid conifer forest",
+      "high altitude roots"
+     ],
+     "on_screen": "Conifer Arid",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Mesozoic forests were not uniform; dense angiosperm canopies dominated some areas, while temperate zones retained a mix of conifers and cycads.",
+     "visual_query": [
+      "tropical canopy",
+      "temperate forest mix"
+     ],
+     "on_screen": "Forest Diversity",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "The Cretaceous plant shift laid groundwork for the diversification of modern ecosystems, influencing soil chemistry, climate regulation, and the evolution of pollinators.",
+     "visual_query": [
+      "soil chemistry",
+      "pollinator evolution"
+     ],
+     "on_screen": "Cretaceous Legacy",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    }
+   ]
+  },
+  {
+   "title": "The Final Climate Shift",
+   "scenes": [
+    {
+     "narration": "In the waning Cretaceous, the planet began a slow cooling. Rivers that once glowed with tropical heat grew cooler, and the sweltering equator started to shrink in the world of our time.",
+     "visual_query": [
+      "Cretaceous river",
+      "tropical rainforest"
+     ],
+     "on_screen": "Cooling Cretaceous",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "With the cooling, tropical zones began to contract toward the equator. Regions that were once lush rainforests turned into sparse woodlands, and the warm belt that stretched across continents drew tighter ever.",
+     "visual_query": [
+      "tropical belt",
+      "rainforest contraction"
+     ],
+     "on_screen": "Tropics Shrink",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Beyond the shrinking tropics, the planet experienced growing seasonal swings. Winter nights grew longer, summer days hotter, and the rhythm of life shifted from heat to pronounced periods of warmth and chill.",
+     "visual_query": [
+      "seasonal swing",
+      "winter night"
+     ],
+     "on_screen": "Seasonal Swings",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Plants adapted to new limits, favoring drought‑tolerant species while many ferns vanished. Animals that relied on sunlight struggled, forcing predators to track shifting prey and forcing herbivores to migrate toward warm belts.",
+     "visual_query": [
+      "drought tolerant plant",
+      "animal migration"
+     ],
+     "on_screen": "Ecosystem Shift",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Scientists suggest this cooling, alongside volcanic emissions, may have weakened ecosystems before the asteroid struck. The reduced photosynthesis from dimmer skies and cooler seas set the stage for a sudden, catastrophic collapse.",
+     "visual_query": [
+      "volcanic eruption",
+      "asteroid impact"
+     ],
+     "on_screen": "Pre‑Impact Stress",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Before the final cooling, the Cretaceous world was a warm greenhouse. Sea levels high, tropical forests spanned continents, and the air held a steady, humid heat that kept oceans teeming with plankton.",
+     "visual_query": [
+      "greenhouse world",
+      "high sea level"
+     ],
+     "on_screen": "Greenhouse Era",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Early Triassic deserts gave way to humid Jurassic seas, yet the Late Cretaceous still felt the warmth. The shift from arid interior to lush coastlines shows how Earth's climate can swing dramatically.",
+     "visual_query": [
+      "Triassic desert",
+      "Jurassic sea"
+     ],
+     "on_screen": "Mesozoic Shift",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Across the globe, the cooling drew an equatorial band, while regions grew colder. This reshaped habitats, redirected migration routes, and set the planet on a path toward the mass extinction would follow.",
+     "visual_query": [
+      "equatorial band",
+      "polar region"
+     ],
+     "on_screen": "Global Cooling",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    }
+   ]
+  },
+  {
+   "title": "The Day the Sky Darkened",
+   "scenes": [
+    {
+     "narration": "A colossal asteroid, about twelve kilometers wide, slammed into Earth near present‑day Mexico. Within minutes, molten rock and dust erupted, creating the Chicxulub crater, a shockwave that rattled the planet's surface and clouds swirled across horizon.",
+     "visual_query": [
+      "asteroid impact",
+      "Chicxulub crater map",
+      "dust cloud sky"
+     ],
+     "on_screen": "Asteroid Impact",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The ejected material blanketed the sky, blocking sunlight. Within hours, daylight faded, leaving the world in twilight. Even the stars seemed dimmer, as a veil of dust drifted over continents, and the ocean reflected a glow.",
+     "visual_query": [
+      "darkened sky",
+      "dust veil",
+      "twilight horizon"
+     ],
+     "on_screen": "Sky Darkened",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The dust settled, creating a global impact winter. Temperatures plummeted, oceans cooled, and photosynthesis halted. Plants began to die, and the food chain started to unravel across land and sea in a hush that lasted months, and years.",
+     "visual_query": [
+      "global impact winter",
+      "cooling ocean",
+      "plant death"
+     ],
+     "on_screen": "Impact Winter",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The impact also vaporized sulfate‑rich rocks, sending acidic aerosols into the seas. Marine plankton, the base of oceanic food webs, suffered mass deaths, while larger creatures struggled without their primary food source in the cold, waters.",
+     "visual_query": [
+      "acidic aerosols ocean",
+      "plankton death",
+      "sea water"
+     ],
+     "on_screen": "Acidic Oceans",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Without sunlight, forests turned gray. Herbivores could not forage; carnivores followed. Many small mammals and birds, though, were less affected, surviving on insects that persisted in the darkened world amid scattered patches of lingering green today.",
+     "visual_query": [
+      "gray forest",
+      "herbivore starvation",
+      "bird insects"
+     ],
+     "on_screen": "Forest Gray",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Scientists found a thin layer of iridium‑rich clay worldwide, confirming the asteroid origin. This marker, buried beneath millions of sediment, preserves the day when the sky turned permanent twilight in every continent's earth record, a testimony.",
+     "visual_query": [
+      "iridium clay layer",
+      "sediment core",
+      "global marker"
+     ],
+     "on_screen": "Iridium Layer",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "That night, the planet endured a new darkness, a cooling pulse, and a suspended life cycle. The world would carry this change, shaping future evolution for millions of years to come in the deep, quiet earth.",
+     "visual_query": [
+      "dark planet",
+      "future evolution",
+      "millions years"
+     ],
+     "on_screen": "New Dawn",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    }
+   ]
+  },
+  {
+   "title": "The Chicxulub Impact",
+   "scenes": [
+    {
+     "narration": "In a quiet moment, a great stone from the sky drifted toward the Earth, unseen by the wandering creatures below. Its path crossed the oceans, the plains, and the clouded skies, a silent traveler in the vastness. As the world shifted beneath in quiet grace.",
+     "visual_query": [
+      "asteroid approaching Earth",
+      "plain landscape",
+      "sky horizon"
+     ],
+     "on_screen": "The Quiet Approach",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The stone measured about ten to fifteen kilometers across, a massive speck when seen from space, yet immense enough to hold billions of tons of force. Its impact would echo through the ages, but felt.",
+     "visual_query": [
+      "10km asteroid model",
+      "asteroid silhouette",
+      "space view"
+     ],
+     "on_screen": "10‑15 km Asteroid",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "When it struck, the air trembled and the ground shuddered. A fireball lit the horizon, and a shockwave rippled through the seas and forests. The shockwave traveled, a ripple through the earth’s crust for many hours.",
+     "visual_query": [
+      "impact shockwave",
+      "crater formation",
+      "fireball"
+     ],
+     "on_screen": "Impact Shockwave",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The impact carved a crater two hundred and thirty kilometers wide, discovered in the early 1990s, buried under layers of sand and stone, a testament to moment. Its walls hold clues scientists, whispering day’s bright story.",
+     "visual_query": [
+      "Chicxulub crater map",
+      "200km crater rim",
+      "crater cross-section"
+     ],
+     "on_screen": "180‑km Chicxulub",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Scientists found a thin layer of iridium in rocks worldwide, a metallic fingerprint that marked the event in the Earth’s history. It became a global marker of sudden change today for the planet now.",
+     "visual_query": [
+      "iridium layer",
+      "sediment core",
+      "geological thin layer"
+     ],
+     "on_screen": "Iridium Marker",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The cooling that followed, a dark winter in the sky, halted the sun’s light, and the planet’s food chain began to falter. Oceans turned acidic, deep skies held haze that dimmed stars, echoing across continents.",
+     "visual_query": [
+      "acidic ocean",
+      "hazy sky",
+      "dark winter"
+     ],
+     "on_screen": "Impact Winter",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Yet from this quiet depth, life adapted. Birds and small mammals emerged, stepping into a new world where the giants no longer roamed. Forests grew anew, rivers carved paths, stitching Earth together in the wake of change.",
+     "visual_query": [
+      "forest regrowth",
+      "river carving",
+      "new Earth landscape"
+     ],
+     "on_screen": "Life Rebuilds",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    }
+   ]
+  },
+  {
+   "title": "Iridium in the Clay",
+   "scenes": [
+    {
+     "narration": "In the geologic record, the moment of impact is marked by a thin layer of sediment. Scientists call this the K-Pg boundary. It can be found throughout the world in marine and terrestrial rocks.",
+     "visual_query": [
+      "geologic sediment layer rock strata",
+      "rock boundary clay layer"
+     ],
+     "on_screen": "The K-Pg Boundary",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "This boundary clay holds a quiet secret. It contains unusually high levels of the metal iridium. This rare element is far more common in asteroids than in the natural crust of the Earth.",
+     "visual_query": [
+      "clay sediment close up rock",
+      "asteroid metal rock sample"
+     ],
+     "on_screen": "Unusually High Iridium Levels",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The presence of iridium distributed globally points directly to the skies. A massive space rock struck our planet. It scattered cosmic dust across every continent, sealing the fate of the dinosaurs.",
+     "visual_query": [
+      "asteroid impact earth space art",
+      "cosmic dust in rock layer"
+     ],
+     "on_screen": "Evidence from the Skies",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Scientists have measured the thickness of the iridium layer. It is only a few centimeters thick. Yet its concentration is ten times higher than in ordinary soils. The iridium comes from the space rock.",
+     "visual_query": [
+      "iridium layer thin sediment",
+      "Chicxulub crater cross-section",
+      "asteroid impact dust cloud",
+      "granite ejected from crater"
+     ],
+     "on_screen": "Iridium concentration map",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The asteroid that struck the Yucatán Peninsula was about 12 kilometers wide. The impact created the Chicxulub crater, 180 kilometers across. The energy released was immense. It lofted dust into the atmosphere. The dust blocked sunlight. Plants could not photosynthesize. The darkness lasted years.",
+     "visual_query": [
+      "iridium layer thin sediment",
+      "Chicxulub crater cross-section",
+      "asteroid impact dust cloud",
+      "granite ejected from crater"
+     ],
+     "on_screen": "Iridium concentration map",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The cooling of the oceans followed. A 2016 drill found granite in the crater floor. The granite had been ejected in minutes. No gypsum was found. Gypsum would have turned to vapor. The vapor spread as aerosols.",
+     "visual_query": [
+      "iridium layer thin sediment",
+      "Chicxulub crater cross-section",
+      "asteroid impact dust cloud",
+      "granite ejected from crater"
+     ],
+     "on_screen": "Iridium concentration map",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "In 2019 scientists suggested the impact acidified the seas. Acid rain harmed marine life. Volcanic eruptions in the Deccan Traps may have added to the stress. Climate models favor the asteroid over volcanism. The iridium layer unites evidence from every continent.",
+     "visual_query": [
+      "iridium layer thin sediment",
+      "Chicxulub crater cross-section",
+      "asteroid impact dust cloud",
+      "granite ejected from crater"
+     ],
+     "on_screen": "Iridium concentration map",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    }
+   ]
+  },
+  {
+   "title": "The Impact Winter",
+   "scenes": [
+    {
+     "narration": "An invisible curtain falls over the planet as dust and soot tumble from the sky. The bright sun is shrouded, and the light that reaches the surface drops to a pale, dim glow.",
+     "visual_query": [
+      "stormy sky with black dust",
+      "sunlight filtered through ash"
+     ],
+     "on_screen": "Dust Curtain",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Plants that once swelled under sunlight now wither. Leaves close, chlorophyll fades, and the rhythm of photosynthesis slows to a hushed whisper. The green of forests turns to muted browns, as growth stalls.",
+     "visual_query": [
+      "barren forest after dust",
+      "withering leaves"
+     ],
+     "on_screen": "Plants Suffer",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "In the oceans, plankton—tiny suns that feed the world—are trapped beneath a veil of darkness. Their green, blue, and golden cells can no longer capture light, and the food chain that relies on them begins to falter.",
+     "visual_query": [
+      "plankton under dark water",
+      "blue algae darkened"
+     ],
+     "on_screen": "Plankton Darkness",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Without sunlight, marine algae die in waves. The ocean’s surface turns a dull gray, and the once vibrant blue fades. As the algae disappear, fish and larger predators lose their primary food source.",
+     "visual_query": [
+      "gray ocean surface",
+      "dead algae"
+     ],
+     "on_screen": "Algae Die",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The climate cools. Temperatures drop across the globe, and the thin layer of ash settles near the equator. This cold, dark winter lasts for months, preventing any significant growth of plants or plankton.",
+     "visual_query": [
+      "cold storm clouds",
+      "ash settling"
+     ],
+     "on_screen": "Global Winter",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Even the hardy lichens and mosses feel the strain. Their slow, steady photosynthesis is cut short by the darkness, and many species that had survived the heat of the Mesozoic find themselves unable to endure the new gloom.",
+     "visual_query": [
+      "lichen under ash",
+      "mosses dark"
+     ],
+     "on_screen": "Lichens Hurt",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The world waits in quiet, fragile balance. The darkness that halted photosynthesis also silences the buzzing of insects, the chirping of birds, and the rustle of leaves. Life hangs, suspended in a dim, unsteady twilight.",
+     "visual_query": [
+      "silenced insects",
+      "dark forest"
+     ],
+     "on_screen": "Quiet Twilight",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    }
+   ]
+  },
+  {
+   "title": "Acidic Oceans",
+   "scenes": [
+    {
+     "narration": "When the Chicxulub asteroid struck, it sent a huge plume of vapor and dust into the sky. The ejected material lifted enormous amounts of ash and fine particles, forming a global aerosol cloud.",
+     "visual_query": [
+      "Chicxulub impact plume",
+      "asteroid collision illustration"
+     ],
+     "on_screen": "Chicxulub Impact",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Among the ejected rocks, gypsum— a sulfate mineral— vaporized instantly. This rapid fast vaporization released sulfurous aerosols that lingered in the upper atmosphere, amplifying the cooling effect of the impact winter over the surface.",
+     "visual_query": [
+      "gypsum mineral",
+      "sulfur aerosol cloud"
+     ],
+     "on_screen": "Gypsum Vaporization",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The sudden influx of acidic aerosols lowered the pH of ocean surface waters. Oceans, already stressed by darkness, became acidic, disrupting shell formation in marine organisms, especially calcifiers in the near-surface.",
+     "visual_query": [
+      "ocean surface acidity",
+      "pH scale demonstration"
+     ],
+     "on_screen": "Ocean Acidification",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Coccolithophores, tiny algae that build calcium carbonate plates, were nearly wiped out. Their loss collapsed the base of the open‑ocean food chain, leading to cascading extinctions in the deep sea.",
+     "visual_query": [
+      "coccolithophore algae",
+      "calcium carbonate shell"
+     ],
+     "on_screen": "Coccolithophore Loss",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Without primary producers, zooplankton and fish faced starvation. The disruption of the planktonic layer forced many species to go extinct, while those on the seafloor adapted to detrital feeding, surviving for the first time.",
+     "visual_query": [
+      "zooplankton",
+      "planktonic layer collapse"
+     ],
+     "on_screen": "Plankton Collapse",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The aerosol layer also trapped solar radiation, cooling the planet for years. Acidic runoff and nutrient surges further stressed marine ecosystems, prolonging the extinction pulse across the northern hemisphere.",
+     "visual_query": [
+      "solar radiation cloud",
+      "global cooling effect"
+     ],
+     "on_screen": "Global Cooling",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Particles from the impact drifted worldwide, settling on continents and islands. The fine dust covered forests, lakes, and seas, creating a global haze that persisted for decades worldwide.",
+     "visual_query": [
+      "global haze",
+      "dust settling on continents"
+     ],
+     "on_screen": "Atmospheric Haze",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Over tens of millions of years, volcanic and biological processes gradually neutralized ocean acidity. Life rebounded, and new species filled the vacated niches, marking the dawn of the age of mammals through ever gradual adjustments.",
+     "visual_query": [
+      "ocean neutralization",
+      "marine recovery"
+     ],
+     "on_screen": "Marine Recovery",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    }
+   ]
+  },
+  {
+   "title": "Volcanoes and Other Clues",
+   "scenes": [
+    {
+     "narration": "The Deccan Traps in western India erupted during the Late Cretaceous, dramatically spewing vast volumes of basalt lava and ash clouds. These eruptions released gases that thickened the atmosphere, contributing to a gradual warming trend.",
+     "visual_query": [
+      "Deccan Traps basalt columns",
+      "Indian volcanic plateau"
+     ],
+     "on_screen": "Deccan Traps eruption",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "The continuous outpouring of basalt created a thick layer of ash and sulfur dioxide. Over millions of years the ash settled, forming a persistent haze that dimmed sunlight and altered ocean chemistry and slowed global temperatures slightly.",
+     "visual_query": [
+      "ash plume over Deccan Traps",
+      "volcanic ash layer"
+     ],
+     "on_screen": "Volcanic haze",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "Scientists modelled the climate changes from the ash and gases, finding a muted cooling effect. Those models, while significant, still showed a stronger signal from a sudden asteroid impact in 66 million years ago.",
+     "visual_query": [
+      "climate model simulation",
+      "volcanic gas impact"
+     ],
+     "on_screen": "Climate modelling",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Mesozoic"
+    },
+    {
+     "narration": "The Chicxulub impact created a 180‑kilometre crater on the Yucatán Peninsula. The blast injected dust and aerosols into the upper atmosphere, blocking sunlight for months and triggering rapid cooling for months, causing atmospheric haze.",
+     "visual_query": [
+      "Chicxulub crater map",
+      "impact crater illustration"
+     ],
+     "on_screen": "Chicxulub impact",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The darkness of the impact winter halted photosynthesis in plants and plankton. Without primary producers, food chains collapsed, and large herbivores and predators faced severe shortages across both land and sea in freshwater ecosystems and marine.",
+     "visual_query": [
+      "photosynthesis halt",
+      "plankton bloom collapse"
+     ],
+     "on_screen": "Impact winter",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "While volcanic gases contributed to long‑term climate change, evidence and modelling favour the asteroid impact as the primary trigger for the mass extinction. The timing of the impact layer aligns closely with the sudden die‑off matching the rapid mortality records.",
+     "visual_query": [
+      "impact layer thin clay",
+      "iridium anomaly"
+     ],
+     "on_screen": "Impact signature",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The combined forces of Deccan volcanism and the Chicxulub impact created a harsh, fragmented world. Yet life endured, slowly rebuilding ecosystems and paving the way for a new age of mammals and birds and hope for new life.",
+     "visual_query": [
+      "post-extinction mammals",
+      "early bird evolution"
+     ],
+     "on_screen": "New age",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    }
+   ]
+  },
+  {
+   "title": "The Extinction Wave",
+   "scenes": [
+    {
+     "narration": "At 66 million years ago, Earth felt a sudden, invisible shock. The K–Pg extinction wave swept across continents, silencing familiar sounds and plunging ecosystems into darkness for thousands of species at once.",
+     "visual_query": [
+      "ancient dinosaur skeleton",
+      "darkening sky",
+      "shocked Earth"
+     ],
+     "on_screen": "66 Ma K–Pg",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Scientists estimate that more than seventy‑five percent of all species vanished in a few weeks. Plants, insects, reptiles, and even large marine predators fell silent, leaving a skeletal landscape across the world.",
+     "visual_query": [
+      "mass extinction diagram",
+      "plant fossil",
+      "insects"
+     ],
+     "on_screen": "75% species lost",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The extinction struck all continents within weeks, but not uniformly. High‑latitude regions endured fewer losses, while low‑latitude forests and shallow seas suffered the most dramatic turnovers in terms of species in count.",
+     "visual_query": [
+      "continental map",
+      "low latitude forest",
+      "high latitude tundra"
+     ],
+     "on_screen": "Global rapid loss",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Non‑avian dinosaurs, the dominant land reptiles, disappeared overnight. Small mammals, birds, and amphibians survived, but only those feeding on detritus and insects could endure the darkened, cold nights for future generation of.",
+     "visual_query": [
+      "small mammal fossil",
+      "bird skeleton",
+      "amphibian croc"
+     ],
+     "on_screen": "Non‑avian dinosaurs gone",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Oceanic life suffered a double blow. Plankton blooms collapsed, breaking the food chain. Sharks, rays, and large bony fish fell, while coral reefs lost most of their builder species in that year.",
+     "visual_query": [
+      "plankton bloom",
+      "shark fossil",
+      "coral reef"
+     ],
+     "on_screen": "Marine collapse",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Researchers found that species in northern latitudes survived better, likely due to cooler temperatures and less intense sunlight blockage. Southern seas, however, faced harsher acidification and long‑lasting darkness during the event period.",
+     "visual_query": [
+      "northern latitude map",
+      "southern sea",
+      "acidic ocean"
+     ],
+     "on_screen": "Latitude variability",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "With photosynthesis halted, plant communities collapsed. Omnivores and insectivores survived on scavenged detritus, while strict herbivores and carnivores vanished. The planet’s new baseline was built on decay for future life forms to.",
+     "visual_query": [
+      "photosynthesis stopped",
+      "detritus food chain",
+      "herbivore extinction"
+     ],
+     "on_screen": "Food web halted",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "After the darkness lifted, ecosystems began to rebuild. Small mammals and birds exploded into new niches, while surviving reptiles and fish diversified. The planet’s pulse steadied, heralding the age of mammals of",
+     "visual_query": [
+      "mammal diversification",
+      "bird radiation",
+      "new niches"
+     ],
+     "on_screen": "Adaptive radiation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    }
+   ]
+  },
+  {
+   "title": "Terrestrial Survivors",
+   "scenes": [
+    {
+     "narration": "In the wake of the Chicxulub impact, many terrestrial species vanished. Yet, some hardy reptiles lingered, their survival linked to the resilience of detritus‑based food webs that persisted in deep rivers and lakes.",
+     "visual_query": [
+      "Crocodile in river",
+      "Detritus in stream"
+     ],
+     "on_screen": "Chicxulub Impact",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Crocodyliforms and champsosaurs were large, semi‑aquatic reptiles that thrived in freshwater habitats. Their bodies were built for scavenging, allowing them to feast on dead fish, carrion, and decaying plant matter.",
+     "visual_query": [
+      "Crocodile skeleton",
+      "Champsa fossil"
+     ],
+     "on_screen": "Crocodyliforms & Champsa",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Because rivers carry detritus from land, these reptiles had a steady source of nourishment even when the sky was darkened. The impact winter cut photosynthesis, but rich detritus remained abundant.",
+     "visual_query": [
+      "River detritus",
+      "Darkened sky"
+     ],
+     "on_screen": "Impact Winter",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Modern crocodilians can survive for months without food, a trait that helped their ancestors endure the K‑Pg boundary. Their growth allowed them to conserve energy.",
+     "visual_query": [
+      "Crocodile without food",
+      "Crocodile growth"
+     ],
+     "on_screen": "Survival Traits",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Young crocodyliforms and champsosaurs grew slowly, feeding mainly on invertebrates and dead organisms. Their diet relied on the abundant detritus that streamed into rivers, keeping them alive during the dark months.",
+     "visual_query": [
+      "Crocodile hatchling",
+      "Invertebrates in stream"
+     ],
+     "on_screen": "Young Diet",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "In contrast, strictly herbivorous mammals could not find food when photosynthesis halted. Omnivores and carrion‑eaters, however, survived because their food sources were not tied to living plants.",
+     "visual_query": [
+      "Herbivorous mammal",
+      "Omnivore"
+     ],
+     "on_screen": "Food Ties",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Stream ecosystems, unlike marine food chains, relied less on living phytoplankton. They depended on organic debris, so large reptiles that lived in rivers faced fewer losses during the extinction.",
+     "visual_query": [
+      "Stream ecosystem",
+      "Phytoplankton"
+     ],
+     "on_screen": "Detritus vs Phytoplankton",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Fossil evidence from the Tanis site shows crocodilian remains alongside other organisms, confirming that these reptiles survived the catastrophic flood that followed the impact. Their persistence illustrates the resilience of detritus‑driven food webs.",
+     "visual_query": [
+      "Tanis fossil site",
+      "Crocodilian fossils"
+     ],
+     "on_screen": "Tanis Finds",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Thus, the K‑Pg extinction reshaped life, but crocodyliforms and champsosaurs remained, a living reminder that ecosystems built on detritus can weather even the soft winter.",
+     "visual_query": [
+      "Crocodile in wetland",
+      "Resilient ecosystem"
+     ],
+     "on_screen": "Resilience",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    }
+   ]
+  },
+  {
+   "title": "The End of Non‑Avian Dinosaurs",
+   "scenes": [
+    {
+     "narration": "Around sixty‑six million years ago, the last non‑avian dinosaurs walked the Earth. Their silhouettes faded as a new epoch dawned. In the quiet, the world felt a subtle shift, a gentle closing of an ancient chapter.",
+     "visual_query": [
+      "last non-avian dinosaurs",
+      "Cretaceous fossils"
+     ],
+     "on_screen": "66 Ma End",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The extinction was not a storm but a hush. Fossils of dinosaurs appear in the late Maastrichtian layers of North America, Europe, Asia, Africa, South America, and even Antarctica, yet none survive into the next era.",
+     "visual_query": [
+      "global dinosaur extinction",
+      "Maastrichtian layer"
+     ],
+     "on_screen": "Worldwide Silence",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Scientists found a thin layer of clay rich in iridium, a metal rare on Earth but common in asteroids. This layer marks the K–Pg boundary, the fingerprint of a colossal impact that deeply reshaped the planet.",
+     "visual_query": [
+      "iridium layer",
+      "Chicxulub crater"
+     ],
+     "on_screen": "Iridium Fingerprint",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The impact tossed clouds of dust into the sky, dimming the sun. Photosynthesis faltered, plants starved, and the web of life trembled. Dinosaurs that relied on a bright world found their paths dimming slowly and gradually.",
+     "visual_query": [
+      "impact winter clouds",
+      "sun blocked"
+     ],
+     "on_screen": "Darkened Sky",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Oceans turned acidic, and planktonic life collapsed. The fire‑shrouded skies blocked light, turning seas into quiet, cold places. The rhythm of waves changed, and the creatures of the deep struggled to survive the vast silent storm.",
+     "visual_query": [
+      "acidic oceans",
+      "plankton collapse"
+     ],
+     "on_screen": "Acidic Seas",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "While the giant reptiles vanished, a few smaller lineages lingered. Birds, the only surviving dinosaurs, fluttered into new niches. Tiny mammals, once dwarfed, found freedom. Reptiles like crocodiles and turtles held their ground, adapting silently today and calmly.",
+     "visual_query": [
+      "bird skeleton fossil",
+      "tiny mammal fossils"
+     ],
+     "on_screen": "Survivors",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "In the wake of loss, life rose anew. Mammals diversified into whales, bats, and primates. Birds spread across sky and sea. The Earth, quiet after the storm, began a gentle, hopeful renaissance of living for forms today.",
+     "visual_query": [
+      "mammal evolution",
+      "bird diversification"
+     ],
+     "on_screen": "New Dawn",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    }
+   ]
+  },
+  {
+   "title": "The Survival of Birds",
+   "scenes": [
+    {
+     "narration": "After the asteroid struck, many life forms vanished. The K–Pg boundary marked the end of the Cretaceous, the loss of 75% of species, yet a few lineages survived the darkness.",
+     "visual_query": [
+      "asteroid impact crater",
+      "night sky after impact"
+     ],
+     "on_screen": "K–Pg extinction",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Birds are the only surviving dinosaurs. They are feathered theropods that evolved from small, agile hunters in the Late Jurassic, and they remained small enough to fly, avoiding the catastrophic heat and starvation that killed larger reptiles.",
+     "visual_query": [
+      "feathered dinosaur",
+      "bird skeleton fossil"
+     ],
+     "on_screen": "Surviving dinosaurs",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "These early birds were already diversifying by the Cretaceous. Fossils such as Enantiornithes show that feathered aviators occupied forests, cliffs, and even marine environments, hinting at a wide ecological spread before the mass extinction.",
+     "visual_query": [
+      "Enantiornithes fossil",
+      "late Cretaceous bird feather"
+     ],
+     "on_screen": "Enantiornithes",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "When the impact winter spread, sunlight was blocked for months. Birds, with their light bodies and ability to fly, could seek open skies, find scattered insects, and survive the food shortages that claimed larger fauna.",
+     "visual_query": [
+      "darkened sky",
+      "bird flying over ash"
+     ],
+     "on_screen": "Impact winter",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "After the extinction, vacant niches opened worldwide. Birds radiated into dozens of lineages—wading, soaring, ground‑dwellers—rapidly filling gaps left by reptiles, mammals, and marine life, leading to the modern avian diversity we see today.",
+     "visual_query": [
+      "bird diversity map",
+      "avian radiation"
+     ],
+     "on_screen": "Avian radiation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Today, more than 11,000 bird species inhabit every continent, from Arctic tundra to tropical rainforests. Their evolution from dinosaur ancestors reflects resilience and adaptability, a living testament to survival through Earth's most violent chapter.",
+     "visual_query": [
+      "modern bird species",
+      "bird diversity chart"
+     ],
+     "on_screen": "Modern diversity",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "Birds continue to inspire science, art, and wonder across cultures. From ancient myths to modern science, their graceful flight and diverse songs remind us of the living legacy of dinosaurs that survived the greatest extinction.",
+     "visual_query": [
+      "pollinating bird",
+      "bird seed dispersal"
+     ],
+     "on_screen": "Ecological roles",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Birds continue to inspire science, art, and wonder across cultures. From ancient myths to modern science, their graceful flight and diverse songs remind us of the living legacy of dinosaurs that survived the greatest extinction.",
+     "visual_query": [
+      "bird art illustration",
+      "bird cultural icon"
+     ],
+     "on_screen": "Birds inspire",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    }
+   ]
+  },
+  {
+   "title": "The Tale of Mammals",
+   "scenes": [
+    {
+     "narration": "Before the darkness fell, the world of mammals was small and quiet. Tiny rodents, shrews and insect‑eating mammals drifted through forests, deserts and shallow seas, never exceeding the weight of a housecat.",
+     "visual_query": [
+      "small mammals skeleton",
+      "Mesozoic forest landscape"
+     ],
+     "on_screen": "Mammals",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "When the asteroid struck, the planet shivered. Light was cut, plants died, and the air thickened with ash. Yet the smallest mammals, with their quick lives and hidden burrows, slipped through the chaos.",
+     "visual_query": [
+      "asteroid impact ash cloud",
+      "prehistoric burrow illustration"
+     ],
+     "on_screen": "Radiation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "With the old giants gone, empty niches opened. In the Paleogene, a lineage of tiny ungulates evolved into the first horse. Their slender legs and single toes were a new way to run across the reborn grasslands in the vast.",
+     "visual_query": [
+      "early horse fossil",
+      "Paleogene grassland"
+     ],
+     "on_screen": "Horses",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Around the same time, a group of small marine mammals slipped into the ocean's depths. Their whiskered faces and streamlined bodies were the early ancestors of whales, destined to become the ocean's largest animals in the early Cenozoic.",
+     "visual_query": [
+      "proto-whale skeleton",
+      "shark-like marine mammal"
+     ],
+     "on_screen": "Whales",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "When the skies darkened, some mammals took to the air. Small, furry creatures developed feathers and membranes, gaining the ability to glide and later to fly by evolution of the first. These were the first bats, masters of the night.",
+     "visual_query": [
+      "flying bat silhouette",
+      "flying mammal evolution"
+     ],
+     "on_screen": "Bats",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Not far behind, primates nudged the path toward intelligence. Their grasping hands, flexible fingers and forward‑looking eyes set the stage for a lineage that would eventually walk upright and think in complex ways in the change.",
+     "visual_query": [
+      "early primate hand fossil",
+      "chimpanzee skeleton"
+     ],
+     "on_screen": "Primates",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Today, mammals rule the planet in every form imaginable. From the swift horse to the gentle whale, from the silent bat to the curious primate, their diversity is a testament to resilience after catastrophe.",
+     "visual_query": [
+      "modern horse",
+      "blue whale",
+      "bats in cave"
+     ],
+     "on_screen": "Legacy",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    }
+   ]
+  },
+  {
+   "title": "Sea Life in Peril",
+   "scenes": [
+    {
+     "narration": "Beneath the sunlit waves of the late Cretaceous, vast oceans teemed with life. Long‑necked plesiosaurs glided through shallow seas, while massive mosasaurs ruled the deeper waters, each a marvel of evolutionary adaptation in the blue expanse soft currents.",
+     "visual_query": [
+      "plesiosaur skeleton",
+      "mosasaur skull"
+     ],
+     "on_screen": "Late Cretaceous seas",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Colorful schools of teleost fish swam in coral gardens, their scales flashing like jewels. Predatory sharks, with rows of razor‑sharp teeth, prowled the same waters, both groups thriving in a balanced, sunlit marine ecosystem in daylight.",
+     "visual_query": [
+      "teleost fish school",
+      "shark dorsal fin"
+     ],
+     "on_screen": "Marine predators",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Shell‑bearing molluscs clung to reef structures. Ammonites, with spiraled shells, darted through currents, while rudist bivalves built towering reef walls. Their sudden disappearance shattered the foundations of coral ecosystems, leaving gaps in the marine food web.",
+     "visual_query": [
+      "ammonite shell",
+      "rudist coral"
+     ],
+     "on_screen": "Mollusc reefs",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The asteroid impact threw dust into the sky, blocking sunlight. Without light, plankton died, and the entire food chain collapsed. Plesiosaurs, mosasaurs, teleosts, sharks, and molluscs could not survive the sudden darkness for generations to come.",
+     "visual_query": [
+      "asteroid crater dust",
+      "blocked sun sky"
+     ],
+     "on_screen": "Impact darkness",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "With the sun's rays blocked, coral reefs faded, and fish populations dwindled. Over time, opportunistic species filled the void, but the loss of these giants left a lasting echo in the ocean's genetic memory for years.",
+     "visual_query": [
+      "coral reef bleaching",
+      "opportunistic fish"
+     ],
+     "on_screen": "Aftermath",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Scientists find the K–Pg event was selective. Sharks and teleosts lost many species, yet some small, deep‑water fish survived. The survival of a few lineages set the stage for future oceanic diversification in the coming epochs.",
+     "visual_query": [
+      "shark fossil",
+      "teleost fish fossils"
+     ],
+     "on_screen": "Selective extinction",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Today, the seas still echo the loss of those great swimmers. Their fossils remind us that change is constant, and that even the mightiest can vanish, leaving a quiet, hopeful horizon for new life for all.",
+     "visual_query": [
+      "fossil plesiosaur",
+      "modern sea turtle"
+     ],
+     "on_screen": "Legacy",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    }
+   ]
+  },
+  {
+   "title": "Coral Collapse",
+   "scenes": [
+    {
+     "narration": "In the late Cretaceous, warm, shallow tropical seas were alive with coral reefs. Most of the reef builders were colonial species, living in tight communities that formed the colorful structures we now associate with coral ecosystems.",
+     "visual_query": [
+      "tropical coral reef close-up",
+      "warm shallow sea"
+     ],
+     "on_screen": "Late Cretaceous reefs",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "These colonial corals were not alone; each polyp harbored tiny photosynthetic algae called zooxanthellae. The algae fed from sunlight, exchanging energy for the coral and allowing reefs to grow rapidly in clear, warm waters.",
+     "visual_query": [
+      "zooxanthellae coral polyps",
+      "photosynthetic algae in coral"
+     ],
+     "on_screen": "Symbiotic algae",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "When the asteroid struck, atmospheric dust blocked sunlight, plunging the oceans into darkness. The photosynthetic algae starved, and the symbiotic partnership that had sustained coral growth collapsed.",
+     "visual_query": [
+      "asteroid impact dust cloud",
+      "sunlight blocked ocean"
+     ],
+     "on_screen": "Sunlight blocked",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Research shows that roughly 98% of those colonial coral species vanished across the K‑Pg boundary, wiping out nearly all reef builders. Only about 60% of the scleractinian coral genera survived into the Paleocene, marking a sharp decline in reef diversity.",
+     "visual_query": [
+      "coral extinction fossil record",
+      "scleractinian coral genera"
+     ],
+     "on_screen": "98% loss",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Solitary corals, which live alone in deeper, cooler waters below the photic zone, were less affected. Their solitary nature and absence of reef‑building made them more resilient to the upheaval, preserving some lineages.",
+     "visual_query": [
+      "solitary coral deep sea",
+      "cold water coral"
+     ],
+     "on_screen": "Solitary corals",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The loss of coral reefs disrupted marine food webs. Reef habitats that supported diverse fish, shrimp, and other organisms vanished, leading to cascading effects across the oceanic ecosystem. This collapse also altered sedimentation patterns and nutrient cycles in regions where reefs thrived for marine life.",
+     "visual_query": [
+      "coral reef ecosystem collapse",
+      "marine food web disruption"
+     ],
+     "on_screen": "Ecosystem collapse",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Over millions of years, some coral lineages rebuilt reefs in calmer seas, but the ecological balance shifted. Today, reefs are fragile, reminding us of the ancient vulnerability of marine life. Their gradual recovery shows nature's resilience, but fragility warns.",
+     "visual_query": [
+      "modern coral reef restoration",
+      "fragile coral reef"
+     ],
+     "on_screen": "Reef recovery",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    }
+   ]
+  },
+  {
+   "title": "Planktonic Meltdown",
+   "scenes": [
+    {
+     "narration": "In the swirling depths of the late Cretaceous ocean, microscopic algae once bright and plentiful began to fade. Their shimmering shells, called coccoliths, carpeted the water, feeding countless creatures for millions of tiny plankton.",
+     "visual_query": [
+      "coccolithophore microalgae",
+      "Cretaceous plankton sediment",
+      "microscopic coccolith shells"
+     ],
+     "on_screen": "Late Cretaceous algae",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "When the Chicxulub impact lit the sky, a veil of dust settled over the seas, blocking sunlight that these algae depended on. The ocean grew dim, and the shells that once glittered began to crumble slowly.",
+     "visual_query": [
+      "Chicxulub impact dust cloud",
+      "darkened ocean surface",
+      "plankton collapse illustration"
+     ],
+     "on_screen": "Impact darkness",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The decline of these coccolithophores, vital to the open ocean food web, left a void in the planktonic community. The cascade of loss rippled upward, affecting fish, shellfish, and even the largest marine reptiles of.",
+     "visual_query": [
+      "planktonic food web diagram",
+      "marine reptiles feeding on plankton",
+      "coccolithophore decline chart"
+     ],
+     "on_screen": "Food web collapse",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Yet all hope vanished. Some coccolithophores were mixotrophic, able to wander and capture prey while also photosynthesizing. These resilient survivors clung to the ocean's surface, slowly rebuilding the algae that fed the world for future generations.",
+     "visual_query": [
+      "mixotrophic algae movement",
+      "coccolithophore photosynthesis",
+      "survivor coccolithophores"
+     ],
+     "on_screen": "Mixed survival",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Early Paleocene seas saw the first signs of recovery. The mixotrophic coccolithophores multiplied, their tiny shells reappearing in sediment layers, a quiet testament to nature’s slow recovery after catastrophe for future life and hope again for future world.",
+     "visual_query": [
+      "Paleocene sediment core",
+      "coccolithophore fossil record",
+      "early Paleocene shell layers"
+     ],
+     "on_screen": "Paleocene recovery",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Scientists study the sedimentary record to track these changes. Layers rich in iridium and shocked minerals mark the impact, while successive microfossil layers show how planktonic life slowly rebounded across the globe for future generations today for our future.",
+     "visual_query": [
+      "iridium boundary layer",
+      "shocked mineral fragments",
+      "microfossil succession"
+     ],
+     "on_screen": "Boundary evidence",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Today’s oceans still remember that faint echo. Though coccolithophores are less diverse than before, their mixotrophic cousins thrive, reminding us that even after the darkest night, life finds a way to bloom again for new life.",
+     "visual_query": [
+      "modern coccolithophore bloom",
+      "mixotrophic algae illustration",
+      "ocean recovery concept"
+     ],
+     "on_screen": "Life reborn",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    }
+   ]
+  },
+  {
+   "title": "Benthic Resilience",
+   "scenes": [
+    {
+     "narration": "Benthic foraminifera are tiny, single‑cell organisms that inhabit the ocean floor. Their calcium‑carbonate shells record ancient environments. During the K‑Pg boundary, these dwellers faced a sudden collapse in the organic material that fed them.",
+     "visual_query": [
+      "foraminifera microfossils",
+      "sea floor sediment",
+      "calcium carbonate shells"
+     ],
+     "on_screen": "Benthic Foraminifera",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The mass impact reduced the supply of detritus, a primary food source for benthic foraminifera. Many species vanished, leaving gaps in the micro‑faunal community. This loss highlights how benthic organisms rely on surface‑derived nutrients.",
+     "visual_query": [
+      "marine detritus",
+      "ocean floor food web",
+      "benthic micro‑fauna"
+     ],
+     "on_screen": "Detritus Collapse",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Regional differences were stark. In places like Texas, benthic foraminifera show no sign of a major extinction. High‑latitude communities suffered less, suggesting that cooler, deeper waters buffered these organisms from the worst effects.",
+     "visual_query": [
+      "Texas carbonate reef",
+      "high latitude benthic foraminifera",
+      "Texas fossil sites"
+     ],
+     "on_screen": "Regional Variation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "When phytoplankton began to recover in the early Paleocene, they replenished the detrital food chain. This renewal supplied the benthic foraminifera, allowing them to re‑establish diverse populations across the seafloor.",
+     "visual_query": [
+      "phytoplankton bloom",
+      "early Paleocene sediments",
+      "detrital food chain"
+     ],
+     "on_screen": "Phytoplankton Recovery",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "With more food, speciation rates rose among benthic foraminifera. New species adapted to varied micro‑habitats, filling ecological niches left vacant by their extinct relatives. This diversification marked a turning point in post‑extinction marine ecosystems.",
+     "visual_query": [
+      "foraminifera diversity",
+      "microhabitat",
+      "speciation"
+     ],
+     "on_screen": "Speciation Rise",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Recovery unfolded in stages, lasting several hundred thousand years into the early Paleocene. Over time, benthic foraminiferal communities returned to pre‑impact diversity, though the species composition had shifted, reflecting the new environmental conditions. Their shells now act as climate proxies revealing past ocean chemistry.",
+     "visual_query": [
+      "benthic foraminifera community",
+      "climate proxy shells",
+      "Paleocene sediment cores"
+     ],
+     "on_screen": "Recovery Stages",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Benthic foraminifera continue to illuminate ocean history. Their micro‑shells capture temperature, acidity, and nutrient signals over millions of years. Comparing sediments before and after the K‑Pg event allows scientists to track marine recovery patterns, aiding predictions of how modern seas may respond to climate change.",
+     "visual_query": [
+      "modern ocean microfossils",
+      "climate change impact",
+      "ocean temperature change"
+     ],
+     "on_screen": "Modern Ocean Today",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    }
+   ]
+  },
+  {
+   "title": "The Fossil Record",
+   "scenes": [
+    {
+     "narration": "Thin, dark clay layers mark the edge of the Cretaceous, a silent seam that threads through continents from the deep seas to the highlands. This is the K–Pg boundary, the fossil record's quiet alarm.",
+     "visual_query": [
+      "dark clay layer",
+      "continental strata cross-section"
+     ],
+     "on_screen": "K–Pg Boundary Worldwide",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Within these layers, scientists find a sharp rise of iridium, a metal rare on Earth but common in space. The spike is a fingerprint of a celestial visitor, a clue to the extinction's cause.",
+     "visual_query": [
+      "iridium in sediment",
+      "meteor impact smear"
+     ],
+     "on_screen": "Iridium Spike",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The boundary clay appears in marine sediments, river deltas, and even volcanic ash beds across the globe. From North America to Antarctica, the thin sheet unites Earth's history in a single, shared moment of loss.",
+     "visual_query": [
+      "global sediment map",
+      "worldwide boundary layer"
+     ],
+     "on_screen": "Global Distribution",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Only a few centimeters thick, the layer is surprisingly well preserved. Its fine grains record the sudden deposition of impact ejecta, a brief but worldwide geological event captured in stone.",
+     "visual_query": [
+      "thin clay layer grain",
+      "sedimentary thin section"
+     ],
+     "on_screen": "Thin but Preserved",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Radiometric dating pins the seam at about 66 million years ago, the moment when non‑avian dinosaurs vanished from the fossil record. This thin line marks the boundary between two eras.",
+     "visual_query": [
+      "radiometric dating graph",
+      "66 million years image"
+     ],
+     "on_screen": "66 Ma",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "In places like the Hell Creek Formation and the Hornerstown Formation, the boundary layer traps millions of bones, a sudden, catastrophic burial that preserves the final breath of many species.",
+     "visual_query": [
+      "Hell Creek fossils",
+      "Hornerstown bones"
+     ],
+     "on_screen": "Bone Layer",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Microfossils in the clay show a sharp turnover of plankton species. Millions of tiny coccoliths vanish, replaced by a new, resilient community, reflecting the oceans' rapid recovery after the darkness.",
+     "visual_query": [
+      "coccolith microfossils",
+      "plankton turnover"
+     ],
+     "on_screen": "Microfossil Shift",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Today, the K–Pg boundary is a scientific beacon, guiding researchers through the past. It reminds us that even the most resilient giants can vanish, yet life finds a way to rise again.",
+     "visual_query": [
+      "scientific research team",
+      "K-Pg boundary marker"
+     ],
+     "on_screen": "Legacy of Extinction",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    }
+   ]
+  },
+  {
+   "title": "The Tanis Catastrophe",
+   "scenes": [
+    {
+     "narration": "The Hell Creek Formation stretches across northern Montana, North Dakota, and South Dakota, preserving a snapshot of life just before the great collapse. At its heart lies the mysterious Tanis site that still echoes in the quiet plains.",
+     "visual_query": [
+      "Hell Creek Formation map",
+      "North Dakota landscape"
+     ],
+     "on_screen": "Hell Creek Formation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "At Tanis, a dense layer of bones and plant material lies beneath a thin, iridium‑rich clay. The assemblage includes dinosaurs, turtles, fish, and tiny arthropods, all laid down in a single instant.",
+     "visual_query": [
+      "iridium clay layer",
+      "Turtles and dinosaurs fossils"
+     ],
+     "on_screen": "Tanis Fossils",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Geologists interpret the sudden burial as evidence of a massive, rapid flood. The water would have swept through the floodplain, depositing the diverse remains before the ground settled swiftly.",
+     "visual_query": [
+      "rapid flood sediment",
+      "floodplain deposits"
+     ],
+     "on_screen": "Catastrophic flood",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The impact likely triggered the torrent driven by atmospheric collapse, causing the flood that buried Tanis right after the asteroid strike, a massive wave sweeping the plains.",
+     "visual_query": [
+      "Chicxulub impact crater",
+      "K-Pg boundary layer"
+     ],
+     "on_screen": "Asteroid strike",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Thin, layered shales overlie the Tanis bed, showing a sharp transition from calm lake deposits to a chaotic, high‑energy layer. This sedimentary shock tells of a sudden, violent event, reshaping the local landscape.",
+     "visual_query": [
+      "shale layers",
+      "high-energy sediment"
+     ],
+     "on_screen": "Sedimentary shock",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Paleontologists have catalogued over 1,000 remains at Tanis, including a nearly complete historically Tyrannosaurus skull and a juvenile Triceratops. Their preservation offers a rare window into the last moments of the dinosaurs.",
+     "visual_query": [
+      "Tyrannosaurus skull",
+      "juvenile Triceratops"
+     ],
+     "on_screen": "Dinosaurs catalog",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Studying Tanis helps scientists understand how sudden catastrophes shape life. The site preserves the immediate aftermath of a global disaster, allowing researchers to test theories about mass extinctions.",
+     "visual_query": [
+      "mass extinction study",
+      "paleontologists research"
+     ],
+     "on_screen": "Science of extinction",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "As light filters through the quiet plains, the Tanis layer remains a silent testimony, a quiet record of a world that once roared and then slipped into silence in the fading dusk.",
+     "visual_query": [
+      "plains sunset",
+      "quiet landscape"
+     ],
+     "on_screen": "Silent testimony",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    }
+   ]
+  },
+  {
+   "title": "The Hornerstown Flood",
+   "scenes": [
+    {
+     "narration": "In the lowlands of New Jersey, the Hornerstown Formation preserves a thin, dark layer that marks the boundary between the Cretaceous and the Paleogene. This Main Fossiliferous Layer holds a sudden, mass pile of vertebrate bones, fragmented skulls, ribs, and limb bones.",
+     "visual_query": [
+      "Hornerstown Formation sediment layer",
+      "vertebrate bones in sediment",
+      "New Jersey coastal plain"
+     ],
+     "on_screen": "Hornerstown Formation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Scientists believe the bones were laid down by a sudden, catastrophic flood linked to the asteroid impact that struck the Yucatán Peninsula. The flood swept across the coastal plain, trapping hundreds of animals in a swift, single event and left them buried.",
+     "visual_query": [
+      "Chicxulub crater",
+      "coastal plain flood",
+      "asteroid impact"
+     ],
+     "on_screen": "Catastrophic Flood",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The assemblage includes fish scales, turtle shells, amphibian bones, and fragments of large reptiles. Many of the bones are broken and scattered, indicating the force of the water that carried them from where they once lived and left a silent, eerie tableau deeply shocked.",
+     "visual_query": [
+      "fish scales",
+      "turtle shells",
+      "amphibian bones"
+     ],
+     "on_screen": "Massive Vertebrate Assemblage",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "This Main Fossiliferous Layer is one of the few sites that captures the exact moment of the K–Pg boundary. It provides a snapshot of the sudden loss of life and the immediate aftermath of the asteroid event for scientists studying extinction dynamics.",
+     "visual_query": [
+      "K-Pg boundary layer",
+      "iridium spike",
+      "extinction event"
+     ],
+     "on_screen": "K-Pg Boundary",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Like the Tanis site in North Dakota, the Hornerstown layer records a rapid burial. Both sites show disarticulated skeletons, muddy layers, and a sudden spike in iridium—evidence of the asteroid impact’s global reach and the echo of a world reshaped forever after.",
+     "visual_query": [
+      "Tanis fossil site",
+      "Hornerstown layer comparison",
+      "iridium evidence"
+     ],
+     "on_screen": "Tanis vs Hornerstown",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Today, paleontologists study the Hornerstown layer to understand how quickly life can be lost and how ecosystems begin to rebuild. The silent bones remind us that even in the darkest moments, nature carries on for future generations to learn and remember together.",
+     "visual_query": [
+      "paleontologists in lab",
+      "silent bones display",
+      "future generations"
+     ],
+     "on_screen": "Future Generations",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    }
+   ]
+  },
+  {
+   "title": "Rebuilding the Earth",
+   "scenes": [
+    {
+     "narration": "After the colossal impact, Earth entered a dark winter. Yet life clung on, slowly stirring beneath the ash. In the Southern Hemisphere, ecosystems began to rebound faster than in the North, hinting at a regional resilience unseen earlier eras for future.",
+     "visual_query": [
+      "Southern Hemisphere rainforest",
+      "Argentina coast",
+      "South American flora"
+     ],
+     "on_screen": "Southern Hemisphere",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Scientists examine sediment layers across continents. The thin boundary clay, rich in iridium, marks the moment of catastrophe. Yet, when they look southward, fossil records show a quicker return of plants and invertebrates, a sign that recovery was uneven in future years in the.",
+     "visual_query": [
+      "Iridium boundary layer",
+      "Sediment core",
+      "Chicxulub crater"
+     ],
+     "on_screen": "Iridium layer",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The southern seas, once teeming with coccolithophores, faced a sharp decline. But within a few hundred thousand years, mixotrophic species sprang back, feeding the algae food web. Northern waters lagged, their plankton taking longer to reestablish in the early Paleocene period again.",
+     "visual_query": [
+      "Coccolithophore algae",
+      "Mixotrophic plankton",
+      "Southern ocean"
+     ],
+     "on_screen": "Southern seas",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Benthic foraminifera, once reliant on detritus, disappeared from many coastal sites. In the south, though, some populations slipped through the dark, surviving in shallow reefs. Their resilience seeded a new community, while northern benthos remained sparse for millennia in the early Paleocene.",
+     "visual_query": [
+      "Benthic foraminifera",
+      "Shallow reef",
+      "Argentina coast"
+     ],
+     "on_screen": "Benthic recovery",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The Salamanca Formation in Argentina preserves a clear record of this uneven rebound. Fossils of pollen, insects, and tiny algae illustrate a rapid diversification southward. In contrast, northern layers show a slower pace, underscoring the hemisphere‑wide disparity in the early Cenozoic era.",
+     "visual_query": [
+      "Salamanca Formation",
+      "Pollen fossil",
+      "Argentina"
+     ],
+     "on_screen": "Salamanca record",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "These patterns remind us that recovery is not uniform. The Southern Hemisphere’s faster rebound set the stage for mammals, birds, and plants to flourish. In the North, the slower pace left gaps that would shape the future evolution of life in future.",
+     "visual_query": [
+      "Mammal diversification",
+      "Bird evolution",
+      "Southern Hemisphere"
+     ],
+     "on_screen": "Southern rebound",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    }
+   ]
+  },
+  {
+   "title": "Adaptive Radiation",
+   "scenes": [
+    {
+     "narration": "After the great loss, the Earth opened new rooms in its ecosystems. Life that survived found empty spaces where giants had stood. New forms began to explore these fresh possibilities.",
+     "visual_query": [
+      "empty ecological niche illustration",
+      "post extinction landscape"
+     ],
+     "on_screen": "Empty Niches Opened",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Mammals, once small and quiet, surged forward. They grew into many shapes: some walked on two legs, others swam. They filled niches from forest floors to ocean depths, slowly becoming the dominant land animals today.",
+     "visual_query": [
+      "early mammal skeleton",
+      "small mammal fossil"
+     ],
+     "on_screen": "Mammals Take the Stage",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Birds, the only surviving dinosaurs, spread across skies and seas. From tiny songbirds to large soaring raptors, they adapted to every habitat. Their feathered wings carried them into new roles and distant lands.",
+     "visual_query": [
+      "diverse bird species",
+      "ancient bird fossil"
+     ],
+     "on_screen": "Birds Spread the Skies",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    },
+    {
+     "narration": "Sea life also reborn. Fish of all sizes returned to the currents, while shell‑bearing creatures like molluscs and corals rebuilt reefs. Their shapes mirrored the changing light and chemistry of oceans after the darkness cleared.",
+     "visual_query": [
+      "marine invertebrate reef",
+      "coral reef fossil"
+     ],
+     "on_screen": "Sea Life Rebuilds",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Microbes, the unseen gardeners, regenerated the planet’s chemistry. Bacteria and tiny plankton swelled, restoring food chains. Their quiet work enabled plants to grow again, setting the stage for larger animals to thrive.",
+     "visual_query": [
+      "microbial mat",
+      "plankton microscope"
+     ],
+     "on_screen": "Microbes Restore Chemistry",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Scientists look to the rock record to see these changes. Layers of clay show iridium, a sign of the impact. Fossils of mammals and birds appear in the horizon, proving the shift.",
+     "visual_query": [
+      "iridium layer rock",
+      "clay iridium deposit"
+     ],
+     "on_screen": "Fossils Reveal the Shift",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "With barriers removed, ecosystems rebuilt themselves slowly. Trees pushed up from the ground, creating new forests. Animals returned to these woods, chasing prey, nesting, and learning to live together in a world that had been reshaped.",
+     "visual_query": [
+      "forest regrowth illustration",
+      "tree sapling forest"
+     ],
+     "on_screen": "Ecosystems Reassemble",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Today’s diversity is a record of that rebirth. Tiny mammals to soaring birds, coral reefs to deep‑sea vents, every creature echoes the ancient moment when life seized the empty space and grew anew continually.",
+     "visual_query": [
+      "modern biodiversity",
+      "bird and mammal collage"
+     ],
+     "on_screen": "Legacy of Growth",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    }
+   ]
+  },
+  {
+   "title": "The New Age of Mammals",
+   "scenes": [
+    {
+     "narration": "After the asteroid struck 66 million years ago, Earth's forests were dimmed, and the sky grew dark. In the Paleocene, the first blank ecological spaces opened. Tiny mammals, once hidden, stepped into the light.",
+     "visual_query": [
+      "Paleocene fossil site",
+      "sedimentary basalt layer"
+     ],
+     "on_screen": "66 Ma",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The extinction removed giants, leaving gaps in food chains. Small mammals survived by eating insects and detritus. Their modest size allowed them to hide beneath fallen leaves and burrow into soft soil.",
+     "visual_query": [
+      "giant dinosaur skeleton",
+      "small mammal fossil"
+     ],
+     "on_screen": "Extinction gaps",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "With new niches, mammals spread rapidly. Fossil records show early horses with low-crowned teeth, whales returning to shallow seas, bats developing wings, and primates adapting to tree life. These early forms set the stage for later giant mammals and evolved.",
+     "visual_query": [
+      "early horse fossil",
+      "whale skeleton"
+     ],
+     "on_screen": "Mammal diversification",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "These early mammals were small, often the size of a cat, yet they occupied diverse roles—herbivores, insectivores, and even predators of small reptiles.",
+     "visual_query": [
+      "cat-sized mammal fossil",
+      "burrow illustration"
+     ],
+     "on_screen": "Small mammals",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Multituberculate fossils, with complex molars, are common in Paleocene strata. Their presence indicates a thriving small‑to‑medium mammal community thriving in forest understory.",
+     "visual_query": [
+      "multituberculate skull",
+      "Paleocene forest"
+     ],
+     "on_screen": "Multituberculates",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "While birds also diversified, the rise of mammals marked a profound shift. New orders emerged, and mammals began to dominate terrestrial ecosystems.",
+     "visual_query": [
+      "bird skeleton",
+      "mammal evolutionary tree"
+     ],
+     "on_screen": "Birds & mammals",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Gradual warming and the retreat of ice allowed mammals to expand into higher latitudes. Fossil sites show evidence of early horses roaming open plains.",
+     "visual_query": [
+      "early horse grazing",
+      "Paleocene grassland"
+     ],
+     "on_screen": "Open plains",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Today, mammals outnumber all other land vertebrates. Their adaptive success, rooted in the Paleocene radiation, continues to shape the world we inhabit.",
+     "visual_query": [
+      "modern mammal diversity",
+      "world map"
+     ],
+     "on_screen": "Mammal dominance",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Mammals developed fur for insulation, higher metabolic rates, and larger brains relative to body size. These traits enabled them to exploit varied climates, from tropical forests to temperate grasslands, and to evolve complex social structures.",
+     "visual_query": [
+      "fur texture",
+      "brain size illustration"
+     ],
+     "on_screen": "Evolutionary traits",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    }
+   ]
+  },
+  {
+   "title": "Ending: A Quiet Dawn",
+   "scenes": [
+    {
+     "narration": "After the darkness that fell on Earth, light returned softly. The thin iridium‑laden layer at the K‑Pg boundary marked the day the planet began to heal. Over millions of years, new plants pushed through the ash, restoring green horizons for future generations.",
+     "visual_query": [
+      "iridium layer sediment",
+      "Chicxulub crater image"
+     ],
+     "on_screen": "Quiet Dawn",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "While most large reptiles vanished, small mammals, birds, and crocodilians endured. Their humble bodies, once scarce, multiplied in the quiet. Birds, the only living dinosaurs, spread across continents, while mammals grew slowly, their ancestors the tiny, shivering creatures of the early Paleocene.",
+     "visual_query": [
+      "small Paleocene mammals",
+      "crocodile fossil"
+     ],
+     "on_screen": "Survivors Reborn",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "In oceans, tiny plankton once dimmed by darkness began to glow again. Benthic foraminifera returned, their shells forming new communities. Coral reefs, once shattered, slowly re‑established, their solitary forms thriving where warm shallow seas had once flourished in vast blue depths today.",
+     "visual_query": [
+      "benthic foraminifera shells",
+      "ancient coral reef"
+     ],
+     "on_screen": "Ocean Reawakening",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "The emptied niches sparked a burst of evolution. Mammals, once tiny, split into horses, whales, bats, and primates, each carving a new path. Birds, too, branched out, filling ecological roles from soaring sky to forest canopy in the quiet dawn of tomorrow.",
+     "visual_query": [
+      "horse skeleton fossil",
+      "whale fossil"
+     ],
+     "on_screen": "Radiation Begins",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "As the climate steadied, forests grew thick and seas warmed. New species appeared in abundance, from tiny insects to large mammals. The Earth’s balance was restored, ecosystems linked by food webs that had once been torn apart in gentle hush of dawn.",
+     "visual_query": [
+      "forest canopy",
+      "forest insect"
+     ],
+     "on_screen": "Ecosystems Restoring",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event"
+    },
+    {
+     "narration": "Today, the planet hums softly. Birds, the living dinosaurs, soar across skies that once belonged to giants. Mammals, now giants and tiny, roam forests and oceans. The quiet dawn reminds us that after loss, life can rise again, ever resilient for future hope always.",
+     "visual_query": [
+      "modern bird soaring",
+      "modern whale"
+     ],
+     "on_screen": "Future Lives",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Dinosaur"
+    }
+   ]
+  }
+ ]
+}

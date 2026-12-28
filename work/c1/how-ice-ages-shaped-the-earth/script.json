@@ -1,0 +1,2441 @@
+{
+ "topic": "How Ice Ages Shaped the Earth",
+ "title": "Ice Ages Unveiled: How Frozen Giants Shaped Our Planet",
+ "summary": "Explore the slow, gentle rhythm of Earth's ice ages, from ancient glaciers to the modern Holocene. Discover how ice has sculpted landscapes, influenced seas, and driven climate change over billions of years.",
+ "thumb_text": "Frozen Giants, Warm World",
+ "tags": [
+  "Ice Age",
+  "Glaciation",
+  "Earth History",
+  "Climate Change",
+  "Milankovitch",
+  "CO2",
+  "Plate Tectonics",
+  "Glacial Geology"
+ ],
+ "sections": [
+  {
+   "title": "The Silent Giants: A Journey Through Earth's Frozen Past",
+   "scenes": [
+    {
+     "narration": "Imagine a world draped in silent white, where the planet's surface cools and glaciers grow. An ice age is a stretch when continental alpine glaciers and polar ice caps expand across Earth.",
+     "visual_query": [
+      "glacier on mountain",
+      "boulder field",
+      "snow covered valley"
+     ],
+     "on_screen": "Silent White World",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Earth's climate shifts between warm greenhouse eras and cooler icehouse times. Today we live in a Late Cenozoic icehouse, a cooling phase that began about 34 million years ago and still continues.",
+     "visual_query": [
+      "polar ice sheet",
+      "icehouse period map",
+      "greenhouse climate diagram"
+     ],
+     "on_screen": "Icehouse Begins",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Within the icehouse lies the Quaternary glaciation, beginning about 2.58 million years ago. It is a dance of ice sheets that grow during cold spells and shrink when the planet warms again.",
+     "visual_query": [
+      "Pleistocene ice sheet",
+      "glacial retreat line",
+      "ice core sample"
+     ],
+     "on_screen": "Quaternary Dance",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "The last warm chapter, an interglacial, faded 115,000 years ago. It was followed by a cold, the Last Glacial Period, whose peak, the Last Glacial Maximum, spanned 26,000 to 20,000 years ago.",
+     "visual_query": [
+      "Last Interglacial fossils",
+      "glacial moraine",
+      "ice age timeline"
+     ],
+     "on_screen": "Warm to Cold",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Soon after, a brief return of ice called the Younger Dryas struck, lasting from about 12,800 to 11,700 years ago, reminding us that glacial rhythms are not simple but layered across time.",
+     "visual_query": [
+      "Younger Dryas ice sheet",
+      "glacial lake",
+      "cold climate map"
+     ],
+     "on_screen": "Dryas Rebound",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Earth has endured five major ice ages—Huronian, Cryogenian, Andean–Saharan, late Paleozoic, and the present Quaternary. Geological, chemical, and paleontological clues, like erratic boulders and ice cores, reveal their story of the planet.",
+     "visual_query": [
+      "Huronian glacial deposit",
+      "Cryogenian ice age illustration",
+      "glacial erratic boulder"
+     ],
+     "on_screen": "Five Great Ages",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "A glacier is a persistent body of dense ice, formed from years of snow. They move slowly, shaped by climate, and come in alpine valleys or vast continental sheets that smooth landscapes.",
+     "visual_query": [
+      "glacier movement",
+      "ice flow diagram",
+      "glacier terminus"
+     ],
+     "on_screen": "Glacier Basics",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Glaciology"
+    },
+    {
+     "narration": "When glaciers advance, they carve valleys and deposit till. As they melt, they leave behind lakes that fill the carved basins, reshaping rivers and even raising sea levels globally as ice retreats.",
+     "visual_query": [
+      "glacial lake",
+      "river valley carved by glacier",
+      "sea level rise graph"
+     ],
+     "on_screen": "Lakes & Rivers",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Glaciology"
+    }
+   ]
+  },
+  {
+   "title": "What Is an Ice Age?",
+   "scenes": [
+    {
+     "narration": "An ice age is a span when Earth's surface cools enough that continental glaciers and polar ice caps grow and persist for thousands of years and reshape landscapes.",
+     "visual_query": [
+      "glacier on polar plateau",
+      "ice cap on Greenland",
+      "continental ice sheet"
+     ],
+     "on_screen": "Definition of Ice Age",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "During an ice age, the coldest intervals are called glacials, when ice sheets expand. Warmer gaps are interglacials, when the ice retreats and temperatures rise and influence sea levels.",
+     "visual_query": [
+      "glacial moraine",
+      "interglacial lake",
+      "ice sheet retreat"
+     ],
+     "on_screen": "Glacials & Interglacials",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Earth cycles between icehouse and greenhouse periods. An icehouse has glaciers; a greenhouse has little or no permanent ice, covering most of Earth's history and shaping the planet's climate.",
+     "visual_query": [
+      "icehouse period",
+      "greenhouse climate",
+      "Earth temperature graph"
+     ],
+     "on_screen": "Icehouse vs Greenhouse",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "The word 'ice age' was first coined in 1837 by German botanist Schimper, later popularised by Louis Agassiz after field work in the Alps, studying glacier scars in the Swiss Alps, where glaciers were studied.",
+     "visual_query": [
+      "Schimper portrait",
+      "Agassiz glacier study",
+      "Swiss Alps glacier"
+     ],
+     "on_screen": "Origin of Term",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Early 18th‑century explorers saw erratic boulders and striated rocks, hinting that glaciers once flowed farther than they do now and left deep marks.",
+     "visual_query": [
+      "erratic boulder",
+      "striated rock",
+      "glacial striations"
+     ],
+     "on_screen": "Early Evidence",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "When temperatures drop, snowfall builds into ice, and the weight of glaciers reshapes continents, carving valleys and depositing till, and reshaping the land beneath.",
+     "visual_query": [
+      "snowfall accumulation",
+      "glacier weight",
+      "valley carving"
+     ],
+     "on_screen": "Glacier Formation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "An ice age can contain many sub‑periods, each with its own glacial and interglacial rhythm, like nested cycles within a larger cooling trend of millions of years.",
+     "visual_query": [
+      "glacial cycle diagram",
+      "sub-periods",
+      "ice sheet evolution"
+     ],
+     "on_screen": "Sub‑Periods",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Today, Earth sits in a long‑lasting icehouse called the Late Cenozoic Ice Age, which began about 34 million years ago and has shaped the continents over time for millions of years.",
+     "visual_query": [
+      "Late Cenozoic Ice Age map",
+      "Antarctic ice sheet",
+      "global cooling"
+     ],
+     "on_screen": "Late Cenozoic Ice Age",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Thus, an ice age is a profound climate chapter marked by the rise and fall of continental ice, shaping landscapes and life through time in the rhythm of glacial cycles.",
+     "visual_query": [
+      "glacial landscape",
+      "ice age impact",
+      "planetary evolution"
+     ],
+     "on_screen": "Ice Age Impact",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    }
+   ]
+  },
+  {
+   "title": "Icehouse vs Greenhouse",
+   "scenes": [
+    {
+     "narration": "The planet's climate has swung across deep cycles, sometimes cool and icy, other times warm and cloudless. These shifts are marked by the presence or absence of vast glaciers that blanket continents and polar regions.",
+     "visual_query": [
+      "glacier landscape",
+      "polar ice sheet"
+     ],
+     "on_screen": "Icehouse vs Greenhouse",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "When glaciers spread, scientists call the era an icehouse period. When they retreat, the world is in a greenhouse phase, with little or no permanent ice covering the globe in recent times, humans.",
+     "visual_query": [
+      "greenhouse planet illustration",
+      "global ice-free map"
+     ],
+     "on_screen": "Glacier Presence",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "For most of Earth's long history, the planet lingered in greenhouse conditions. Temperatures were high enough that ice never built the thick, enduring sheets seen in later ages in the deep past.",
+     "visual_query": [
+      "ancient greenhouse climate diagram",
+      "high temperature world map"
+     ],
+     "on_screen": "Greenhouse Era",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Today we live in an icehouse epoch called the Late Cenozoic Ice Age, which began approximately thirty‑four million years ago during the Eocene‑Oligocene transition. Since then, glaciers have repeatedly expanded and receded across the planet. Their cycles shape sea levels, continents, and life for generations.",
+     "visual_query": [
+      "Late Cenozoic ice age map",
+      "Eocene Oligocene boundary diagram"
+     ],
+     "on_screen": "Late Cenozoic Ice Age",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Within the Late Cenozoic Ice Age, scientists observe alternating glacials—cold, glacier‑rich periods—and interglacials—warm, glacier‑thin intervals. These cycles repeat over hundreds of thousands of years, leaving behind a record of moraines, drumlins, and other glacial features.",
+     "visual_query": [
+      "glacier advance retreat diagram",
+      "moraines and drumlins illustration"
+     ],
+     "on_screen": "Glacial Cycles",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "The Quaternary glaciation, part of the same Late Cenozoic Ice Age, began about 2.58 million years ago. It is still ongoing, with the Antarctic and Greenland ice sheets persisting while others have melted today.",
+     "visual_query": [
+      "Quaternary glaciation timeline",
+      "Antarctic and Greenland ice sheets map"
+     ],
+     "on_screen": "Quaternary Glaciation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "We currently inhabit an interglacial known as the Holocene, which began 11,700 years ago. This warm period follows the Last Glacial Maximum and has seen the gradual retreat of ice, reshaping coastlines and ecosystems globally.",
+     "visual_query": [
+      "Holocene warming curve",
+      "coastline change map"
+     ],
+     "on_screen": "Holocene Interglacial",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    }
+   ]
+  },
+  {
+   "title": "Late Cenozoic Ice Age Begins",
+   "scenes": [
+    {
+     "narration": "Around 34 million years ago, Earth entered a long‑term cooling phase that began the Late Cenozoic Ice Age. This marked a shift from a warmer world to one where cold periods became more common to a world of colder winters.",
+     "visual_query": [
+      "Eocene fossil ice core",
+      "Late Cenozoic timeline"
+     ],
+     "on_screen": "34 Ma",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "During this era, temperatures dropped enough that glaciers could grow and persist over continents. The planet’s surface cooled, and the first large ice sheets began to form at the poles, slowly expanding in the far north.",
+     "visual_query": [
+      "Glacial river erosion",
+      "Ice sheet map ancient"
+     ],
+     "on_screen": "Glaciers form",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "A key driver was the opening of the Drake Passage about 34 million years ago, which allowed the Antarctic Circumpolar Current to isolate Antarctica from warm ocean waters, fostering ice growth providing a barrier that kept warm waters away.",
+     "visual_query": [
+      "Drake Passage map",
+      "Antarctic Circumpolar Current diagram"
+     ],
+     "on_screen": "Drake Passage",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "The isolation created a cold climate that built the first permanent ice sheets. Over time, these sheets expanded, thickened, and began to cover vast stretches of northern continents over land and ocean alike.",
+     "visual_query": [
+      "Antarctic ice sheet formation",
+      "Continental ice sheet diagram"
+     ],
+     "on_screen": "Ice sheets",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Within this long ice age, Earth experiences cycles of glacial advances and retreats. The colder glacials push ice farther, while warmer interglacials allow ice to melt and recede in the northern continents.",
+     "visual_query": [
+      "Glacial advance retreat diagram",
+      "Ice age cycle illustration"
+     ],
+     "on_screen": "Glacial cycle",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Today we live in the Holocene, an interglacial that began about 11,700 years ago. The world’s ice sheets have thinned, yet the cycle continues and the sea levels have risen.",
+     "visual_query": [
+      "Holocene ice melt map",
+      "Greenland ice sheet"
+     ],
+     "on_screen": "Holocene",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "The presence of ice raises Earth’s albedo, reflecting sunlight and reinforcing cooling. This feedback loop has helped shape the planet’s climate over millions of years during the last glacial.",
+     "visual_query": [
+      "Earth albedo reflection",
+      "Sunlight reflection ice"
+     ],
+     "on_screen": "Albedo",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Thus the Late Cenozoic Ice Age is an ongoing chapter in Earth’s story, a slow, gentle dance of ice and warmth that continues to sculpt our world and shaping future.",
+     "visual_query": [
+      "Glacier and mountain landscape",
+      "Ice age sculpted landscape"
+     ],
+     "on_screen": "Ongoing",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    }
+   ]
+  },
+  {
+   "title": "Quaternary Glaciation: The Modern Ice Age",
+   "scenes": [
+    {
+     "narration": "The Quaternary glaciation began about 2.58 million years ago. It is the current ice age, marked by cycles of deep glacial advances and brief warm interglacials. This long‑lasting cooling period shapes our planet today in the Northern Hemisphere and beyond.",
+     "visual_query": [
+      "Quaternary glaciation map",
+      "glacial ice sheet diagram",
+      "ice age timeline 2.58 Ma"
+     ],
+     "on_screen": "Quaternary Begins",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Even after the last great ice sheet melted, the Earth remains in an interglacial phase known as the Holocene, which began 11,700 years ago. Yet polar ice sheets still exist, keeping the Quaternary glaciation alive in the vast polar regions.",
+     "visual_query": [
+      "Holocene epoch map",
+      "polar ice sheet image",
+      "interglacial climate graph"
+     ],
+     "on_screen": "Holocene Interglacial",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "The Pleistocene epoch, lasting from about 2.58 million to 11,700 years ago, is the most recent segment of this glaciation. It contains the Last Glacial Maximum and the Younger Dryas, the coldest episodes of the period northern and southern hemispheres.",
+     "visual_query": [
+      "Pleistocene ice sheet illustration",
+      "Last Glacial Maximum map",
+      "Younger Dryas diagram"
+     ],
+     "on_screen": "Pleistocene Epoch",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "During glacial stages, ice sheets grew to four kilometers thick over parts of Europe, North America, and Siberia. In interglacials the sheets retreated, leaving valleys and lakes that now shape modern landscapes into oceans continents.",
+     "visual_query": [
+      "glacial thickness measurement",
+      "ice sheet cross-section",
+      "glacial retreat map"
+     ],
+     "on_screen": "Glacial Thickness",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Geological traces of this era—moraines, drumlins, and till—record the advance and retreat of glaciers. These features survive in the bedrock long after the ice has melted in the Arctic and Antarctic regions.",
+     "visual_query": [
+      "moraines on landscape",
+      "drumlins example",
+      "till deposits"
+     ],
+     "on_screen": "Glacial Features",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Astronomical Milankovitch cycles drive the rhythm of glaciation. Variations in Earth’s orbit, tilt, and precession modulate seasonal warmth, allowing ice to build or melt in a predictable pattern over past years.",
+     "visual_query": [
+      "Milankovitch cycles diagram",
+      "Earth orbit variations",
+      "precession cycle illustration"
+     ],
+     "on_screen": "Milankovitch Cycles",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Today, the Quaternary glaciation continues in subtle ways. The remaining ice in Greenland and Antarctica, along with mountain glaciers, slowly respond to climate shifts, reminding us of Earth’s enduring cold heart as the planet warms slowly.",
+     "visual_query": [
+      "Greenland ice sheet image",
+      "Antarctic ice sheet picture",
+      "mountain glacier photo"
+     ],
+     "on_screen": "Current Ice",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    }
+   ]
+  },
+  {
+   "title": "Last Interglacial Ends",
+   "scenes": [
+    {
+     "narration": "The Earth has lived through many cold spells. The last warm period before the big ice sheets appeared is called the Last Recent Interglacial. It ended about one hundred fifteen thousand years ago, in the early past.",
+     "visual_query": [
+      "ice core sample",
+      "glacial moraine",
+      "Late Pleistocene landscape"
+     ],
+     "on_screen": "End of Interglacial",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "After the interglacial, the climate cooled. Snow began to accumulate in high latitudes. Gradual build-up of ice sheets marked the start of the Last Glacial Period, a cold phase that would last many thousand years forever.",
+     "visual_query": [
+      "ice sheet expansion",
+      "continental glacier map",
+      "snow accumulation illustration"
+     ],
+     "on_screen": "Start of Last Glacial",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "The Last Glacial Period is part of the Quaternary glaciation, the latest long-term ice age that began about 2.58 million years ago. Our planet has been in an icehouse state ever, globally, since in the present era.",
+     "visual_query": [
+      "Quaternary glaciation timeline",
+      "icehouse period diagram",
+      "Earth climate graph"
+     ],
+     "on_screen": "Quaternary Glaciation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Scientists date the end of the Last Interglacial to roughly 115,000 years before present. This transition marked a shift from warmer, open seas to a world covered by expanding ice sheets across continents in the Arctic.",
+     "visual_query": [
+      "ice sheet map 115k years ago",
+      "sea level change chart",
+      "glacial erosion landscape"
+     ],
+     "on_screen": "115k Years Ago",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "The cooling led to the retreat of tropical forests and the spread of tundra. Plant and animal species migrated northward, adapting to the new, harsher conditions that would define the glacial world for future generations today.",
+     "visual_query": [
+      "tundra vegetation",
+      "migrating mammals",
+      "glacial flora map"
+     ],
+     "on_screen": "New Tundra",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Following the start of the Last Glacial Period, the climate cooled further, reaching the Last Glacial Maximum. Between 26,000 and 20,000 years ago, ice sheets thickened, covering much of North America and Eurasia and beyond the.",
+     "visual_query": [
+      "Last Glacial Maximum map",
+      "ice sheet thickness diagram",
+      "thick Greenland ice"
+     ],
+     "on_screen": "Glacial Peak",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "After the Last Glacial Maximum, the ice began to melt, leading to the Younger Dryas and eventually the warm Holocene. We live in an interglacial period, a quiet pause within the long iceage cycle for future.",
+     "visual_query": [
+      "Holocene climate map",
+      "ice melt rate graph",
+      "modern glaciers"
+     ],
+     "on_screen": "Current Interglacial",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    }
+   ]
+  },
+  {
+   "title": "Last Glacial Period & Holocene",
+   "scenes": [
+    {
+     "narration": "The Last Glacial Period began after the warm Last Interglacial ended 115,000 years ago. Ice sheets grew across North America and Europe, covering vast stretches of land in a cold, snowy world.",
+     "visual_query": [
+      "Laurentide ice sheet map",
+      "European glacial moraine"
+     ],
+     "on_screen": "Last Glacial Period",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "At its peak, the Last Glacial Maximum stretched from 26,000 to 20,000 years ago. Ice sheets reached depths of up to 4 kilometers, lowering sea level by about 120 meters compared to today.",
+     "visual_query": [
+      "ice sheet thickness 4 km",
+      "sea level drop 120 m"
+     ],
+     "on_screen": "Last Glacial Maximum",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "The Younger Dryas followed the maximum, a sudden return to cold between 12,800 and 11,700 years ago. Climate cooled, glaciers retreated slowly, setting the stage for a new warm era. Sea levels dropped slightly, vegetation regrew in sheltered valleys, and mammals adapted to harsher conditions.",
+     "visual_query": [
+      "Younger Dryas ice core",
+      "cold climate vegetation regrowth"
+     ],
+     "on_screen": "Younger Dryas",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "At 11,700 years ago, the Holocene began. Ice sheets melted, sea levels rose, and landscapes reshaped by meltwater lakes and new rivers. Warm climates opened coastlines to humans.",
+     "visual_query": [
+      "Holocene warm climate",
+      "melting ice sheet coastlines"
+     ],
+     "on_screen": "Holocene Begins",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Today only the Greenland and Antarctic sheets survive. Smaller glaciers cover parts of the Canadian Shield, Scandinavia, and high mountain ranges, slowly shrinking under the current climate.",
+     "visual_query": [
+      "Greenland ice sheet",
+      "Antarctic ice sheet"
+     ],
+     "on_screen": "Remaining Ice Sheets",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "During the Last Glacial, sea level was about 120 meters lower. As ice melted, oceans expanded, flooding coastlines and forming new bays and estuaries.",
+     "visual_query": [
+      "sea level 120 m lower",
+      "glacial lake formation"
+     ],
+     "on_screen": "Sea Level Difference",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Ice core records show gradual warming after the Younger Dryas. Isotopes reveal temperature rise, while pollen data record the spread of forests into previously glaciated regions.",
+     "visual_query": [
+      "ice core isotope temperature",
+      "pollen record forest expansion"
+     ],
+     "on_screen": "Climate Evidence",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Humans followed the retreating ice, establishing settlements near newly formed lakes and river valleys. The Holocene warmth fostered agriculture, leading to the rise of early civilizations across the globe.",
+     "visual_query": [
+      "early civilization agriculture",
+      "human settlements near lake"
+     ],
+     "on_screen": "Human Adaptation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    }
+   ]
+  },
+  {
+   "title": "Last Glacial Maximum",
+   "scenes": [
+    {
+     "narration": "During the Last Glacial Maximum, roughly twenty‑six to twenty thousand years ago, the planet cooled to its lowest temperatures in the Quaternary. This peak marked the deepest advance of continental ice sheets and reshaped the world for millions of years.",
+     "visual_query": [
+      "glacial maximum ice sheet",
+      "frozen landscape",
+      "ice age timeline"
+     ],
+     "on_screen": "Last Glacial Maximum",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Glaciers pressed down the land, reaching thicknesses of about four kilometres in their cores. The Laurentide, Scandinavian, and Siberian sheets stretched across continents, their edges seeping into lowlands and carving valleys beneath, shaping rivers and coastlines for the next five thousand years across the globe.",
+     "visual_query": [
+      "Laurentide ice sheet map",
+      "four kilometer ice thickness",
+      "glacier over continent"
+     ],
+     "on_screen": "Ice Sheet Extent",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "The weight of these ice sheets lowered the Earth's crust, and when they melted, sea level fell by about one hundred and twenty metres. Coasts retreated, and new basins formed beneath the ice, leaving a legacy of submerged valleys in the Arctic.",
+     "visual_query": [
+      "sea level drop 120 meters",
+      "submerged valley",
+      "ice melt basin"
+     ],
+     "on_screen": "Sea Level Drop",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Cold air reflected more sunlight, increasing the planet's albedo. This feedback amplified cooling, allowing glaciers to grow. During the Maximum, temperatures hovered near minus twenty degrees Celsius, and winds carried snow across vast frozen plains, forging ice‑bound horizons for the planet globally.",
+     "visual_query": [
+      "high albedo ice",
+      "snow wind",
+      "cold climate"
+     ],
+     "on_screen": "Climate Feedback",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "The retreat of the ice left behind moraines, drumlins, and meltwater valleys. These features map the past paths of glaciers and the rhythm of their advance and retreat over thousands of years, etched into the landscape, recording glacial history for future scientists.",
+     "visual_query": [
+      "moraines",
+      "drumlins",
+      "glacial features"
+     ],
+     "on_screen": "Glacial Landforms",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Around eleven thousand years ago, the ice retreated fully, marking the start of the Holocene interglacial. Warmth returned, rivers re‑flowed, and life expanded across former ice‑covered lands, allowing forests to grow and new species to migrate toward the north today.",
+     "visual_query": [
+      "Holocene warming",
+      "ice melt",
+      "new forests"
+     ],
+     "on_screen": "Holocene Begins",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    }
+   ]
+  },
+  {
+   "title": "Younger Dryas",
+   "scenes": [
+    {
+     "narration": "During the last glacial period, the planet slipped into a brief cooler return. Known as the Younger Dryas, this interval spanned from about twelve thousand eight hundred to eleven thousand seven hundred years before present.",
+     "visual_query": [
+      "glacial retreat landscape",
+      "ice core drilling"
+     ],
+     "on_screen": "Younger Dryas (12,800–11,700 yr BP)",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "During those twelve thousand years, global temperatures fell by several degrees, and the massive continental ice sheets of North America and Europe retreated more slowly than expected, leaving a lingering chill in the air.",
+     "visual_query": [
+      "ice sheet retreat North America",
+      "frozen river"
+     ],
+     "on_screen": "Cooling Continues",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Scientists pulled ice cores from Greenland and Antarctica, reading tiny bubbles of ancient air. These records showed a sudden drop in greenhouse gases, a clear marker of the Younger Dryas pause.",
+     "visual_query": [
+      "greenland ice core bubbles",
+      "ancient air sample"
+     ],
+     "on_screen": "Ice Core Evidence",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Cold‑adapted creatures spread farther south, while many warm‑climate species retreated. Rivers froze in places, and the landscape turned into a quiet sea of ice and mist, a slow, gentle hush.",
+     "visual_query": [
+      "cold adapted fauna",
+      "frozen river"
+     ],
+     "on_screen": "Faunal Shifts",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Melting slowed, so sea levels fell by about a hundred meters. Coastal lines shifted inland, carving new shorelines that would later become fertile valleys as the glaciers finally gave way.",
+     "visual_query": [
+      "sea level drop illustration",
+      "coastal line inland"
+     ],
+     "on_screen": "Sea Level Drop",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Around eleven thousand seven hundred years ago, warmth returned. Ice sheets began to retreat more rapidly, and the planet slipped into the warm interglacial that now defines the present Holocene epoch.",
+     "visual_query": [
+      "warming climate graph",
+      "ice sheet retreat"
+     ],
+     "on_screen": "End of Cold",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "The Younger Dryas left behind a mosaic of glacial lakes and drumlins, reshaping landscapes. These features still echo the rhythm of ice and thaw, reminding us of Earth's gentle, ever‑changing heartbeat.",
+     "visual_query": [
+      "glacial lake",
+      "drumlins"
+     ],
+     "on_screen": "Landscape Legacy",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Today, glaciers whisper in the wind, and the memory of the Younger Dryas lingers in ice cores and landscapes. As night falls, we rest, knowing the planet moves with soft, steady grace.",
+     "visual_query": [
+      "glacier at sunset",
+      "ice core sample"
+     ],
+     "on_screen": "Quiet Night",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    }
+   ]
+  },
+  {
+   "title": "Early Glaciation Research (18th–19th Century)",
+   "scenes": [
+    {
+     "narration": "In the early 18th century, Pierre Martel, a Geneva engineer, trekked the Chamonix valley. He noted that local villagers believed glaciers once spread farther, a view that would spark centuries of glacial debate in the rugged alpine landscape of 18th.",
+     "visual_query": [
+      "Chamonix valley 18th century",
+      "Swiss alpine village 1700s",
+      "erratic boulder in Chamonix"
+     ],
+     "on_screen": "Chamonix, 1742",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "A decade later, Jean‑Pierre Perraudin, a Swiss chamois hunter, argued that the erratic boulders of Val de Bagnes were evidence of a former glacier. His 1815 account spread the idea across the Alps.",
+     "visual_query": [
+      "Val de Bagnes 1815",
+      "Swiss erratic boulders",
+      "Perraudin hunting"
+     ],
+     "on_screen": "Val de Bagnes, 1815",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Jean de Charpentier, a Swiss‑German geologist, initially dismissed Perraudin’s theory, attributing the rocks to floods. It was not until 1834, after further fieldwork, that he accepted glaciers as the cause of the erratics.",
+     "visual_query": [
+      "Charpentier 1834",
+      "Swiss geological survey",
+      "glacial striations"
+     ],
+     "on_screen": "Charpentier, 1834",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "In 1835, Karl Friedrich Schimper studied mosses on erratic boulders in Bavaria and concluded ice had transported them. By winter 1836, he coined the German word ‘Eiszeit’ to describe the age of glaciers.",
+     "visual_query": [
+      "Schimper Bavaria 1835",
+      "Bavarian moss on boulders",
+      "Eiszeit word"
+     ],
+     "on_screen": "Schimper, 1836",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Agassiz met Schimper and Charpentier in 1836 near Bex. Together they developed the first sequence of glaciations, using field evidence from Switzerland and France. In July 1837 they presented this synthesis at Neuchâtel.",
+     "visual_query": [
+      "Agassiz Bex 1836",
+      "Neuchâtel 1837",
+      "glacial fieldwork"
+     ],
+     "on_screen": "Neuchâtel, 1837",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "The audience at the Swiss Society was skeptical; many scientists believed Earth had been cooling gradually since its molten birth. Agassiz countered by conducting further fieldwork, publishing ‘Études sur les glaciers’ in 1840 to persuade the skeptics.",
+     "visual_query": [
+      "Swiss Society meeting",
+      "Agassiz glacier book",
+      "1840 publication"
+     ],
+     "on_screen": "Agassiz, 1840",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Despite initial resistance, the 1837 synthesis laid the groundwork for the ice age theory. It was only in the 1870s, after James Croll’s work, that the scientific community broadly embraced the idea of repeated glaciations across all continents worldwide for the first time.",
+     "visual_query": [
+      "Croll 1875",
+      "glacial theory acceptance",
+      "ice age concept"
+     ],
+     "on_screen": "Croll, 1875",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    }
+   ]
+  },
+  {
+   "title": "Major Ice Ages in Earth's History",
+   "scenes": [
+    {
+     "narration": "Across deep time, Earth has cycled between warm greenhouse intervals and cold icehouse periods. Five major ice ages stand out: the ancient Huronian, the dramatic Cryogenian, the Andean–Saharan, the Late Paleozoic, and the present Quaternary today ongoing.",
+     "visual_query": [
+      "ancient ice age map",
+      "glacial cycle diagram"
+     ],
+     "on_screen": "Major Ice Ages",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "The Huronian ice age, about 2.4 to 2.1 billion years ago, left thick till layers near Lake Huron, Canada. It followed the Great Oxygenation Event, when methane disappeared, cooling the planet and severe freeze across early Proterozoic.",
+     "visual_query": [
+      "Lake Huron till deposits",
+      "Huronian Supergroup rocks"
+     ],
+     "on_screen": "Huronian Ice Age",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Between 720 and 635 million years ago, the Cryogenian ice age may have covered the equator in a Snowball Earth. Volcanic CO₂ buildup likely melted the ice, ending this global freeze for a brief million years.",
+     "visual_query": [
+      "Snowball Earth illustration",
+      "Cryogenian glacial deposits"
+     ],
+     "on_screen": "Cryogenian Ice Age",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "The Andean–Saharan ice age, 460–420 million years ago, spanned the Late Ordovician to Silurian. Glaciers reached the high latitudes of the ancient supercontinent Gondwana, leaving deposits that record a global cooling trend in the southern hemisphere.",
+     "visual_query": [
+      "Gondwana map 450 Ma",
+      "Andean–Saharan ice core"
+     ],
+     "on_screen": "Andean–Saharan Age",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "During the Late Paleozoic, 360–260 million years ago, vast ice caps formed over Gondwana, especially in South Africa in the southern hemisphere. This period, the Karoo glaciation, marks cooling tied to rising oxygen and falling CO₂.",
+     "visual_query": [
+      "Karoo glaciation till",
+      "South Africa ancient ice"
+     ],
+     "on_screen": "Late Paleozoic Ice",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "The Quaternary glaciation, beginning 2.58 million years ago, is still ongoing. Ice sheets expanded and retreated, carving valleys, forming lakes, and lowering sea levels by about 120 metres during the Last Glacial Maximum in the Northern Hemisphere today.",
+     "visual_query": [
+      "Pleistocene ice sheet map",
+      "Last Glacial Maximum map"
+     ],
+     "on_screen": "Quaternary Glaciation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "From deep Proterozoic to the present, these ice ages have sculpted continents, driven ocean currents, and shaped life. Even as glaciers retreat, their legacy endures in modern landscapes and in the rhythm of Earth's climate today.",
+     "visual_query": [
+      "Glacial landscapes",
+      "Modern glacial lakes"
+     ],
+     "on_screen": "Ice Age Legacy",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    }
+   ]
+  },
+  {
+   "title": "Huronian Ice Age",
+   "scenes": [
+    {
+     "narration": "Long before the familiar Pleistocene snows, the planet entered its first major ice age. Between 2.4 and 2.1 billion years ago, the Huronian era spread cold across the young Earth, reshaping its surface.",
+     "visual_query": [
+      "Lake Huron shoreline",
+      "Proterozoic ice",
+      "ancient continental ice"
+     ],
+     "on_screen": "Huronian Ice Age (2.4–2.1 Ga)",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Geologists mapped the Huronian Supergroup north of Lake Huron, where thick layers of lithified till beds, dropstones, and varves fossilise the frozen history. These rocks record the planet’s earliest continental ice sheets.",
+     "visual_query": [
+      "Huronian Supergroup rock",
+      "till bed illustration",
+      "varve layers"
+     ],
+     "on_screen": "Huronian Supergroup Deposits",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Similar deposits appear beside Marquette, Michigan, and stretch across Western Australia, proving that the ice reached far beyond the Great Lakes, covering vast swaths of the Proterozoic continents.",
+     "visual_query": [
+      "Marquette Michigan geology",
+      "Western Australia glacial deposits"
+     ],
+     "on_screen": "Global Reach Beyond Lake Huron",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Across the Supergroup, glacial scouring left sharp bedrock grooves, while dropstones puncture fine‑grained layers. The alternating varves record seasonal snowfall, and outwash fans display the meltwater pathways that once carried immense ice streams.",
+     "visual_query": [
+      "glacial scouring bedrock",
+      "dropstone in till",
+      "outwash fan"
+     ],
+     "on_screen": "Glacial Scars & Dropstones",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "The Great Oxygenation Event released vast oxygen, oxidising atmospheric methane into CO₂. The loss of methane’s greenhouse warmth cooled the planet, triggering the first global glaciation and setting the stage for future ice ages.",
+     "visual_query": [
+      "Great Oxygenation event",
+      "methane oxidation",
+      "CO2 greenhouse"
+     ],
+     "on_screen": "Methane Loss Triggers Cooling",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Scientists regard the Huronian as the earliest well‑established ice age, offering clear evidence of continental ice sheets on a planet that was otherwise hot and volcanic. It demonstrates Earth’s capacity for extreme cooling.",
+     "visual_query": [
+      "earliest ice age evidence",
+      "Huronian ice sheet",
+      "Proterozoic continents"
+     ],
+     "on_screen": "Earliest Established Ice Age",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Today, the Huronian record reminds us that even billions of years ago, Earth’s climate could swing from fiery to frozen, hinting at the delicate balance that keeps our world temperate.",
+     "visual_query": [
+      "ancient Earth climate",
+      "frozen planet illustration",
+      "balance of climate"
+     ],
+     "on_screen": "Ancient Climate Balance",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    }
+   ]
+  },
+  {
+   "title": "Cryogenian Ice Age",
+   "scenes": [
+    {
+     "narration": "During the Cryogenian period, between about 720 and 630 million years ago, Earth entered one of its most dramatic cooling events. The planet’s climate shifted toward a vast, frozen world.",
+     "visual_query": [
+      "frozen ocean surface",
+      "Ice Age geological record"
+     ],
+     "on_screen": "Cryogenian 720–630 Ma",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Scientists suggest that this cooling may have created a ‘Snowball Earth’, a planet wrapped in ice from the poles to the equator, a chilling blanket that stretched across land and ocean alike.",
+     "visual_query": [
+      "Snowball Earth illustration",
+      "global ice coverage"
+     ],
+     "on_screen": "Snowball Earth",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "With ice sheets extending toward tropical latitudes, the surface albedo rose dramatically. Every reflection of sunlight was bounced back, further cooling the planet and reinforcing the glaciation that covered the globe completely.",
+     "visual_query": [
+      "tropical ice sheet",
+      "low latitude glaciation"
+     ],
+     "on_screen": "Ice sheets",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "The blanket of ice halted silicate weathering and photosynthesis, the two main processes that normally draw carbon dioxide from the atmosphere. This pause meant CO₂ began to accumulate in the air slowly.",
+     "visual_query": [
+      "silicate weathering process",
+      "photosynthesis illustration"
+     ],
+     "on_screen": "CO₂ sinks",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Over time, volcanic eruptions released carbon dioxide into the atmosphere. The increasing greenhouse gas concentration warmed the planet, gradually melting the ice and allowing the Earth to return to a warmer climate.",
+     "visual_query": [
+      "volcanic eruption",
+      "lava flow"
+     ],
+     "on_screen": "Volcanic CO₂",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Some researchers link the Cryogenian’s end to the rise of life during the Ediacaran and Cambrian periods. The sudden release of CO₂ may have sparked a burst in the diversity of life.",
+     "visual_query": [
+      "Ediacaran biota",
+      "Cambrian explosion fossils"
+     ],
+     "on_screen": "Ediacaran/Cambrian",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "As the ice melted, oceans warmed and the planet’s ecosystems began to recover. Life that had survived in refuges spread across the newly freed landscapes, reshaping the biosphere for future of life.",
+     "visual_query": [
+      "melting ice sheets",
+      "warming ocean surface"
+     ],
+     "on_screen": "Melting oceans",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Today, the Cryogenian reminds us of Earth’s capacity for extreme change. Its story of frozen extremes and volcanic warmth continues to guide our understanding of climate and life’s resilience for everlasting future.",
+     "visual_query": [
+      "Cryogenian fossil record",
+      "Earth climate change"
+     ],
+     "on_screen": "Cryogenian legacy",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    }
+   ]
+  },
+  {
+   "title": "Andean–Saharan Ice Age",
+   "scenes": [
+    {
+     "narration": "Between 460 and 420 million years ago, the planet cooled into a large ice age. This period, called the Andean‑Saharan Ice Age, spanned the late Ordovician into the Silurian.",
+     "visual_query": [
+      "Andes mountains",
+      "Saharan desert",
+      "ice sheet spread"
+     ],
+     "on_screen": "460–420 Ma",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Scientists find glacial till layers, dropstones, and striated rocks in what are now South America and Africa. These marks show that ice sheets reached far into the tropics.",
+     "visual_query": [
+      "glacial till layer",
+      "dropstones",
+      "striated rock"
+     ],
+     "on_screen": "Late Ordovician",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "During this time, atmospheric temperatures fell, reducing tropical warmth. The cooling allowed ice to persist at higher latitudes, and the planet entered an extended icehouse phase.",
+     "visual_query": [
+      "tropical coastline",
+      "ice sheet",
+      "cooling trend"
+     ],
+     "on_screen": "Cooling Climate",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Sea levels dropped as water froze into ice sheets. Ocean currents slowed, and the planet’s albedo increased, reflecting more sunlight and reinforcing the cooling trend.",
+     "visual_query": [
+      "sea level drop",
+      "ice albedo",
+      "ocean currents"
+     ],
+     "on_screen": "Sea Level Drop",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Cold‑adapted species spread into lower latitudes. Some warm‑water organisms retreated or became extinct, reshaping marine communities and setting the stage for future evolutionary changes.",
+     "visual_query": [
+      "cold species",
+      "warm species",
+      "marine community"
+     ],
+     "on_screen": "Biological Shift",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "The Andean‑Saharan Ice Age sits between the earlier Cryogenian and the later late Paleozoic glaciations. It is one of only five well‑documented major ice ages in Earth’s history.",
+     "visual_query": [
+      "Cryogenian glaciation",
+      "late Paleozoic ice",
+      "glacial record"
+     ],
+     "on_screen": "Ice Age Sequence",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Today’s climate scientists study ancient glacial deposits to understand past ice‑age dynamics. The Andean‑Saharan record reminds us that Earth’s climate has long cycles of cooling and warming.",
+     "visual_query": [
+      "glacial deposits",
+      "climate science",
+      "ancient ice"
+     ],
+     "on_screen": "Modern Study",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Imagine a quiet, vast ice sheet stretching across continents, its weight slowly shaping mountains and carving valleys. That was the Andean‑Saharan Age, a gentle reshaper of Earth and gently cooled the planet.",
+     "visual_query": [
+      "Andes",
+      "Saharan dune",
+      "glacier landscape"
+     ],
+     "on_screen": "Earth Reborn",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Ice sheets grew in tropical latitudes, thickening to several kilometers. As they advanced, they scoured bedrock, carved valleys, and dropped massive boulders. When they retreated, the land rebounded slowly, leaving a record of glacial erosion. These cycles repeat over millions of years.",
+     "visual_query": [
+      "glacial erosion",
+      "boulder field",
+      "ice age landscape"
+     ],
+     "on_screen": "Glacial Record",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    }
+   ]
+  },
+  {
+   "title": "Late Paleozoic Ice Age",
+   "scenes": [
+    {
+     "narration": "During the late Paleozoic, between 360 and 260 million years ago, Earth entered a long, cold interval. Vast ice sheets grew over high‑latitude continents, marking the start of a new icehouse period that would shape future climates.",
+     "visual_query": [
+      "late paleozoic ice sheet",
+      "paleogeographic map 350 Ma"
+     ],
+     "on_screen": "Late Paleozoic Ice Age",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "The Karoo glaciation, named after the thick tills uncovered in South Africa’s Karoo region, records the thickest ice sheets of this era. These deposits reveal glacial erosion and meltwater channels that crisscross the ancient landscape.",
+     "visual_query": [
+      "karoo glacial till",
+      "south african karoo region"
+     ],
+     "on_screen": "Karoo Glaciation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Polar ice caps formed at the South African margin during the Carboniferous and early Permian, reaching latitudes that today lie near the equator. These caps were thick, extending hundreds of metres, and left behind glacial tillites that survive in the fossil record.",
+     "visual_query": [
+      "south african polar ice cap",
+      "carboniferous glacial tillite"
+     ],
+     "on_screen": "South African Ice Caps",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Similar glacial deposits appear across Gondwana, notably in Argentina, indicating that the southern supercontinent hosted synchronous ice sheets. These correlatives help map the extent of ancient ice and confirm the global nature of the late Paleozoic cold.",
+     "visual_query": [
+      "gondwana ice sheet",
+      "argentina glacial deposits"
+     ],
+     "on_screen": "Gondwana Correlatives",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "During this time, rising plant life increased atmospheric oxygen and lowered CO₂, creating a feedback that cooled the planet. The resulting icehouse persisted until the Permian, after which the Earth warmed again, ending the late Paleozoic glaciation.",
+     "visual_query": [
+      "oxygen rise plants",
+      "co₂ decline graph"
+     ],
+     "on_screen": "Plant Oxygen Feedback",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Even after millions of years, the fossils of these ancient ice sheets whisper of a world wrapped in cold. Their quiet legacy informs our understanding of climate change and the timeless dance of ice and earth, in the silent night of time.",
+     "visual_query": [
+      "fossil ice sheet layers",
+      "ancient ice sheet fossils"
+     ],
+     "on_screen": "Silent Ice Legacy",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "The late Paleozoic ice age set a precedent for future glaciations, influencing the configuration of continents and the flow of ocean currents. It laid the groundwork for the Quaternary glaciation that we experience today.",
+     "visual_query": [
+      "continental ice age influence",
+      "quaternary glaciation timeline"
+     ],
+     "on_screen": "Ice Age Precursor",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    }
+   ]
+  },
+  {
+   "title": "Mesozoic Brief Glaciations",
+   "scenes": [
+    {
+     "narration": "During the Mesozoic Era, long thought to be a warm, greenhouse world, scientists have uncovered evidence of brief glacial periods. These short, cool episodes punctuated the otherwise hot Early Cretaceous through the ages.",
+     "visual_query": [
+      "Mesozoic era map",
+      "greenhouse climate illustration"
+     ],
+     "on_screen": "Mesozoic Glaciations",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "In the Valanginian stage, roughly 140 million years ago, ice sheets began to form in high northern latitudes. Glacial deposits such as dropstones appear in sedimentary records worldwide.",
+     "visual_query": [
+      "Valanginian dropstones",
+      "Cretaceous sedimentary rock"
+     ],
+     "on_screen": "Valanginian Glaciation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "During the Hauterivian and Aptian, ice sheets pushed further south. Ice‑rafted glacial dropstones indicate that ice margins extended as far as the Iberian Peninsula, a surprising reach for that time globally.",
+     "visual_query": [
+      "Iberian Peninsula ice dropstones",
+      "Hauterivian glacier"
+     ],
+     "on_screen": "Iberian Ice Reach",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Later in the Cretaceous, the Turonian stage was once thought to host glaciation. However, the warmest period of the Phanerozoic casts doubt on whether ice actually existed then.",
+     "visual_query": [
+      "Turonian warm period",
+      "Phanerozoic Cretaceous sea level"
+     ],
+     "on_screen": "Turonian Debate",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Near the very end of the Maastrichtian, ice sheets and sea ice briefly returned to Antarctica. This late Cretaceous glacial pulse may have influenced ocean currents before the mass extinction.",
+     "visual_query": [
+      "Maastrichtian Antarctica ice",
+      "Cretaceous sea ice"
+     ],
+     "on_screen": "Late Cretaceous Ice",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Geological records such as glacial erratics, moraines, and varves from the Early Cretaceous provide tangible proof of these fleeting ice ages, confirming that even a greenhouse world can host glaciers.",
+     "visual_query": [
+      "Cretaceous glacial erratics",
+      "Moraines early Cretaceous"
+     ],
+     "on_screen": "Geological Proof",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "These brief Mesozoic glaciations remind us that Earth's climate is dynamic. They illustrate how continental positions, atmospheric CO₂, and orbital cycles can trigger ice even amid long warm spells.",
+     "visual_query": [
+      "Mesozoic climate dynamics",
+      "CO2 greenhouse effect"
+     ],
+     "on_screen": "Climate Dynamics",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Recognizing these Mesozoic glaciations reshapes our view of Earth's climate system. It shows that even in a greenhouse era, ice can form when atmospheric CO₂ falls, continents shift, and orbital parameters change. This knowledge helps predict future climate shifts for the next millions of years.",
+     "visual_query": [
+      "Future climate prediction",
+      "Mesozoic glaciation diagram"
+     ],
+     "on_screen": "Future Outlook",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    }
+   ]
+  },
+  {
+   "title": "Quaternary Glaciation Overview",
+   "scenes": [
+    {
+     "narration": "The Quaternary glaciation, often called the Pleistocene, began about 2.58 million years ago and continues today. It is a series of alternating glacials and interglacials. During glacials, ice sheets expand; during interglacials, they retreat, reshaping landscapes for the planet's surface and climate.",
+     "visual_query": [
+      "glacier ice sheet",
+      "Pleistocene timeline"
+     ],
+     "on_screen": "Quaternary Glaciation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "At the height of a glacial period, the Greenland and Antarctic ice sheets were the only surviving continental glaciers. Earlier, the Laurentide and Cordilleran sheets blanketed North America, but they have since melted away, leaving only the remnants that shape today’s coastlines.",
+     "visual_query": [
+      "Laurentide ice sheet map",
+      "Greenland ice sheet silhouette"
+     ],
+     "on_screen": "Ice Sheet Extent",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "The rhythm of glaciation follows a quasi‑periodic beat. Initially, cycles lasted about 41,000 years. After the Mid‑Pleistocene Transition around one million years ago, the rhythm slowed to roughly 100,000 years, producing eight full cycles in the last 740,000 years of glacial change.",
+     "visual_query": [
+      "Milankovitch cycle diagram",
+      "glacial cycle graph"
+     ],
+     "on_screen": "Glacial Cycle Length",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "When glaciers were at their peak, sea level sank about 120 metres below today’s level, as water was locked in ice. As the ice melted during interglacials, the ocean rose, reshaping coastlines and creating new bays and inlets and altered marine habitats.",
+     "visual_query": [
+      "sea level rise chart",
+      "coastline change illustration"
+     ],
+     "on_screen": "Sea Level Change",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Ice sheets increase Earth’s albedo, reflecting more sunlight and reinforcing cooling. Their weight depresses the crust, while melting creates rebound, both altering local climates. These feedbacks, combined with orbital shifts, helped sustain the long‑lasting cycle of glaciation for the planet's climate stability.",
+     "visual_query": [
+      "ice sheet albedo effect",
+      "isostatic rebound animation"
+     ],
+     "on_screen": "Ice Feedbacks",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Today we live in the Holocene, an interglacial that began 11,700 years ago. Ice sheets from the last glacial period are slowly retreating, leaving about ten percent of the planet’s land surface under ice, mainly in Greenland, Antarctica and high mountains and the Arctic.",
+     "visual_query": [
+      "Holocene timeline",
+      "current Greenland ice extent"
+     ],
+     "on_screen": "Holocene Interglacial",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    }
+   ]
+  },
+  {
+   "title": "Ice Sheet Dynamics",
+   "scenes": [
+    {
+     "narration": "Ice sheets are vast bodies of land‑based ice that grow when snowfall exceeds melting. During cold periods they expand, covering large swaths of the northern continents. In warm intervals they retreat, leaving behind scarred landscapes.",
+     "visual_query": [
+      "ice sheet overview",
+      "glacier mass balance diagram"
+     ],
+     "on_screen": "Ice Sheet Dynamics",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "The Laurentide ice sheet, a giant of the Last Glacial Maximum, once blanketed most of North America. Its thickness reached several kilometers, and its southern edge extended into the mid‑North Atlantic. After the glacial period it melted, reshaping the continent.",
+     "visual_query": [
+      "Laurentide ice sheet map",
+      "North America glacial extent"
+     ],
+     "on_screen": "Laurentide",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "The Greenland ice sheet remains today as the world’s second largest. During glacial periods it expanded northward, while in interglacials its area contracted. Its ice volume has fluctuated over the last 120,000 years, influencing sea level.",
+     "visual_query": [
+      "Greenland ice sheet map",
+      "Greenland ice sheet thickness"
+     ],
+     "on_screen": "Greenland",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Antarctica hosts an ice sheet that has existed continuously since the late Cenozoic. Covering the entire continent, it can exceed 4 km in thickness. Its presence increases the planet’s albedo, reinforcing cooling during icehouse periods.",
+     "visual_query": [
+      "Antarctic ice sheet map",
+      "Antarctica ice thickness"
+     ],
+     "on_screen": "Antarctica",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "When ice sheets grow, their weight presses down on the Earth's crust, creating isostatic depression. As the ice melts, the crust slowly rebounds. This vertical movement shapes modern coastlines, influences lake basins, and affects global sea level.",
+     "visual_query": [
+      "isostatic depression illustration",
+      "ice sheet rebound diagram"
+     ],
+     "on_screen": "Isostatic Adjustment",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Ice sheets balance accumulation and ablation. The equilibrium line separates zones where snowfall exceeds melt from zones where melt dominates. When the line moves uphill, an ice sheet gains mass; when it retreats, the sheet loses thickness.",
+     "visual_query": [
+      "glacier equilibrium line illustration",
+      "accumulation zone diagram"
+     ],
+     "on_screen": "Equilibrium Line",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Glaciology"
+    },
+    {
+     "narration": "The growth of ice sheets increases Earth's albedo, reflecting more sunlight and amplifying cooling. As they shrink, the planet warms, completing a natural cycle that shapes the rhythm of our ever global climate system.",
+     "visual_query": [
+      "ice albedo illustration",
+      "global climate cycle diagram"
+     ],
+     "on_screen": "Climate Feedback",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    }
+   ]
+  },
+  {
+   "title": "Glacial Features",
+   "scenes": [
+    {
+     "narration": "Glacial landscapes hold quiet testimonies of ancient ice. Features such as moraines, drumlins, eskers, varves, kettles, and kames record the advance and retreat of glaciers. These landforms, found across former ice margins, are the fingerprints of past ice ages in the world in history.",
+     "visual_query": [
+      "glacial moraine field",
+      "drumlin landscape",
+      "esker ridge"
+     ],
+     "on_screen": "Frozen Landmarks",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Moraines are ridges of unsorted till left behind by moving ice. Terminal moraines mark a glacier's furthest reach, lateral moraines trace its sides, while ground moraines blanket the bed as glaciers melt and deposit debris in the northern hemisphere and southern continents.",
+     "visual_query": [
+      "terminal moraine",
+      "lateral moraine",
+      "ground moraine"
+     ],
+     "on_screen": "Moraine Types",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Glaciology"
+    },
+    {
+     "narration": "Drumlins are smooth, elongated hills sculpted by glacial ice. Their tapered ends point upstream, revealing the direction of flow. Composed of till, drumlins form subtle ridges that trace the path of retreating glaciers across the landscape in the northern hemisphere and land.",
+     "visual_query": [
+      "drumlin ridge",
+      "glacial hill",
+      "tapered drumlin"
+     ],
+     "on_screen": "Drumlin Flow",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Glaciology"
+    },
+    {
+     "narration": "Eskers are long, winding ridges of gravel and sand, carved by meltwater streams flowing beneath stagnant ice. Their steep sides and smooth surfaces betray ancient subglacial channels, marking the paths where meltwater once tunneled through the ice sheet in the northern hemisphere.",
+     "visual_query": [
+      "esker ridge",
+      "subglacial meltwater channel",
+      "gravel ridge"
+     ],
+     "on_screen": "Subglacial Rivers",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Glaciology"
+    },
+    {
+     "narration": "Varves are thin, layered beds formed each year in proglacial lakes, with coarser summer deposits and finer winter layers. Kettles are depressions left by stranded ice blocks, while kames are low hills of stratified drift, all recording past glacial activity in history.",
+     "visual_query": [
+      "varve sediment",
+      "kettle lake",
+      "kame hill"
+     ],
+     "on_screen": "Stratified Deposits",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Glaciology"
+    },
+    {
+     "narration": "These glacial landforms carve and reshape continents. Moraines scar valleys, drumlins smooth ridges, eskers guide rivers, and varved lakes mark climate change. Together they form a silent record, confirming that Earth once lay under vast, moving ice sheets in the past glacial.",
+     "visual_query": [
+      "glacial lake",
+      "drumlin field",
+      "esker stream"
+     ],
+     "on_screen": "Glacial Landscapes",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    }
+   ]
+  },
+  {
+   "title": "Geological Evidence for Ice Ages",
+   "scenes": [
+    {
+     "narration": "Geological evidence for ice ages is carved into the land itself. Glaciers scoured bedrock, leaving long‑handed scratches known as striations. These marks show the direction and force of ancient ice sheets moving across the earth.",
+     "visual_query": [
+      "glacial striations",
+      "bedrock scratches"
+     ],
+     "on_screen": "Rock Scouring",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Beyond scratches, glaciers built visible landforms. Moraines pile up debris at their edges, while drumlins are smooth, elongated hills formed by moving ice. Valley cutting by glaciers sculpts deep U‑shaped troughs that once carried massive glaciers.",
+     "visual_query": [
+      "glacial moraine",
+      "drumlin field"
+     ],
+     "on_screen": "Landforms",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "When ice melts, it leaves behind unsorted material called till. Tillites are the lithified version of this blanket of mud, sand, boulders, and clay that blankets ancient valleys, recording the ice’s final retreat.",
+     "visual_query": [
+      "till deposit",
+      "tillite layer"
+     ],
+     "on_screen": "Till Deposits",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Erratic boulders are another testament to glacial transport. Rocks quarried far from their bedrock, carried by ice, settle on new landscapes. Their size and type reveal how far a glacier once pushed.",
+     "visual_query": [
+      "erratic boulder",
+      "glacial transport"
+     ],
+     "on_screen": "Erratics",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "The story is not simple. Each glacial advance erases or overlaps older marks, making it hard to see a clear sequence. Distorting earlier evidence is one of the biggest challenges for geologists.",
+     "visual_query": [
+      "overlapping glacial marks",
+      "erased strata"
+     ],
+     "on_screen": "Layer Overlap",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Early scientists believed glaciations were short. They could not date the sediment layers accurately. Without precise ages, it seemed glaciers rose and fell rapidly, a view that later proved wrong.",
+     "visual_query": [
+      "early glaciation dating",
+      "sediment layer uncertainty"
+     ],
+     "on_screen": "Old Dating",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Modern sediment and ice cores changed the picture. Core records show that glacials last tens of thousands of years, while interglacials are brief. This new timeline matches the geological record of moraines, drumlins, and erratics.",
+     "visual_query": [
+      "ice core record",
+      "glacial timeline"
+     ],
+     "on_screen": "Core Records",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    }
+   ]
+  },
+  {
+   "title": "Chemical Evidence",
+   "scenes": [
+    {
+     "narration": "Scientists study the tiny fingerprints left by the atmosphere inside ancient snow. When snow turns to ice, it traps bubbles of air and tiny water molecules that carry different isotope signatures. These chemical clues are the key to reading past temperatures today.",
+     "visual_query": [
+      "polar ice core sample",
+      "isotope measurement lab"
+     ],
+     "on_screen": "Isotope fingerprints in ice",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "The two main isotopes of oxygen used are ^16O and ^18O. In warmer climates, lighter ^16O evaporates more readily and becomes abundant in the water that freezes. Cooler periods leave a higher proportion of heavier ^18O in the ice for recording history.",
+     "visual_query": [
+      "oxygen isotope symbols",
+      "temperature indicator graph"
+     ],
+     "on_screen": "Oxygen isotopes",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "By measuring the ^18O/^16O ratio in successive layers of an ice core, researchers can infer the temperature of the atmosphere when each layer was formed. A higher ratio indicates colder periods, while a lower ratio points to warmer times for the glacial history record.",
+     "visual_query": [
+      "ice core temperature plot",
+      "isotope ratio graph"
+     ],
+     "on_screen": "Temperature from ratios",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "The ice itself holds tiny bubbles of ancient air. When scientists pressurize these bubbles, they release gases that reveal past concentrations of carbon dioxide and methane. These gas levels, together with isotope data, help build a complete climate story for.",
+     "visual_query": [
+      "ice bubble extraction",
+      "gas chamber analysis"
+     ],
+     "on_screen": "Air bubbles & gases",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "While isotope ratios are powerful, they can be influenced by factors other than temperature, such as changes in precipitation patterns or ice melt rates. Scientists use additional proxies and calibrations to separate these effects and refine the temperature estimates for more accuracy.",
+     "visual_query": [
+      "confounding factor diagram",
+      "proxy calibration chart"
+     ],
+     "on_screen": "Separating influences",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Ice core records extend back over 800,000 years, capturing dozens of glacial and interglacial cycles. They show a clear link between isotope ratios, atmospheric gases, and sea‑level changes, confirming that Earth’s climate has a natural rhythm shaped by orbital forces for the.",
+     "visual_query": [
+      "ice core timeline",
+      "sea level graph"
+     ],
+     "on_screen": "Glacial cycles timeline",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    }
+   ]
+  },
+  {
+   "title": "Paleontological Evidence",
+   "scenes": [
+    {
+     "narration": "Fossils tell the story of ice ages in remarkable and vivid ways. When glaciers advanced and temperatures fell, organisms responded to change. Cold-adapted species spread southward into lower latitudes. Warm-loving creatures retreated or went extinct. This geographical shift in fossil distributions reveals glacial changes.",
+     "visual_query": [
+      "fossil ammonite",
+      "glacial valley landscape"
+     ],
+     "on_screen": "Paleontological Evidence",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Paleontologists examine long sequences of rock spanning many latitudes across the world. They search carefully for ancient organisms that remained unchanged for millions of years. By identifying the temperature preferences of these creatures, scientists decipher ice age patterns. Each fossil holds clues.",
+     "visual_query": [
+      "sediment layers rock core",
+      "paleontologist fossil"
+     ],
+     "on_screen": "Studying Fossil Records",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "This paleontological evidence is quite difficult to interpret correctly. Scientists need long sequences of sediments across wide latitudes that can be easily correlated. They must locate the relevant fossils. Finding ancient organisms with clear temperature preferences requires patience, skill, and dedication.",
+     "visual_query": [
+      "sediment layer section",
+      "fossil excavation"
+     ],
+     "on_screen": "Challenges in Interpretation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Deep in the dark ocean floor, fossils rest in sediment layers below. Studies of deep-sea cores and their fossils show how climate changed. This record indicates that climate fluctuations match scientific predictions about ice ages. The ocean preserves memory of frozen times.",
+     "visual_query": [
+      "sediment core tube",
+      "paleontologist examining core"
+     ],
+     "on_screen": "Ocean Records Revealed",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "A tiny marine organism called Coccolithus pelagicus changed its geographical distribution around two point seven four million years ago. This shift in its range marks when glaciation truly began. Single fossils hold secrets of ice ages. All life responds to Earth's climatic rhythms.",
+     "visual_query": [
+      "marine plankton fossil",
+      "microscopic coccolithophore"
+     ],
+     "on_screen": "Coccolithus pelagicus 2.74 Million Years Ago",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Ice cores and ocean sediment cores together provide credible records spanning many millions of years. These paleontological records confirm geological evidence of past glaciations. Life and ice are linked forever. The story is written in stone, in every layer, in every fossil.",
+     "visual_query": [
+      "ice core layers",
+      "sediment core samples"
+     ],
+     "on_screen": "Linking Life and Ice",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    }
+   ]
+  },
+  {
+   "title": "Discovery of Quaternary Glaciation Features",
+   "scenes": [
+    {
+     "narration": "Field geologists walked across frozen plains, tracing the outlines of ancient glaciers. They noted the subtle ridges and meltwater channels, each a silent record of ice that once flowed like slow rivers of stone today again.",
+     "visual_query": [
+      "frozen plains with glacial ridges",
+      "meltwater channel on bare ground"
+     ],
+     "on_screen": "Field Mapping",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Mapping revealed that the ice did not stay in one place. Instead, it advanced, retreated, and retreated again, leaving behind a series of moraines that told a story of rising and falling temperatures for centuries past.",
+     "visual_query": [
+      "glacial moraine line",
+      "retreating ice sheet"
+     ],
+     "on_screen": "Advances & Retreats",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Over decades, hundreds of geologists compiled these observations into detailed maps. Each map layered the evidence, showing where ice once stood and where it had melted, creating a comprehensive picture of glacial history for scientists and today.",
+     "visual_query": [
+      "glacial map with layers",
+      "archaeological map overlay"
+     ],
+     "on_screen": "Map Compilation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Fieldwork took glaciologists to remote valleys, boreholes, and riverbeds. They measured striations, collected till samples, and noted the orientation of drumlins, each detail helping to reconstruct the ancient ice flow in the past seasons that we.",
+     "visual_query": [
+      "drumlins in valley",
+      "borehole core sample"
+     ],
+     "on_screen": "Field Sites",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Glaciology"
+    },
+    {
+     "narration": "Maps showed not just one, but several glacial cycles. Each cycle left distinct landforms—Labrador, Laurentide, and Scandinavian ice sheets—whose margins shifted over time, reflecting the waxing and waning of the planet’s cold for the Earth today.",
+     "visual_query": [
+      "Labrador ice sheet",
+      "Laurentide ice sheet map"
+     ],
+     "on_screen": "Glacial Cycles",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "These maps are more than pictures; they are climate archives. By overlaying them with ice core data, globally scientists can see how temperature, sea level, and atmospheric CO₂ rose and fell with the ice in history of.",
+     "visual_query": [
+      "ice core data overlay",
+      "climate archive"
+     ],
+     "on_screen": "Climate Archive",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Today, the compiled glacial maps guide restoration efforts, inform sea‑level projections, and remind us that the Earth’s surface is constantly reshaped by the quiet, enduring work of glaciers for future generations to understand our world today.",
+     "visual_query": [
+      "sea level projection",
+      "glacier restoration work"
+     ],
+     "on_screen": "Future Guidance",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    }
+   ]
+  },
+  {
+   "title": "Impact on Landscapes",
+   "scenes": [
+    {
+     "narration": "During a glacier's advance, ice scours the bedrock, gouging valleys and removing surface material. This powerful erosion shapes the landscape, leaving deep troughs that later become the channels for meltwater.",
+     "visual_query": [
+      "glacier eroding valley",
+      "bedrock gouge by ice"
+     ],
+     "on_screen": "Glacial Erosion",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "When glaciers retreat, they deposit unsorted till—boulders, sand, and clay—forming moraines and drumlins. These deposits blanket the land, creating new ridges that stand out against the surrounding plain.",
+     "visual_query": [
+      "glacial moraine",
+      "drumlin formation"
+     ],
+     "on_screen": "Till & Moraines",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Melting ice releases vast amounts of water, carving out tunnels beneath the ice sheet. These tunnel valleys become dry riverbeds or, after the ice disappears, transform into long, narrow lakes that stretch across the former margin.",
+     "visual_query": [
+      "tunnel valley glacier",
+      "subglacial meltwater channel"
+     ],
+     "on_screen": "Tunnel Valleys",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "The immense weight of continental ice depresses the Earth's crust, creating a long‑term slope toward the ice sheet. As the ice melts, the land slowly rebounds, forming basins that fill with water to become lakes.",
+     "visual_query": [
+      "ice sheet crustal depression",
+      "rebound basin formation"
+     ],
+     "on_screen": "Rebound Basins",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Glacial rivers, once cut by meltwater, follow new paths carved by ice. Their altered courses deposit fine sediments, reshaping floodplains and creating fertile lush valleys that later support diverse ecosystems.",
+     "visual_query": [
+      "glacial meltwater river",
+      "new river path after glaciation"
+     ],
+     "on_screen": "River Course Change",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Large lakes such as the Great Lakes and the Baltic Sea owe their existence to glacial rebound and former ice margins. Their deep basins were carved by ice, then filled as the ice retreated.",
+     "visual_query": [
+      "Great Lakes basin formation",
+      "Baltic Sea glacial basin"
+     ],
+     "on_screen": "Great Lakes",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Plunging ice sheets scoured and scoured, leaving behind tillites and erratics. These scattered boulders now serve as markers of past ice extents, guiding scientists to reconstruct ancient glacier paths.",
+     "visual_query": [
+      "glacial erratic boulders",
+      "tillite deposit"
+     ],
+     "on_screen": "Erratic Boulders",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Glaciology"
+    },
+    {
+     "narration": "The combined actions of erosion, deposition, and lake formation during ice ages reshape continents. In time, these changes set the stage for future landscapes, rivers, and habitats that thrive beyond the glaciers.",
+     "visual_query": [
+      "post-glacial landscape",
+      "river valley after ice age"
+     ],
+     "on_screen": "Post‑Glacial Landscape",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    }
+   ]
+  },
+  {
+   "title": "Glacial Lakes",
+   "scenes": [
+    {
+     "narration": "Glacial lakes are born when massive ice sheets melt, leaving deep depressions in the earth’s crust. These basins fill with water, forming calm, reflective bodies that shape landscapes.",
+     "visual_query": [
+      "glacial depression lake",
+      "earth crust deformation"
+     ],
+     "on_screen": "Glacial Lakes",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "North America was covered by the Laurentide ice sheet, about three thousand meters thick. When it retreated, its weight depressed the land, creating basins for the Great Lakes.",
+     "visual_query": [
+      "Laurentide ice sheet",
+      "great lakes basin"
+     ],
+     "on_screen": "Laurentide Ice",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "The Great Lakes now sit on a sloping basin caused by post‑glacial rebound. Their combined area exceeds 244,000 square kilometers, making them the largest fresh‑water system on Earth.",
+     "visual_query": [
+      "great lakes water",
+      "great lakes map"
+     ],
+     "on_screen": "Great Lakes Basin",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Similarly, the Baltic Sea basin was carved by the Scandinavian ice sheet. As the ice melted, the depressed crust rose, leaving a brackish sea that borders many nations.",
+     "visual_query": [
+      "scandinavian ice sheet",
+      "baltic sea basin"
+     ],
+     "on_screen": "Baltic Sea",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "The sea’s depth averages only about 55 meters, a legacy of the ice’s weight. It is home to marine life and a vital route for shipping across Europe.",
+     "visual_query": [
+      "baltic sea depth",
+      "baltic sea map"
+     ],
+     "on_screen": "Baltic Sea Depth",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Beyond the ice margins, glaciers created pluvial lakes—vast bodies of water in arid regions that formed when meltwater filled valleys and basins, leaving behind large and fossilized shorelines.",
+     "visual_query": [
+      "pluvial lake arid region",
+      "meltwater basin"
+     ],
+     "on_screen": "Pluvial Lakes",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "An example is the ancient lake that once filled the Channeled Scablands of Washington State, its remnants visible in the wide, dry valleys and layered sedimentary deep deposits.",
+     "visual_query": [
+      "channeled scablands",
+      "dry valleys"
+     ],
+     "on_screen": "Channeled Scablands",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "These glacial lakes carve valleys, deposit sediments, and create fertile plains. Over millennia, they also influence local climate, water cycles, and the distribution of plant and animal species.",
+     "visual_query": [
+      "glacial valley erosion",
+      "fertile plains"
+     ],
+     "on_screen": "Glacial Impact",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Today, the great lakes and pluvial remnants remind us of the Earth's dynamic past. Their tranquil waters echo the slow, enduring rhythm of glacial change in the world.",
+     "visual_query": [
+      "great lakes tranquil",
+      "modern world lake"
+     ],
+     "on_screen": "Glacial Legacy",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    }
+   ]
+  },
+  {
+   "title": "Milankovitch Cycles",
+   "scenes": [
+    {
+     "narration": "The rhythm of Earth's orbit sets the stage for ice ages. Three subtle cycles—eccentricity, axial tilt, and precession—dance over tens of thousands of years, nudging the planet toward cooler or warmer moods.",
+     "visual_query": [
+      "Earth orbit diagram",
+      "planetary axis illustration",
+      "glacial cycle graphic"
+     ],
+     "on_screen": "Milankovitch cycles",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Eccentricity measures how stretched the planet’s path is around the Sun. Roughly every 100,000 years this shape waxes and wanes, subtly altering the distance Earth travels and the amount of solar energy it receives each season.",
+     "visual_query": [
+      "eccentric orbit illustration",
+      "orbit ellipse diagram",
+      "sun-earth distance graph"
+     ],
+     "on_screen": "Eccentricity 100k",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "The planet’s axis tilts between about 22° and 24.5°, a cycle of roughly 41,000 years. A larger tilt amplifies seasonal extremes—sunlight pours in the summer, pours out in the winter—setting the stage for glaciers to grow.",
+     "visual_query": [
+      "axial tilt illustration",
+      "tilt angle diagram",
+      "seasonal contrast graphic"
+     ],
+     "on_screen": "Tilt 41k",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Precession is the wobble of Earth’s spin, completing a full cycle in about 26,000 years. It shifts the timing of seasons relative to Earth’s closest approach to the Sun, fine‑tuning the seasonal contrast that feeds or melts ice.",
+     "visual_query": [
+      "precession wobble diagram",
+      "precession cycle illustration",
+      "seasons shift graphic"
+     ],
+     "on_screen": "Precession 26k",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Milankovitch cycles do not change the total yearly sunshine Earth receives; instead they reshape seasonal contrast. When summer warmth is reduced, ice can accumulate. When winter cold is lessened, ice melts. These ebb and flow patterns repeat every tens of thousands of years.",
+     "visual_query": [
+      "seasonal contrast animation",
+      "ice accumulation diagram",
+      "glacial melt graphic"
+     ],
+     "on_screen": "Seasonal contrast",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "These slow, graceful oscillations set the rhythm of glacial ages. Over the last two million years, their interplay with climate feedbacks—such as ice albedo and greenhouse gases—has carved the continents and shaped the world we see today.",
+     "visual_query": [
+      "glacial erosion landscape",
+      "continental ice sheet map",
+      "mountain carving illustration"
+     ],
+     "on_screen": "Glacial impact",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Today, Earth rests in the Holocene interglacial, a warm pause between past glacial swings. Scientists monitor the remaining ice sheets, seeking to understand how Milankovitch rhythms may steer future climate for humanity.",
+     "visual_query": [
+      "Holocene climate map",
+      "current ice sheets",
+      "future climate projection"
+     ],
+     "on_screen": "Present interglacial",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    }
+   ]
+  },
+  {
+   "title": "Atmospheric CO2",
+   "scenes": [
+    {
+     "narration": "Around the world, the atmosphere has been losing carbon dioxide for millions of years. Today the concentration is about 400 parts per million, a fraction of the levels seen during the Mesozoic greenhouse era today now.",
+     "visual_query": [
+      "CO2 gas molecule illustration",
+      "graph of atmospheric CO2 over time"
+     ],
+     "on_screen": "CO₂ drop",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Carbon dioxide is a powerful greenhouse gas. It traps heat that the Earth radiates to space, keeping the planet warm. When CO₂ levels fell, the planet’s natural insulation weakened, allowing more heat to escape gradually over.",
+     "visual_query": [
+      "CO₂ greenhouse effect diagram",
+      "polar ice sheet illustration"
+     ],
+     "on_screen": "Greenhouse role",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Scientists examine ice cores and find that CO₂ dropped before and during the Antarctic glaciation. This pattern suggests that lower carbon dioxide helped trigger the cooling that allowed vast ice sheets to form in Antarctica today.",
+     "visual_query": [
+      "Antarctic ice core sample",
+      "glacial ice sheet map"
+     ],
+     "on_screen": "CO₂ drop traced",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "CO₂ decline helped start ice ages, but it may act as a feedback in glacial cycles. High CO₂ near the end of a glacial period warms the planet, while low CO₂ during glacial period reinforces cooling.",
+     "visual_query": [
+      "CO₂ concentration graph",
+      "ice core CO₂ record"
+     ],
+     "on_screen": "CO₂ as feedback",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Astronomical Milankovitch cycles set the rhythm of ice ages, but the atmosphere’s CO₂ levels modulate the amplitude of the temperature swings. When CO₂ is low, the Milankovitch‑induced cooling deepens, leading to dramatically larger ice sheets in Europe.",
+     "visual_query": [
+      "Milankovitch cycle diagram",
+      "glacial extent map Europe"
+     ],
+     "on_screen": "CO₂ shapes Milankovitch",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Lower CO₂ during glacials caused the planet to lock more water in ice, lowering sea level by about 120 meters. When CO₂ rises in interglacials, ice melts, sea level rises, and the planet’s surface readjusts rapidly.",
+     "visual_query": [
+      "sea level change graph",
+      "glacial meltwater illustration"
+     ],
+     "on_screen": "CO₂ and sea level",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Today’s atmospheric CO₂ is higher than during any recent glacial period, suggesting that future warming may outpace natural glacial cycles. Scientists monitor CO₂ to understand how quickly feedbacks and ice dynamics might respond to continued emissions.",
+     "visual_query": [
+      "future CO₂ projection chart",
+      "ice sheet model simulation"
+     ],
+     "on_screen": "Future CO₂",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    }
+   ]
+  },
+  {
+   "title": "Plate Tectonics & Ocean Currents",
+   "scenes": [
+    {
+     "narration": "Long before glaciers swelled the continents, the earth's plates were moving. North and South America drifted westward from Eurasia, carving the Atlantic into a narrow, north‑south corridor that would later influence currents.",
+     "visual_query": [
+      "continental drift plate motion illustration",
+      "Atlantic Ocean narrow corridor map"
+     ],
+     "on_screen": "Plate Drift",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "At the Eocene‑Oligocene transition, the opening of the Drake Passage 33.9 million years ago severed Antarctica from South America. The new channel let the Antarctic Circumpolar Current circle the continent.",
+     "visual_query": [
+      "Drake Passage opening diagram",
+      "Antarctic Circumpolar Current map"
+     ],
+     "on_screen": "Drake Passage",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "With the current flowing, Antarctica became thermally isolated. Warm equatorial waters could no longer reach the poles, and vast ice sheets began to build, cooling the planet further.",
+     "visual_query": [
+      "Antarctic ice sheet growth timeline",
+      "polar isolation diagram"
+     ],
+     "on_screen": "Ice Isolation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Around 3.65 to 3.5 million years ago, the North Atlantic Current weakened, cooling and freshening the Arctic Ocean, setting the stage for sea ice to expand before continental glaciers.",
+     "visual_query": [
+      "North Atlantic Current weakening chart",
+      "Arctic sea ice expansion map"
+     ],
+     "on_screen": "NAC Weakening",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "A few million years later, the Isthmus of Panama rose, closing the Pacific‑Atlantic strait. The barrier intensified poleward heat transport, strengthening the North Atlantic thermohaline circulation and delivering moisture to the Arctic.",
+     "visual_query": [
+      "Panama Isthmus tectonic diagram",
+      "North Atlantic heat transport map"
+     ],
+     "on_screen": "Panama Rise",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "The reinforced North Atlantic current pumped warm, salty water northward, stirring the atmosphere. The resulting moisture surge helped cool the Arctic, triggering the first extensive ice sheets across North America and Eurasia.",
+     "visual_query": [
+      "North Atlantic thermohaline circulation illustration",
+      "Northern Hemisphere ice sheet map"
+     ],
+     "on_screen": "North Glaciation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Thus, the movement of continents reshaped ocean currents. From the Drake Passage’s isolation to Panama’s closure, the planet’s heat balance shifted, setting the stage for repeated glacial cycles.",
+     "visual_query": [
+      "global ocean circulation diagram",
+      "glacial cycle timeline"
+     ],
+     "on_screen": "Plate‑Current Cycle",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "When continents drift and currents change, the Earth’s climate follows. The slow, steady dance of plates and waters has guided ice ages for millions of years, a gentle rhythm of cooling and warming.",
+     "visual_query": [
+      "earth plate motion slow movie",
+      "glacier growth image"
+     ],
+     "on_screen": "Climate Rhythm",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    }
+   ]
+  },
+  {
+   "title": "Mountain Uplift",
+   "scenes": [
+    {
+     "narration": "Mountains rise, and with them, the air becomes cooler. In the Late Cenozoic, the uplift of high plateaus and ranges helped set the stage for the Quaternary glaciation. Their towering heights pulled cold air upward.",
+     "visual_query": [
+      "mountain range silhouette",
+      "elevation change illustration"
+     ],
+     "on_screen": "Mountain Uplift & Cooling",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "In Greenland, the west and east uplands rose in two distinct phases, roughly ten and five million years ago. These peaks became the foundation of a vast ice sheet, its weight reshaping the planet's surface.",
+     "visual_query": [
+      "Greenland uplift map",
+      "ice sheet growth diagram"
+     ],
+     "on_screen": "Greenland Uplift Phases",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "South America's Andes rose to new heights about one million years ago. The Principal Cordillera's elevation allowed valley glaciers to form, carving deep valleys and leaving behind a record of ice that once blanketed the peaks.",
+     "visual_query": [
+      "Andes mountain profile",
+      "valley glacier carving"
+     ],
+     "on_screen": "Andes Glacial Rise",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "The Rocky Mountains, rising over the past ten million years, acted as a giant spire. Their high peaks forced moist air upward, cooling it and producing more snowfall. Such orographic lift is a key driver of glacier growth.",
+     "visual_query": [
+      "Rocky Mountains snow cover",
+      "orographic lift illustration"
+     ],
+     "on_screen": "Rockies Orographic Effect",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "When mountains rise, they intercept prevailing winds. The air cools, droplets condense, and rain falls higher, feeding glaciers. This increased precipitation on mountain flanks helped sustain ice sheets during glacial peaks, especially during the coldest times.",
+     "visual_query": [
+      "mountain precipitation diagram",
+      "snowfall on mountain flank"
+     ],
+     "on_screen": "Mountain Precipitation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Mountains also steer jet streams, steering cold air toward higher latitudes. The combined effect of higher elevation and altered wind patterns lowered regional temperatures, making it easier for ice to accumulate and persist.",
+     "visual_query": [
+      "jet stream over mountains",
+      "temperature drop over highland"
+     ],
+     "on_screen": "Jet Stream Cooling",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Thus, the rise of Greenland, Andes, and Rockies did more than shape peaks; they reshaped climate. Their towering heights pulled cold air upward, trapped moisture, and cooled the world, paving the way for the great ice ages.",
+     "visual_query": [
+      "glacial landscape",
+      "world map with ice ages"
+     ],
+     "on_screen": "Mountains Paved the Way",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    }
+   ]
+  },
+  {
+   "title": "Sea Level Changes",
+   "scenes": [
+    {
+     "narration": "During the deepest glacial periods, the vast ice sheets that blanketed North America, Europe, and Asia pressed the planet’s crust down. Scientists measure that when these sheets were at their maximum, global sea level fell by about 120 meters, or 394 feet, compared with today.",
+     "visual_query": [
+      "glacial ice sheet over North America",
+      "sea level drop illustration"
+     ],
+     "on_screen": "120 m lower sea level",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "The weight of the ice forced the lithosphere to sink, a process called crustal subsidence. Under the thickest ice, the land sank several hundred meters. This sinking lowered the surrounding sea floor, creating deep channels that would later become floodplains or lakes.",
+     "visual_query": [
+      "crustal subsidence diagram",
+      "ice weight sinking earth"
+     ],
+     "on_screen": "Crustal subsidence",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "When the ice finally melted, the relieved crust began to rise—a slow, gravitational readjustment known as isostatic rebound. The uplift was uneven; regions under the heaviest ice rose more rapidly, carving a gentle slope that directed meltwater into newly formed basins.",
+     "visual_query": [
+      "isostatic rebound illustration",
+      "uplift after glacial melt"
+     ],
+     "on_screen": "Isostatic rebound",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Glaciology"
+    },
+    {
+     "narration": "In the last 12,000 years, this rebound has lifted portions of the North American and European coastlines by up to 30 meters, allowing sea levels to rise locally faster than the global average. The process continues today, slowly reshaping shorelines.",
+     "visual_query": [
+      "North American coast uplift",
+      "elevation change due to rebound"
+     ],
+     "on_screen": "Coastline uplift",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Glaciology"
+    },
+    {
+     "narration": "These changes have carved fjords, drowned ancient river valleys, and shifted the positions of ancient shorelines that were once home to early humans. Understanding the patterns of sea level rise and land rebound helps predict future coastal transformations.",
+     "visual_query": [
+      "fjord formation",
+      "drowned river valley"
+     ],
+     "on_screen": "Fjord and drowned valleys",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Glaciology"
+    },
+    {
+     "narration": "Today, scientists use satellite altimetry and GPS to map the slow creep of the crust, measuring uplift rates of a few millimetres per year in formerly glaciated regions. These measurements confirm that the Earth is still in the process of readjusting after the last ice age continually globally.",
+     "visual_query": [
+      "satellite altimetry image",
+      "GPS land uplift measurement"
+     ],
+     "on_screen": "Modern uplift measurements",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Glaciology"
+    }
+   ]
+  },
+  {
+   "title": "Present Interglacial: The Holocene",
+   "scenes": [
+    {
+     "narration": "The Holocene, our present interglacial, began 11,700 years ago. Since then Earth has warmed, moving beyond the cold cycles that defined earlier glacial periods today.",
+     "visual_query": [
+      "Holocene timeline",
+      "interglacial period illustration"
+     ],
+     "on_screen": "Holocene Begins 11,700 years ago",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "This warming has gradually thinned the ice sheets that once blanketed northern continents. The Greenland and former Laurentide ice have retreated, leaving a legacy of meltwater that shapes modern coastlines.",
+     "visual_query": [
+      "melting Greenland ice sheet",
+      "retreating ice sheet glacier"
+     ],
+     "on_screen": "Ice Sheets Retreating",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Today the remaining ice sheets are still massive. Greenland covers roughly 2.2 million square kilometres, while Antarctica spans nearly 14 million square kilometres, retaining the planet's largest reservoirs of frozen water.",
+     "visual_query": [
+      "Greenland ice sheet map",
+      "Antarctica ice sheet map"
+     ],
+     "on_screen": "Poles Still Massive",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Beyond these polar giants, glaciers persist in high mountains, but they occupy only about ten percent of Earth's land surface. Their presence is a quiet reminder of the planet's cold heritage.",
+     "visual_query": [
+      "mountain glaciers",
+      "global glacier distribution map"
+     ],
+     "on_screen": "10% Land Covered",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Alpine glaciers carve deep valleys in the Himalayas, Rockies, Alps, and Andes, their crevasses reflecting the slow, patient flow of ice that has sculpted continents over millennia.",
+     "visual_query": [
+      "Himalayan glaciers",
+      "Alpine mountain glacier"
+     ],
+     "on_screen": "Mountain Glaciers Remain",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "As ice retreats, sea levels rise, slowly reshaping shorelines. The melting of continental ice has contributed to a sea level that is about 120 metres higher than during the last glacial maximum.",
+     "visual_query": [
+      "sea level rise map",
+      "glacial meltwater contribution"
+     ],
+     "on_screen": "Sea Level Rising",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "In the quiet present, the world watches the glaciers shrink, aware that each drop of meltwater is a subtle shift in Earth's rhythm. The future will test how these icy giants endure.",
+     "visual_query": [
+      "glacier shrinkage animation",
+      "ice mass loss graph"
+     ],
+     "on_screen": "Glaciers Shrink",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    }
+   ]
+  },
+  {
+   "title": "Future Outlook",
+   "scenes": [
+    {
+     "narration": "Today, Earth rests in the Holocene, an interglacial that began 11,700 years ago. Yet the planet still harbors vast ice sheets at the poles, a reminder that glacial cycles endure for the distant future generations today.",
+     "visual_query": [
+      "polar ice sheet",
+      "glacier landscape",
+      "Holocene timeline"
+     ],
+     "on_screen": "Holocene Interglacial",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "Since the last glacial period ended, Greenland and Antarctic ice have slowly thinned, leaving only about 10% of the world's land surface covered by glaciers for the modern era in the current epoch.",
+     "visual_query": [
+      "Greenland ice sheet",
+      "Antarctica ice sheet",
+      "glacier melt"
+     ],
+     "on_screen": "Current Glacier Melt",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Milankovitch cycles—variations in Earth's orbit, tilt, and precession—drive the rhythm of glacial and interglacial epochs, with each cycle spanning tens of thousands of years in the future for Earth's long-term climate.",
+     "visual_query": [
+      "Earth orbit",
+      "tilt illustration",
+      "precession diagram"
+     ],
+     "on_screen": "Milankovitch Cycles",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "If greenhouse gases continue to rise, the next interglacial may arrive earlier, but ice sheets will still respond to orbital rhythms, eventually retreating and allowing sea levels to stabilize in the coming centuries.",
+     "visual_query": [
+      "sea level rise graph",
+      "ice sheet retreat",
+      "greenhouse gases"
+     ],
+     "on_screen": "Interglacial Timing",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "During the last glacial maximum, sea level was about 120 metres lower than today, illustrating how ice volume shapes ocean basins for future predictions in the coming centuries for the next millennia.",
+     "visual_query": [
+      "sea level change",
+      "glacial maximum",
+      "ocean basin map"
+     ],
+     "on_screen": "Sea Level Change",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Ice sheets increase Earth's albedo, reflecting sunlight and cooling the planet. As they melt, decreasing albedo amplifies warming in atmosphere—a feedback loop that accelerates loss of ice.",
+     "visual_query": [
+      "ice albedo",
+      "solar reflection",
+      "feedback loop"
+     ],
+     "on_screen": "Albedo Feedback",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Glaciology"
+    },
+    {
+     "narration": "Modern observations show glaciers shrinking worldwide, and models predict continued reduction in ice sheet mass if emissions remain high, which could reshape coastlines and ecosystems in the next decade.",
+     "visual_query": [
+      "glacier retreat",
+      "model projection",
+      "coastline change"
+     ],
+     "on_screen": "Glacier Shrinkage",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Glaciology"
+    },
+    {
+     "narration": "Eventually, orbital shifts will trigger another glacial advance, but a new interglacial may arise sooner if human cooling measures succeed, giving Earth a chance to balance its icy past for a balanced climate.",
+     "visual_query": [
+      "climate future",
+      "glacial advance",
+      "human cooling"
+     ],
+     "on_screen": "Future Balance",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    }
+   ]
+  },
+  {
+   "title": "Closing Thoughts",
+   "scenes": [
+    {
+     "narration": "As we close journey, remember that ice ages have scoured planet, carving valleys, raising mountains, and setting rhythm of life itself. Their power shapes every shore and slope.",
+     "visual_query": [
+      "glacial valley",
+      "ice age landscape"
+     ],
+     "on_screen": "Ice Ages Shape Earth",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    },
+    {
+     "narration": "The most recent ice age began 2.58 million years ago, a long cycle of advancing and retreating ice sheets that continues to this day, even as the world warms between glacial and interglacial periods.",
+     "visual_query": [
+      "continental ice sheet",
+      "glacial cycle diagram"
+     ],
+     "on_screen": "2.58 Ma Glaciation",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "During the coldest phases, the weight of continental ice lowered sea levels by about 120 meters, carving coastlines and leaving vast basins that later filled with meltwater lakes.",
+     "visual_query": [
+      "sea level drop",
+      "ice sheet weight"
+     ],
+     "on_screen": "Sea Level Drop",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Glacial erosion scoured U‑shaped valleys and left behind ridges of till, while meltwater carved deep channels, creating the Great Lakes and the vast network of northern basins we see today.",
+     "visual_query": [
+      "Great Lakes formation",
+      "U-shaped valley"
+     ],
+     "on_screen": "Landforms Carved",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Expansive ice sheets reflected more sunlight, increasing Earth’s albedo and reinforcing cooling—a subtle yet powerful feedback that helped sustain long glacial periods across millions of years.",
+     "visual_query": [
+      "ice sheet albedo",
+      "snow reflectivity"
+     ],
+     "on_screen": "Albedo Feedback",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Quaternary_glaciation"
+    },
+    {
+     "narration": "Across continents we find moraines, drumlins, and striated bedrock—tangible fingerprints of ancient glaciers that moved in slow, grinding rivers of ice over the land today.",
+     "visual_query": [
+      "moraines",
+      "drumlins"
+     ],
+     "on_screen": "Geological Fingerprints",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Glaciology"
+    },
+    {
+     "narration": "Ice cores hold trapped air bubbles that show isotope ratios, revealing precise temperature swings and CO₂ concentrations, confirming the long‑term pattern of glacial and interglacial cycles.",
+     "visual_query": [
+      "ice core sample",
+      "isotope ratio"
+     ],
+     "on_screen": "Chemical Clues",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Glaciology"
+    },
+    {
+     "narration": "Fossil records shift with the ice—cold‑adapted species move toward the equator, while warm‑climate organisms retreat, illustrating how life followed the great glacial marches through time.",
+     "visual_query": [
+      "fossil distribution",
+      "cold adapted species"
+     ],
+     "on_screen": "Life's Migration",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Glaciology"
+    },
+    {
+     "narration": "Imagine the planet draped in snow, the slow dance of glaciers reshaping continents. Let this history remind us of Earth's enduring rhythm and the stories beneath our feet.",
+     "visual_query": [
+      "glacier silhouette",
+      "snow-covered landscape"
+     ],
+     "on_screen": "Silent History",
+     "fact_source_url": "https://en.wikipedia.org/wiki/Ice_age"
+    }
+   ]
+  }
+ ]
+}
