@@ -1,0 +1,3221 @@
+{
+ "topic": "Der Tanz der Plattentektonik",
+ "title": "Der Tanz der Plattentektonik: Die langsame Reise unserer Erde",
+ "summary": "Begleiten Sie uns auf eine sanfte Reise durch die Jahrmillionen und entdecken Sie den leisen, ständigen Tanz der tektonischen Platten. Erfahren Sie, wie Kontinente wandern, Ozeane entstehen und sich majestätische Gebirge erheben.",
+ "thumb_text": "Der Tanz der Platten",
+ "tags": [
+  "Plattentektonik",
+  "Geologie",
+  "Kontinentaldrift",
+  "Erde",
+  "Wissenschaft",
+  "Doku",
+  "Natur",
+  "Einschlafen"
+ ],
+ "sections": [
+  {
+   "title": "Einleitung",
+   "scenes": [
+    {
+     "narration": "Tief unter unseren Füßen, in der äußeren Hülle der Erde, herrscht eine stete, langsame Bewegung. Es ist die Welt der Lithosphäre, der festen Kruste und des obersten Erdmantels, die unseren Planeten formt.",
+     "visual_query": [
+      "Earth lithosphere cross section",
+      "deep earth interior layers"
+     ],
+     "on_screen": "Die äußere Erdhülle",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Großräumige tektonische Vorgänge bestimmen diesen langsamen Wandel. Die äußere Schicht ist in verschiedene Platten gegliedert, die schwerelos auf dem übrigen oberen Erdmantel ruhen und ganz allmählich umherwandern.",
+     "visual_query": [
+      "tectonic plates map globe",
+      "earth plates animation"
+     ],
+     "on_screen": "Lithosphärenplatten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Diese Bewegungen bilden die endogene Dynamik unseres Planeten ab. Sie sind das Fundament, auf dem sich Kontinente verschieben und das Gesicht der Erde über unvorstellbare Zeiträume hinweg verändern.",
+     "visual_query": [
+      "continental drift globe animation",
+      "earth tectonic activity"
+     ],
+     "on_screen": "Endogene Dynamik",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Wenn feste Kontinente aufeinandertreffen, entstehen mächtige Faltengebirge. Zugleich ist diese ständige Aktivität der Ursprung für jene Naturgewalten, die den Rhythmus der irdischen Welt leise und unaufhaltsam mitgestalten.",
+     "visual_query": [
+      "mountain range aerial view",
+      "geological folds mountains"
+     ],
+     "on_screen": "Gebirgsbildung und Wandel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Die äußere Erdhülle ist in verschiedene Lithosphärenplatten gegliedert, die schwerelos auf dem obersten Erdmantel ruhen. Diese tektonischen Platten umherwandern und dabei die endogene Dynamik unseres Planeten prägen.",
+     "visual_query": [
+      "tectonic plates globe animation peaceful",
+      "earth lithosphere slow motion documentery"
+     ],
+     "on_screen": "Die Gliederung der Lithosphäre",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In der Wissenschaft wird dieser Begriff der Plattentektonik auch auf das gesamte System bezogen, von der Konvektion des Erdmantels bis zu den Prozessen an der Erdoberfläche.",
+     "visual_query": [
+      "tectonic plates globe animation peaceful",
+      "earth lithosphere slow motion documentery"
+     ],
+     "on_screen": "Die Gliederung der Lithosphäre",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Die Lithosphäre zeigt eine fragmentierte Struktur aus großen Erdplatten wie der Pazifischen, der Afrikanischen oder der Eurasischen Platte, neben denen eine Reihe kleinerer Platten existiert. An ihren Grenzen driften die Platten auseinander oder tauchen in den tiefen Erdmantel ab.",
+     "visual_query": [
+      "tectonic plates globe animation peaceful",
+      "earth lithosphere slow motion documentery"
+     ],
+     "on_screen": "Die Gliederung der Lithosphäre",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Die äußere Hülle",
+   "scenes": [
+    {
+     "narration": "Die äußere Hülle unseres Planeten ist nicht starr, sondern in große Teile gegliedert. Diese sogenannte Lithosphäre umfasst die Erdkruste und den obersten Erdmantel.",
+     "visual_query": [
+      "earth outer shell layers",
+      "lithosphere earth crust mantle"
+     ],
+     "on_screen": "Die äußere Erdhülle",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Sie teilt sich in mehrere mächtige Platten auf, die oft auch als Erdplatten oder Kontinentalplatten bezeichnet werden. Sie bilden das Fundament unserer Welt.",
+     "visual_query": [
+      "tectonic plates map globe",
+      "earth plates division"
+     ],
+     "on_screen": "Lithosphärenplatten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Auf diesen festen Platten ruhen die Ozeane und Kontinente. Sie liegen dem übrigen oberen Erdmantel auf und gleiten darauf in einem unmerklichen, langsamen Rhythmus umher.",
+     "visual_query": [
+      "earth mantle layers diagram",
+      "continental drift slow motion"
+     ],
+     "on_screen": "Auf dem Erdmantel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Diese gigantischen Schollen bewegen sich in stetiger, ruhiger Harmonie. Sie formen das Gesicht der Erde seit Jahrmillionen in einem ewigen, sanften Kreislauf.",
+     "visual_query": [
+      "earth from space peaceful",
+      "continents globe view"
+     ],
+     "on_screen": "Die wandernden Platten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Die feste Lithosphäre liegt auf einer rund hundert Kilometer mächtigen Schicht auf, die als Asthenosphäre bezeichnet wird. In dieser tieferen Zone bewegen sich seismische Wellen nur langsam, weshalb man sie auch als Zone langsamer Geschwindigkeit kennt.",
+     "visual_query": [
+      "Erdmantel Schichten",
+      "Asthenosphäre Animation",
+      "Geologische Schichten der Erde"
+     ],
+     "on_screen": "Die Asthenosphäre",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Die Asthenosphäre besitzt eine geringere Festigkeit als die darüberliegende Erdkruste. Dadurch bildet ihre oberste Schicht eine mechanisch besonders schwache Unterlage. Auf diesem sanften Film können die mächtigen Platten in aller Ruhe seitlich gleiten und ihre ewige Reise fortsetzen, während die Zeit langsam und unaufhaltsam voranschreitet.",
+     "visual_query": [
+      "Erdmantel Schichten",
+      "Asthenosphäre Animation",
+      "Geologische Schichten der Erde"
+     ],
+     "on_screen": "Die Asthenosphäre",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Die fragmentierte Struktur der Lithosphäre gliedert sich in sieben große Platten auf. Dazu gehören die Nordamerikanische, die Eurasische, die Südamerikanische, die Afrikanische, die Antarktische, die Australische und die Pazifische Platte. Während fast alle diese großen Schollen nennenswerte Anteile an kontinentaler Kruste besitzen, bildet die Pazifische Platte die einzige Ausnahme ohne einen solchen nennenswerten Anteil. Daneben existieren zahlreiche kleinere Platten und Mikroplatten, die das Bild dieser äußeren Hülle vervollständigen.",
+     "visual_query": [
+      "earth tectonic plates map slow motion",
+      "pacific plate continental crust animation"
+     ],
+     "on_screen": "Die Lithosphärenplatten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Folgeprozesse",
+   "scenes": [
+    {
+     "narration": "Entlang der Ränder dieser wandernden Platten entfalten sich gewaltige Naturphänomene. Wenn tektonische Massen aufeinanderprallen, entstehen im Laufe langer Zeiten gewaltige Faltengebirge.",
+     "visual_query": [
+      "mountain range aerial view",
+      "folded rock layers geology"
+     ],
+     "on_screen": "Entstehung von Faltengebirgen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Druck und Bewegung im Verborgenen formen das Gesicht der Erde neu. Zu diesen beständigen Begleiterscheinungen zählen auch die feurigen Ausbrüche des Vulkanismus.",
+     "visual_query": [
+      "active volcano eruption lava",
+      "volcanic landscape steam"
+     ],
+     "on_screen": "Vulkanismus",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Die ständige Reibung und das plötzliche Lösen verhakter Gesteinsschichten erschüttern die Erdkruste. So gehören auch Erdbeben zu den kraftvollen Prozessen der dynamischen Planetenentwicklung.",
+     "visual_query": [
+      "seismograph recording lines",
+      "earthquake fault line ground"
+     ],
+     "on_screen": "Erdbeben",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "An diesen dynamischen Rändern entstehen oft auch Tsunamis, die sich über die Meere ausbreiten. Während an den konstruktiven Plattengrenzen benachbarte Platten auseinanderdriften und neue ozeanische Lithosphäre gebildet wird, läuft an anderen Orten der entgegengesetzte Prozess ab. Dort taucht ozeanische Erdkruste tief in den Erdmantel ab, ein Vorgang, den die Wissenschaft als Subduktion bezeichnet.",
+     "visual_query": [
+      "ocean waves gentle movement",
+      "underwater peaceful blue depths"
+     ],
+     "on_screen": "Folgeprozesse der Plattentektonik",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In diesen Zonen des Absinkens befinden sich die tiefen Tiefseerinnen. Entwässerungsprozesse in der abtauchenden Platte führen in der darüber liegenden Kruste zu ausgeprägtem Vulkanismus. Wo zwei Kontinentalblöcke aufeinandertreffen, entsteht hingegen kein Abtauchen, sondern die spezifisch leichtere Kruste wölbt sich zu einem mächtigen Gebirgszug auf.",
+     "visual_query": [
+      "deep ocean trench calm",
+      "gentle mountain peaks clouds"
+     ],
+     "on_screen": "Subduktion und Gebirgsbildung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In diesen Zonen des Zusammentreffens kommt es zu komplexen Deformationsvorgängen. Die Kollision zweier Kontinentalblöcke führt schließlich zu einer mächtigen Gebirgsbildung, wie es beispielsweise zwischen der Indischen und der Eurasischen Platte beim Aufstieg des Himalayas geschehen ist. Abseits solcher Ränder ruhen die großen Platten manchmal in langen Zyklen, während denen die entstandenen Faltengebirge allmählich wieder abgetragen werden.",
+     "visual_query": [
+      "Himalaya mountains aerial view",
+      "mountain erosion landscape"
+     ],
+     "on_screen": "Kollision und Gebirgsbildung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Die großen Platten",
+   "scenes": [
+    {
+     "narration": "Die äußere Hülle der Erde ist in ständiger Bewegung. Sie ist fragmentiert und gliedert sich in sieben große Lithosphärenplatten, die auch als Erdplatten bezeichnet werden.",
+     "visual_query": [
+      "earth lithosphere plates map",
+      "tectonic plates globe overview"
+     ],
+     "on_screen": "Die sieben großen Lithosphärenplatten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Zu diesen mächtigen tektonischen Einheiten gehört die Nordamerikanische Platte und die ausgedehnte Eurasische Platte, auf der sich weite Teile Europas und Asiens befinden.",
+     "visual_query": [
+      "north american tectonic plate",
+      "eurasian plate map"
+     ],
+     "on_screen": "Nordamerikanische und Eurasische Platte",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Weiter erstrecken sich die Südamerikanische Platte sowie die große Afrikanische Platte über den Planeten, getrennt durch gewaltige Ozeane und verbunden durch komplexe geologische Strukturen.",
+     "visual_query": [
+      "south american plate",
+      "african tectonic plate"
+     ],
+     "on_screen": "Südamerikanische und Afrikanische Platte",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Im Süden ruht die massive Antarktische Platte, während im ozeanischen Raum die Australische Platte und die Pazifische Platte das Bild der Erdkruste mitbestimmen.",
+     "visual_query": [
+      "antarctic tectonic plate",
+      "pacific plate map"
+     ],
+     "on_screen": "Antarktische, Australische und Pazifische Platte",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Unter den sieben Großplatten nimmt die Pazifische Platte eine besondere Stellung ein, da sie als einzige der großen Platten keinen nennenswerten Anteil an kontinentaler Kruste besitzt.",
+     "visual_query": [
+      "pacific ocean floor topography",
+      "oceanic lithosphere pacific"
+     ],
+     "on_screen": "Die Pazifische Platte",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Neben diesen sieben Hauptakteuren gleiten zahlreiche kleinere Platten wie die Nazca-Platte, die Indische Platte oder die Arabische Platte in leisen, unaufhaltsamen Bahnen über den Erdmantel.",
+     "visual_query": [
+      "nazca plate tectonic map",
+      "arabian tectonic plate"
+     ],
+     "on_screen": "Kleinere tektonische Platten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Getragen von diesen langsamen Strömungen ziehen die großen Lithosphärenplatten in stetigem Rhythmus über den Planeten. Die treibenden Kräfte entspringen dabei den Platten selbst. So entsteht an den mittelozeanischen Rücken ein horizontaler Druck, der die junge, warme Kruste von den Spreizungszonen wegbewegt.",
+     "visual_query": [
+      "ocean floor spreading animation",
+      "subduction zone diagram calm"
+     ],
+     "on_screen": "Die Kräfte im Erdinneren",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Gleichzeitig übt kalte und schwere Lithosphäre an Subduktionszonen einen starken Zug aus, wenn sie tief in den konvektiven Erdmantel abtaucht und dort ihre Reise in das Innere der Erde fortsetzt.",
+     "visual_query": [
+      "ocean floor spreading animation",
+      "subduction zone diagram calm"
+     ],
+     "on_screen": "Die Kräfte im Erdinneren",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Kleinere Platten",
+   "scenes": [
+    {
+     "narration": "Neben den riesigen tektonischen Platten gibt es eine Reihe kleinerer Erdplatten, die sich auf dem oberen Erdmantel bewegen. Dazu gehört die Nazca-Platte im Ozean.",
+     "visual_query": [
+      "Nazca plate map",
+      "ocean floor topography"
+     ],
+     "on_screen": "Die Nazca-Platte",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Auch die Arabische Platte zählt zu diesen kleineren Einheiten der Erdhülle. Ihre Bewegungen prägen das Bild unserer sich stetig verändernden Erde.",
+     "visual_query": [
+      "Arabian plate satellite view",
+      "Red sea region map"
+     ],
+     "on_screen": "Die Arabische Platte",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Neben der Nazca- und der Arabischen Platte existieren noch weitere kleinere Platten wie die Indische, die Philippinische und die Karibische Platte.",
+     "visual_query": [
+      "Caribbean tectonic plate map",
+      "Philippine plate location"
+     ],
+     "on_screen": "Weitere kleinere Platten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Zudem vermuten Forschende die Existenz zahlreicher weiterer Mikroplatten, über deren genaue Abgrenzung noch geforscht wird.",
+     "visual_query": [
+      "tectonic microplates diagram",
+      "geological fault lines"
+     ],
+     "on_screen": "Mikroplatten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Sanft und stetig gleiten diese Bruchstücke der Erdhülle auf dem zäh fließenden Gestein des oberen Mantels dahin. Unter ihnen liegt die Asthenosphäre, die wie ein leiser, schwerer Film den tieferen Untergrund von der starren Lithosphäre trennt.",
+     "visual_query": [
+      "earth mantle asthenosphere slow movement calm documentary",
+      "slow tectonic plate drift peaceful nature abstract"
+     ],
+     "on_screen": "Die Dynamik der Erdplatten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Auf diesem tiefen Lager bewegen sich die Platten lautlos und in kaum spürbarer Langsamkeit voran. Sie driften in einem Rhythmus, den nur die Jahrmillionen messen können. Manchmal entfernen sie sich auf friedliche Weise voneinander, während andernorts neue Kruste aus der Tiefe emporsteigt.",
+     "visual_query": [
+      "earth mantle asthenosphere slow movement calm documentary",
+      "slow tectonic plate drift peaceful nature abstract"
+     ],
+     "on_screen": "Die Dynamik der Erdplatten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Manchmal drängen sie sich nah zusammen und schieben sich sacht übereinander, um in ferner Zukunft neue, mächtige Faltengebirge zu formen.",
+     "visual_query": [
+      "earth mantle asthenosphere slow movement calm documentary",
+      "slow tectonic plate drift peaceful nature abstract"
+     ],
+     "on_screen": "Die Dynamik der Erdplatten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "So fügt sich jede Bewegung der kleinen wie der großen Platten in den unendlichen Kreis der irdischen Gestalt ein, der sich in absoluter Ruhe über die Ewigkeiten spannt.",
+     "visual_query": [
+      "earth mantle asthenosphere slow movement calm documentary",
+      "slow tectonic plate drift peaceful nature abstract"
+     ],
+     "on_screen": "Die Dynamik der Erdplatten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Divergierende Grenzen",
+   "scenes": [
+    {
+     "narration": "An den Rändern, an denen tektonische Platten voneinander wegdriften, entstehen divergierende Plattengrenzen. Hier bewegen sich benachbarte Platten in entgegengesetzte Richtungen und entfernen sich langsam voneinander.",
+     "visual_query": [
+      "diverging tectonic plates diagram",
+      "oceanic spreading center illustration"
+     ],
+     "on_screen": "Divergierende Plattengrenzen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Diese Zonen zeigen sich an der Erdoberfläche meist durch gewaltige unterirdische Systeme. Mittelozeanische Rücken durchziehen als riesige Gebirgssysteme die Ozeane der Erde.",
+     "visual_query": [
+      "mid ocean ridge underwater map",
+      "ocean floor topography globe"
+     ],
+     "on_screen": "Mittelozeanische Rücken",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Entlang der langen Längsachsen dieser unterseeischen Gebirge findet eine ständige Neubildung von Erdkruste statt. Basaltisches Magma steigt aus dem oberen Erdmantel empor und kühlt langsam ab.",
+     "visual_query": [
+      "underwater basalt magma flow",
+      "ocean floor volcanic activity"
+     ],
+     "on_screen": "Magmaaufstieg im Ozean",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Dieser fortlaufende Prozess wird als Ozeanbodenspreizung oder Seafloor Spreading bezeichnet. Neues Gestein drückt den bestehenden Meeresboden sanft zur Seite und dehnt die Ozeane aus.",
+     "visual_query": [
+      "seafloor spreading animation still",
+      "oceanic crust formation diagram"
+     ],
+     "on_screen": "Ozeanbodenspreizung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Frisch auskristallisierte junge Lithosphäre besitzt eine geringere Dichte als älteres Gestein. Deshalb erheben sich die Rücken mehrere Tausend Meter über den dunklen Meeresboden.",
+     "visual_query": [
+      "underwater mountain ridge relief",
+      "ocean floor depth cross section"
+     ],
+     "on_screen": "Junge Lithosphäre",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Mit wachsender Entfernung von der zentralen Spreizungszone kühlt das Material weiter ab. Seine Dichte steigt an, und der ozeanische Boden sinkt allmählich in tiefere Regionen ab.",
+     "visual_query": [
+      "cooling oceanic lithosphere diagram",
+      "deep ocean abyssal plain"
+     ],
+     "on_screen": "Absinken des Meeresbodens",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Begleitet wird dieser stetige Vorgang von intensivem, meist unterseeischem Vulkanismus. Heiße Quellen und hydrothermale Schlote prägen das Bild dieser friedlichen und dynamischen Geburtsstätten neuen Gesteins.",
+     "visual_query": [
+      "hydrothermal vent black smoker",
+      "deep sea underwater volcano"
+     ],
+     "on_screen": "Unterseeischer Vulkanismus",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Die Mittelozeanischen Rücken sind die größten zusammenhängenden Gebirgssysteme der Erde und durchziehen die dunklen Ozeane mit einer beeindruckenden Gesamtlänge von etwa siebzigtausend Kilometern.",
+     "visual_query": [
+      "Mittelozeanische Rücken unter Wasser",
+      "Zentraler Graben",
+      "Bruchzonen versetzt"
+     ],
+     "on_screen": "70.000 km Gesamtlänge",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In ihrer zentralen Kammregion verläuft häufig eine charakteristische Einsenkung, der sogenannte Zentrale Graben, wo sich die junge, heiße Erdkruste in steter, sanfter Erneuerung und Neubildung befindet. Quer zu diesem Graben verlaufen zusätzliche Bruchzonen, welche die einzelnen Rückenabschnitte gegeneinander versetzen.",
+     "visual_query": [
+      "Mittelozeanische Rücken unter Wasser",
+      "Zentraler Graben",
+      "Bruchzonen versetzt"
+     ],
+     "on_screen": "70.000 km Gesamtlänge",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "So besitzen die Mittelozeanischen Rücken keine durchgehende, ununterbrochene Kammlinie, sondern bilden stattdessen ein vielfältig gegliedertes Gebirgssystem in der stillen Tiefe.",
+     "visual_query": [
+      "Mittelozeanische Rücken unter Wasser",
+      "Zentraler Graben",
+      "Bruchzonen versetzt"
+     ],
+     "on_screen": "70.000 km Gesamtlänge",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Subduktion",
+   "scenes": [
+    {
+     "narration": "An anderen Grenzen der großen Platten begegnen wir einem langsamen, tiefgreifenden Absinken. Ozeanische Lithosphäre taucht hier unter eine angrenzende Platte in den Erdmantel ab.",
+     "visual_query": [
+      "oceanic trench underwater",
+      "subduction zone diagram"
+     ],
+     "on_screen": "Das Abtauchen ozeanischer Lithosphäre",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Diese Zonen des Absinkens werden an der Erdoberfläche durch tiefe Rinnen repräsentiert. Sie säumen vor allem den großen pazifischen Raum.",
+     "visual_query": [
+      "deep sea trench pacific",
+      "ocean floor topography"
+     ],
+     "on_screen": "Tiefseerinnen der Ozeane",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Wenn die schwere ozeanische Kruste in die Tiefe gleitet, wird sie von Wasser durchdrungen. Diese Entwässerungsprozesse führen in der darüber liegenden Platte zu ausgeprägtem Vulkanismus.",
+     "visual_query": [
+      "volcano eruption pacific ring",
+      "magma rising crust"
+     ],
+     "on_screen": "Vulkanismus an Plattengrenzen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In der Tiefe des Mantels verändern sich die Minerale unter enormem Druck. Das Gestein wird dichter und zieht den noch verbleibenden Teil der Platte weiter nach unten.",
+     "visual_query": [
+      "earth mantle layers diagram",
+      "geological subduction process"
+     ],
+     "on_screen": "Der Sog der Tiefe",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Da sich die Oberfläche der Erde nicht vergrößert, muss an diesen Stellen der alte Meeresboden verschwinden, während anderswo neuer entsteht.",
+     "visual_query": [
+      "earth crust movement map",
+      "tectonic plates globe"
+     ],
+     "on_screen": "Ein geschlossener Kreislauf",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "So greifen Entstehung und Vergehen nahtlos ineinander. Die Erde bewahrt auf diese Weise ihre ewige, sanfte Dynamik im Verborgenen.",
+     "visual_query": [
+      "ocean waves peaceful horizon",
+      "blue planet earth space"
+     ],
+     "on_screen": "Die ewige Dynamik",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In diesen Zonen des Abtauchens vollziehen sich tief im Erdinneren Prozesse, die als seismische Reflexionsflächen messbar sind. Entlang dieser geneigten Bahnen sinken die Gesteinsmassen hinab, während in großer Tiefe Erdbeben entstehen, deren Ursprünge oft Hunderte von Kilometern unter der Oberfläche liegen.",
+     "visual_query": [
+      "subduction zone seismic waves",
+      "deep earthquake hypocenters mantle"
+     ],
+     "on_screen": "Seismische Reflexionsflächen in der Tiefe",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Die unermüdliche Bewegung der großen Platten folgt dabei Kräften, die tief aus dem Erdinneren wirken. Während früher die Reibung des fließenden Mantels als Hauptursache galt, zeigt sich heute, dass vor allem der Zug der alten, kalten Lithosphäre an den Rändern und der Druck junger, aufsteigender Zonen das Geschehen bestimmen.",
+     "visual_query": [
+      "plate tectonics driving forces",
+      "slab pull ridge push mantle"
+     ],
+     "on_screen": "Kräfte im Erdmantel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Fließband der Kontinente",
+   "scenes": [
+    {
+     "narration": "Die eigentlichen Kontinentalblöcke und Kontinentalschollen bestehen vorwiegend aus granitischem Material. Zusammen mit den umgebenden Ozeanböden bewegen sie sich in ständiger, ruhiger Harmonie über den Erdmantel.",
+     "visual_query": [
+      "continental crust granite",
+      "ocean floor mapping"
+     ],
+     "on_screen": "Die Kontinentalblöcke",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Wie auf einem langsamen Fließband werden diese massiven Schollen von den heißen Spreizungszonen fortgetragen. Die Reise führt sie über weite Ozeane stetig voran.",
+     "visual_query": [
+      "conveyor belt tectonic plates",
+      "mid ocean ridge aerial view"
+     ],
+     "on_screen": "Das Fließband der Erde",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Das Ziel dieses langen Weges sind die tiefen Subduktionszonen. Dort taucht die ozeanische Kruste wieder in den inneren Mantel der Erde ab.",
+     "visual_query": [
+      "subduction zone diagram",
+      "deep ocean trench"
+     ],
+     "on_screen": "Subduktionszonen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Nur die Kollision zweier mächtiger Kontinentalblöcke vermag diese unaufhaltsame Bewegung schließlich aufzuhalten. So greifen alle Rhythmen der Erde sanft ineinander.",
+     "visual_query": [
+      "mountain range formation",
+      "himalayas from space"
+     ],
+     "on_screen": "Kollision der Kontinente",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Da die kontinentale Kruste spezifisch leichter ist als die ozeanische Kruste, taucht sie an den Subduktionszonen nicht gemeinsam mit ihr in das Erdinnere ab. Stattdessen wölbt sich das leichtere Gestein unaufhaltsam zu mächtigen Gebirgszügen auf. Diese gewaltige Krustenverdickung lässt hohe Faltengebirge entstehen.",
+     "visual_query": [
+      "mountain range aerial view quiet slow motion",
+      "tectonic collision conceptual animation soft light"
+     ],
+     "on_screen": "Gebirgsbildung an Kollisionszonen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Wenn zwei Kontinentalblöcke aufeinandertreffen, führt dies unweigerlich zu einer großen Kollision. In leisen, erdgeschichtlichen Zeiträumen schieben sich die Massen so übereinander. Die anhaltende Konvergenz formt dabei unermüdlich das Antlitz unserer Erde.",
+     "visual_query": [
+      "mountain range aerial view quiet slow motion",
+      "tectonic collision conceptual animation soft light"
+     ],
+     "on_screen": "Gebirgsbildung an Kollisionszonen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In diesen langen, langsamen Rhythmen der Erde spielen die treibenden Kräfte im Verborgenen. Einst galt vor allem die Reibung des konvektiven Mantels als Triebkraft der Platten, während heute eher die von den Platten selbst ausgehenden Kräfte als die entscheidenden gelten.",
+     "visual_query": [
+      "deep earth mantle convection cross section animation",
+      "mid oceanic ridge thermal crust uplift slow motion"
+     ],
+     "on_screen": "Die Triebkräfte der Platten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Dazu gehört der Rückendruck, der von der jungen, warmen und auf dem Mantel aufschwimmenden Kruste der mittelozeanischen Rücken ausgeht. Ergänzt wird er durch den Plattenzug, jene Kraft, die entsteht, wenn kalte Lithosphäre an den Subduktionszonen in den Erdmantel eintaucht.",
+     "visual_query": [
+      "deep earth mantle convection cross section animation",
+      "mid oceanic ridge thermal crust uplift slow motion"
+     ],
+     "on_screen": "Die Triebkräfte der Platten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Gebirgsbildung",
+   "scenes": [
+    {
+     "narration": "Wenn zwei kontinentale Massen aufeinandertreffen, geschieht etwas Gewaltiges. Die leichtere Kruste weicht dem Druck aus und taucht nicht ab.",
+     "visual_query": [
+      "continental collision tectonic plates",
+      "mountain building process geology"
+     ],
+     "on_screen": "Kontinentale Kollision",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Stattdessen wölbt sich das Gestein langsam empor. Riesige Deformationsvorgänge formen mächtige Gebirgszüge auf der Erdoberfläche.",
+     "visual_query": [
+      "folded mountain range rock layers",
+      "geological mountain formation"
+     ],
+     "on_screen": "Entstehung von Faltengebirgen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Ein eindrucksvolles Beispiel für diesen langsamen und stetigen Prozess ist die Kollision zwischen der Indischen und der Eurasischen Platte.",
+     "visual_query": [
+      "Indian plate Eurasian plate collision",
+      "mountain peak aerial view"
+     ],
+     "on_screen": "Indische und Eurasische Platte",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Aus diesem gewaltigen Aufeinandertreffen ging der Himalaya hervor, der bis heute von den unermüdlichen Kräften im Erdinneren geprägt wird.",
+     "visual_query": [
+      "Himalaya mountains snow peaks",
+      "high altitude mountain range"
+     ],
+     "on_screen": "Der Himalaya",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Durch die gewaltige Kraft dieser Überschiebungstektonik kommt es zu einer enormen Verdickung der beteiligten Erdkruste. Dieser verdickte Bereich wird durch langsame Massenausgleichsbewegungen ein Stück weit nach oben herausgehoben, wodurch ein hohes Gebirge entsteht.",
+     "visual_query": [
+      "Himalaya mountains aerial view",
+      "rock layers deformation macro"
+     ],
+     "on_screen": "Krustenverdickung und Hebung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In diesem fortgeschrittenen Kollisionsstadium sind die einst getrennten Kontinentalblöcke fest miteinander vereint. Die unermüdlichen Bewegungen im Erdinneren verändern das Antlitz unseres Planeten jedoch fortwährend in einem zeitlosen, stillen Rhythmus.",
+     "visual_query": [
+      "Mountain peaks covered in clouds",
+      "slow motion mountain landscape"
+     ],
+     "on_screen": "Kollisionsstadium",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "In diesem fortgeschrittenen Stadium sind die Gesteine extremer Druckkraft und Deformationsvorgängen ausgesetzt. Grosse Faltengebirge, wie sie auch im Bereich anderer alpiner und kontinentaler Kollisionen vorkommen, zeugen von diesen Prozessen. Wenn der Ozean vollends geschlossen ist, schiebt sich Indien noch immer unaufhaltsam unter den Himalaya und verdickt die Kruste weiter. Die unermüdlichen Bewegungen im Erdinneren verändern das Antlitz unseres Planeten fortwährend.",
+     "visual_query": [
+      "mountain range aerial view landscape",
+      "rock layers deformation close up"
+     ],
+     "on_screen": "Kollisionsstadium und Gebirgsbildung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In diesem späten Stadium der Erdentwicklung berühren sich die einst getrennten Landmassen ganz unmittelbar. Die verbliebenen Ozeanbecken sind vollständig geschlossen und die gewaltige Faltung und Überschiebung des Gesteins lässt mächtige alpinotype Faltengebirge erwachen. Diese tiefgreifenden Prozesse formen das Gesicht unserer Erde in einem langsamen, unaufhaltsamen Rhythmus neu.",
+     "visual_query": [
+      "Himalaya aerial view gentle light",
+      "mountain ranges slow motion drone shot"
+     ],
+     "on_screen": "Kollisionsstadium",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    }
+   ]
+  },
+  {
+   "title": "Transformstörungen",
+   "scenes": [
+    {
+     "narration": "Manchmal driften Erdplatten nicht auseinander und tauchen auch nicht ab. Sie bewegen sich stattdessen ruhig und horizontal aneinander vorbei, an sogenannten konservativen Plattengrenzen.",
+     "visual_query": [
+      "fault line aerial view",
+      "tectonic boundary landscape"
+     ],
+     "on_screen": "Konservative Plattengrenzen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In diesen Bereichen entsteht weder neue Lithosphäre, noch geht alte verloren. Die riesigen Gesteinsmassen gleiten einfach seitlich aneinander vorbei, während die Erde in ihrer ständigen Bewegung verweilt.",
+     "visual_query": [
+      "earth crust movement",
+      "geological fault line"
+     ],
+     "on_screen": "Horizontales Gleiten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Diese Zonen werden als Transformstörungen bezeichnet. Sie verbinden andere Plattengrenzen miteinander und bilden so ein lückenloses, weltumspannendes Netzwerk der tektonischen Dynamik.",
+     "visual_query": [
+      "transform fault satellite",
+      "earth plate boundaries"
+     ],
+     "on_screen": "Transformstörungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Entlang dieser Transformstörungen gleiten die Platten in einer stillen, unaufhaltsamen Bewegung aneinander vorbei. Die Geodäsie zeigt uns heute, dass sich die großen Erdplatten mit messbaren Raten von einigen Zentimetern pro Jahr fortbewegen. Diese jahrelangen, sanften Verschiebungen spiegeln sich in den präzisen globalen Koordinaten wider, die in regelmäßigen Abständen angepasst werden.",
+     "visual_query": [
+      "satellite earth rotation view",
+      "slow motion tectonic plates movement"
+     ],
+     "on_screen": "Transformstörungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In diesen Zonen des horizontalen Gleitens wird weder neue Lithosphäre gebildet noch geht alte verloren, weshalb sie als konservative Plattengrenzen bezeichnet werden. Entlang dieser Transformverwerfungen bewegen sich die gigantischen Erdmassen leise und beständig aneinander vorbei, während die Erde in ihrer tiefen Ruhe fortbesteht.",
+     "visual_query": [
+      "satellite view transform fault earth",
+      "geological lines aerial view"
+     ],
+     "on_screen": "Transformstörungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Quer zu den langen mittelozeanischen Rücken verlaufen Bruchstöne, die als Transformstörungen die einzelnen Segmente gegeneinander versetzen. Diese Zonen verbinden die dynamischen Abschnitte der Erde zu einem weltweiten Netzwerk, in dem die gewaltigen Erdmassen leise und ohne Reibung oder Verlust von Lithosphäre aneinander vorbeigleiten.",
+     "visual_query": [
+      "ocean floor fracture zones aerial view calm blue",
+      "tectonic plate transform fault graphic visualization"
+     ],
+     "on_screen": "Transformstörungen an ozeanischen Rücken",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Die Asthenosphäre",
+   "scenes": [
+    {
+     "narration": "Tief unter der harten Erdkruste liegt ein zäh fließendes Lager. Hier im Grenzbereich beginnt die sanfte Bewegung der großen Platten.",
+     "visual_query": [
+      "earth mantle layers diagram",
+      "asthenosphere geology"
+     ],
+     "on_screen": "Die Asthenosphäre",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In der Tiefe existiert eine Schicht mit geringer Viskosität. Sie erlaubt die mechanische Entkopplung der oberen Gesteinsschichten.",
+     "visual_query": [
+      "geological cross section earth",
+      "lithosphere asthenosphere boundary"
+     ],
+     "on_screen": "Geringviskose Schicht",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Wissenschaftler vermuten, dass der Mantel in diesem Bereich teilweise aufgeschmolzen ist oder flüchtige Stoffe wie Wasser enthält.",
+     "visual_query": [
+      "magma chamber underground",
+      "earth interior glow"
+     ],
+     "on_screen": "Teilweise Aufschmelzung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Seismische Wellen bewegen sich in dieser Zone besonders langsam fort. Daher nennen Forscher sie auch die Zone langsamer Geschwindigkeit.",
+     "visual_query": [
+      "seismic wave propagation earth",
+      "geophysical measurement equipment"
+     ],
+     "on_screen": "Zone langsamer Geschwindigkeit",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Diese etwa einhundert Kilometer mächtige Schicht bildet eine Art feinen Film, auf dem die äußere Hülle der Erde unmerklich gleitet.",
+     "visual_query": [
+      "tectonic plates movement animation",
+      "earth crust floating"
+     ],
+     "on_screen": "Das Lager der Platten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Die Eigenschaften dieser Schicht in der Tiefe resultieren aus einer geringeren Festigkeit im Vergleich zur starren Lithosphäre und dem tieferen Erdmantel. Lange Zeit wurde angenommen, dass die Reibung des konvektiven Mantels an der Basis der Lithosphärenplatten die wichtigste Triebkraft für deren langsame Wanderung ist. Heute blicken Forscher jedoch auf andere Kräfte, die unmittelbar von den Platten selbst ausgehen und ihre Bewegung auf dem zäh fließenden Lager begleiten.",
+     "visual_query": [
+      "asthenosphere mantle earth layers animation",
+      "tectonic plates movement slow calm documentary"
+     ],
+     "on_screen": "Die Asthenosphäre",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Die äußere Erdhülle ist in Lithosphärenplatten gegliedert, die dem oberen Erdmantel aufliegen und darauf umherwandern. Diese tektonischen Platten bilden ein dynamisches System, dessen Bewegungen an der Oberfläche durch mittelozeanische Rücken oder Tiefseerinnen repräsentiert werden. An den Rücken driften benachbarte Platten auseinander, wodurch basaltisches Magma emporsteigt und neue ozeanische Lithosphäre gebildet wird.",
+     "visual_query": [
+      "Erdmantel Struktur",
+      "Tektonische Platten Animation"
+     ],
+     "on_screen": "Die Lithosphärenplatten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Triebkräfte",
+   "scenes": [
+    {
+     "narration": "Lange Zeit suchte die Wissenschaft nach den Kräften, die die massiven Erdplatten über den Globus bewegen. Einst dachte man an die Reibung des fließenden Mantels.",
+     "visual_query": [
+      "earth mantle layers diagram",
+      "tectonic plates globe"
+     ],
+     "on_screen": "Triebkräfte der Erde",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Heute wissen Forscher, dass vor allem die Platten selbst den Antrieb liefern. Zwei gewaltige Mechanismen bestimmen das langsame Wandern der Kontinente.",
+     "visual_query": [
+      "continental drift animation",
+      "earth crust movement"
+     ],
+     "on_screen": "Aktive Kräfte",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "An den mittelozeanischen Rücken entsteht junge, warme Kruste. Sie ragt hoch auf und gleitet sanft von den Spreizungszonen weg. Das erzeugt einen ständigen Rückendruck.",
+     "visual_query": [
+      "mid oceanic ridge underwater",
+      "magma rising ocean floor"
+     ],
+     "on_screen": "Ridge Push",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Dieser Prozess wird als Ridge Push bezeichnet. Die aufsteigende Hitze schafft neuen Meeresboden und schiebt die Platten horizontal auseinander.",
+     "visual_query": [
+      "ocean floor spreading diagram",
+      "underwater volcanic ridge"
+     ],
+     "on_screen": "Rückendruck",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Auf der anderen Seite wirkt eine noch stärkere Kraft. Wenn alte, kalte Lithosphäre an den Subduktionszonen in den Erdmantel abtaucht, zieht sie schwer an der Platte.",
+     "visual_query": [
+      "subduction zone diagram",
+      "oceanic trench underwater"
+     ],
+     "on_screen": "Slab Pull",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Gesteinsumwandlungen in der Tiefe erhöhen die Dichte des sinkenden Materials. Dieser Plattenzug, der Slab Pull, hält die Bewegung über Jahrmillionen aufrecht.",
+     "visual_query": [
+      "earth interior cross section",
+      "subduction plate sinking"
+     ],
+     "on_screen": "Plattenzug",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Lange Zeit galt den Wissenschaftlern die Reibung des fließenden Mantels an der Basis der Lithosphäre als wichtigste Triebkraft der Bewegung. Heute aber zeigt der Blick tief in das Erdinnere, dass diese Mantelschleppkräfte von den Bewegungen der Platten selbst weit in den Schatten gestellt werden.",
+     "visual_query": [
+      "earth mantle cross section animation",
+      "asthenosphere lithosphere boundary science"
+     ],
+     "on_screen": "Die Triebkräfte der Erde",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In der Tiefe zwischen etwa fünfzig und einhundert Kilometern liegt eine extrem zäh fließende Schicht, die Asthenosphäre. Sie bildet eine mechanische Entkopplung, auf der die starren Platten gleiten können wie auf einem stillen, geduldigen Film.",
+     "visual_query": [
+      "asthenosphere layer earth interior animation",
+      "geological layers seismic waves visualization"
+     ],
+     "on_screen": "Die gleitende Schicht der Asthenosphäre",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Alfred Wegener",
+   "scenes": [
+    {
+     "narration": "Im Jahr 1915 veröffentlichte Alfred Wegener sein wegweisendes Buch über die Entstehung der Kontinente und Ozeane und begründete damit eine neue Sichtweise auf unsere Erde.",
+     "visual_query": [
+      "Alfred Wegener portrait",
+      "historical book 1915"
+     ],
+     "on_screen": "Alfred Wegener 1915",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Wegener erkannte die erstaunliche Passung der Küstenlinien von Südamerika und Afrika und folgerte daraus, dass sie einst Teile eines einzigen großen Urkontinents gewesen sein mussten.",
+     "visual_query": [
+      "South America Africa map fit",
+      "continental drift vintage map"
+     ],
+     "on_screen": "Passung der Küstenlinien",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Noch genauer zeigte sich diese Passung, wenn man nicht die heutigen Küstenlinien, sondern die unterseeischen Begrenzungen der Kontinente, die Schelfränder, betrachtete.",
+     "visual_query": [
+      "continental shelf map",
+      "underwater ocean topography"
+     ],
+     "on_screen": "Blick auf die Schelfränder",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Diesen riesigen Urkontinent nannte Alfred Wegener Pangaea, während er den Prozess seines langsamen Auseinanderbrechens als Kontinentaldrift bezeichnete.",
+     "visual_query": [
+      "Pangaea supercontinent map",
+      "ancient earth globe"
+     ],
+     "on_screen": "Der Urkontinent Pangaea",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Um seine Theorie zu untermauern, sammelte Wegener zahlreiche Belege aus den verschiedensten Zweigen der Geowissenschaften.",
+     "visual_query": [
+      "geological rock layers",
+      "scientific fossils collection"
+     ],
+     "on_screen": "Vielfältige Belege",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "So ließen sich Faltengürtel und Scherzonen in Südamerika mit sehr ähnlichen Gesteinsabfolgen und Deformationsmustern auf der gegenüberliegenden afrikanischen Seite vergleichen.",
+     "visual_query": [
+      "geological strata rock",
+      "mountain fold structure"
+     ],
+     "on_screen": "Ähnliche Gesteinsabfolgen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Auch identische Diamantlagerstätten in Südamerika und Westafrika wiesen erstaunliche geologische Ähnlichkeiten auf.",
+     "visual_query": [
+      "rough diamond crystal",
+      "geological mine earth"
+     ],
+     "on_screen": "Diamantlagerstätten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Auf allen Südkontinenten fanden sich zudem Klima-Zeugen des permo-karbonen Eiszeitalters, darunter gleichgerichtete glaziale Schleifspuren im Gestein.",
+     "visual_query": [
+      "glacial striations rock",
+      "permo carboniferous ice age"
+     ],
+     "on_screen": "Spuren des Eiszeitalters",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Bestimmte fossile und rezente Floren und Faunen beiderseits des Atlantiks stimmten ebenfalls überein. So waren Fossilien kälteliebender Landpflanzen mit zungenförmigen Blättern, die Glossopteris-Flora, auf allen Südkontinenten verbreitet.",
+     "visual_query": [
+      "historic map of pangaea",
+      "fossil distribution across continents"
+     ],
+     "on_screen": "Alfred Wegeners Beweise",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Auch fossile Überreste von Mesosaurus, einem im Süßwasser lebenden Reptil, konnten sowohl in Afrika als auch in Südamerika nachgewiesen werden. Anhand solcher Indizien rekonstruierte Wegener einen Superkontinent namens Pangaea, der alle bekannten Kontinentalmassen umfasste.",
+     "visual_query": [
+      "historic map of pangaea",
+      "fossil distribution across continents"
+     ],
+     "on_screen": "Alfred Wegeners Beweise",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Nach seiner Theorie schwamm die leichtere kontinentale Kruste auf dem dichteren basaltischen Untergrund.",
+     "visual_query": [
+      "historic map of pangaea",
+      "fossil distribution across continents"
+     ],
+     "on_screen": "Alfred Wegeners Beweise",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Pangaea",
+   "scenes": [
+    {
+     "narration": "In der langen Geschichte unseres Planeten schlossen sich die Kontinente einst zu einer einzigen, gewaltigen Landmasse zusammen. Die Betrachtung der Küstenlinien offenbart eine erstaunliche Passung der Erdteile.",
+     "visual_query": [
+      "world map continents jigsaw fit",
+      "atlantic ocean coastlines globe"
+     ],
+     "on_screen": "Die Passung der Küstenlinien",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Besonders die Westküste Afrikas und die Ostküste Südamerikas fügen sich in ihrer Form wie Teile eines Puzzles aneinander. Noch genauer zeigt sich diese Harmonie, wenn man die unterirdischen Schelfränder betrachtet.",
+     "visual_query": [
+      "south america africa map fit",
+      "continental shelf underwater map"
+     ],
+     "on_screen": "Afrika und Südamerika",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Aus dieser präzisen Übereinstimmung der Formen und durch den Vergleich geologischer Spuren entstand das Konzept eines großen Urkontinents, der in vergangener Zeit auseinandergebrochen war.",
+     "visual_query": [
+      "pangaea supercontinent map",
+      "ancient earth landmasses"
+     ],
+     "on_screen": "Der Urkontinent",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Dieser einstige Superkontinent, der sämtliche bekannten Landmassen umfasste, erhielt den Namen Pangaea, was übersetzt alles Land bedeutet. Die Kontinente waren einst eins.",
+     "visual_query": [
+      "pangaea globe reconstruction",
+      "earth continents combined"
+     ],
+     "on_screen": "Pangaea",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Die leichtere kontinentale Kruste bewegte sich dabei auf dem dichteren, basaltischen Untergrund. Wie riesige Flöße auf einem langsamen Strom trieben die Bruchstücke im Laufe der Erdgeschichte auseinander.",
+     "visual_query": [
+      "continental crust earth layers",
+      "earth mantle convection diagram"
+     ],
+     "on_screen": "Schwimmende Kontinente",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Fossilien und Gesteinsabfolgen auf den heute getrennten Südkontinenten spiegeln diese gemeinsame Vergangenheit wider. Sie sind stumme Zeugen einer Zeit, als die Erde noch ein einziges Gesicht trug.",
+     "visual_query": [
+      "glossopteris fossils leaves",
+      "mesosaurus fossil skeleton"
+     ],
+     "on_screen": "Spuren der Vergangenheit",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Die Entdeckung dieser gemeinsamen Vergangenheit führte zu einer weitreichenden Wende im wissenschaftlichen Denken. Einst galt die Erdkruste als fest mit dem Untergrund verbunden und unveränderlich.",
+     "visual_query": [
+      "historical world map simulation animation",
+      "geological layers earth crust visualization"
+     ],
+     "on_screen": "Die Wende zum Mobilismus",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Doch die präzise Passung der Küstenlinien und das Studium geologischer Spuren zeigten, dass sich die Kontinente in einem ständigen, langsamen Wandel befinden.",
+     "visual_query": [
+      "historical world map simulation animation",
+      "geological layers earth crust visualization"
+     ],
+     "on_screen": "Die Wende zum Mobilismus",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Diese allmähliche Abkehr vom alten Weltbild hin zu einer bewegten Erde war ein entscheidender Schritt, der schließlich den Weg für die moderne Theorie der Plattentektonik ebnete.",
+     "visual_query": [
+      "historical world map simulation animation",
+      "geological layers earth crust visualization"
+     ],
+     "on_screen": "Die Wende zum Mobilismus",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    }
+   ]
+  },
+  {
+   "title": "Geophysikalische Beweise",
+   "scenes": [
+    {
+     "narration": "Um das Jahr neunzehnhundertsechzig begann ein tiefgreifender Wandel in den Geowissenschaften. Neue und detaillierte Erforschungen der tiefen Ozeanböden führten zu einem grundlegenden Paradigmenwechsel.",
+     "visual_query": [
+      "ocean floor research ship 1960s",
+      "marine geology mapping equipment"
+     ],
+     "on_screen": "Paradigmenwechsel ab 1960",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Wissenschaftler erkannten, dass die mittelozeanischen Rücken vulkanisch aktiv sind. An diesen langen Bruchspalten strömen stetig große Mengen basaltischer Lava in den kühlen Ozean.",
+     "visual_query": [
+      "mid ocean ridge underwater volcano",
+      "basalt pillow lava deep sea"
+     ],
+     "on_screen": "Vulkanische Rücken im Ozean",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Paläomagnetische Messungen dieser Gesteine brachten ein verborgenes Muster zutage. Die wiederholte Umpolung des Erdmagnetfeldes hinterließ symmetrische Streifen auf beiden Seiten des Rückens.",
+     "visual_query": [
+      "paleomagnetic stripe pattern ocean floor",
+      "magnetic anomalies map geology"
+     ],
+     "on_screen": "Magnetische Streifenmuster",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Zudem zeigte sich, dass die Sedimentschichten auf dem Meeresboden mit wachsender Entfernung von den Rücken immer mächtiger und älter werden.",
+     "visual_query": [
+      "deep sea sediment layers geology",
+      "ocean sediment core sample"
+     ],
+     "on_screen": "Ältere Sedimente in der Ferne",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Diese faszinierenden Entdeckungen lieferten die lang gesuchten Beweise. Sie zeigten, dass sich der Meeresboden langsam ausdehnt und die Erde in ständiger, sanfter Bewegung begriffen ist.",
+     "visual_query": [
+      "seafloor spreading diagram geology",
+      "continental drift earth dynamics"
+     ],
+     "on_screen": "Beweise für die Bewegung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Da sich der Radius unseres Planeten im Laufe der Zeit nicht vergrößert, musste eine Ausgleichsbewegung stattfinden. Die in Form ozeanischer Kruste neu gebildete Erdoberfläche verschwindet an anderer Stelle wieder im Erdinneren.",
+     "visual_query": [
+      "deep ocean trenches subduction zones peaceful blue animation",
+      "calm scientific visualization of tectonic plates sinking softly"
+     ],
+     "on_screen": "Die Entdeckung der Subduktionszonen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Die Hälfte der heutigen Meeresböden ist nicht älter als fünfundsechzig Millionen Jahre, und kein gefundener Ozeanboden ist älter als zweihundert Millionen Jahre. Als Ort dieses Verschwindens wurden später die Tiefseerinnen erkannt, die besonders den Pazifischen Ozean umgeben.",
+     "visual_query": [
+      "deep ocean trenches subduction zones peaceful blue animation",
+      "calm scientific visualization of tectonic plates sinking softly"
+     ],
+     "on_screen": "Die Entdeckung der Subduktionszonen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Entlang dieser Zonen sinkt ozeanische Kruste unter angrenzende Platten ab. Die Messungen offenbarten schräg geneigte seismische Reflexionsflächen, an denen diese Kruste in die Tiefe gleitet. Typisch für diese Regionen sind tiefe Erdbeben, deren Ursprung in beträchtlichen Tiefen des Erdmantels liegt.",
+     "visual_query": [
+      "deep ocean trenches subduction zones peaceful blue animation",
+      "calm scientific visualization of tectonic plates sinking softly"
+     ],
+     "on_screen": "Die Entdeckung der Subduktionszonen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Auf diese Weise bleibt die Gesamtgröße der Erde im stetigen Wandel erhalten.",
+     "visual_query": [
+      "deep ocean trenches subduction zones peaceful blue animation",
+      "calm scientific visualization of tectonic plates sinking softly"
+     ],
+     "on_screen": "Die Entdeckung der Subduktionszonen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Streifenmuster",
+   "scenes": [
+    {
+     "narration": "In den dunklen Tiefen des Atlantischen Ozeans zeichnet sich ein geheimnisvolles Muster ab. Es liegt verborgen in den harten Basaltgesteinen des Meeresbodens.",
+     "visual_query": [
+      "underwater basalt rock formation",
+      "ocean floor dark basalt"
+     ],
+     "on_screen": "Basalt im Ozean",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Bei genauen paläomagnetischen Messungen dieser Gesteine offenbart sich eine faszinierende Ordnung. Sie zeigen streifenförmige Anordnungen auf beiden Seiten des Rückens.",
+     "visual_query": [
+      "magnetic striping ocean floor diagram",
+      "paleomagnetic measurement basalt"
+     ],
+     "on_screen": "Paläomagnetische Messungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Diese Streifen spiegeln sich auf wundersame Weise exakt wider. Sie bilden ein symmetrisches Muster, das wie ein stummes Archiv der Erdgeschichte ruht.",
+     "visual_query": [
+      "symmetric magnetic stripes map",
+      "ocean crust magnetic anomalies"
+     ],
+     "on_screen": "Spiegelsymmetrische Streifen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Verantwortlich für diese Spuren ist das Magnetfeld der Erde. Im Laufe langer Zeiträume hat es sich immer wieder umgepolt und seine Richtung gewechselt.",
+     "visual_query": [
+      "earth magnetic field reversal diagram",
+      "compass needle poles"
+     ],
+     "on_screen": "Umpolung des Magnetfelds",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Wenn neues Magma aus dem Erdinneren emporsteigt und im kühlen Wasser erstarrt, fängt es die Ausrichtung des aktuellen Magnetfelds wie ein winziger Kompass ein.",
+     "visual_query": [
+      "cooling basalt magma underwater",
+      "mid ocean ridge magma"
+     ],
+     "on_screen": "Erstarrendes Magma",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "So entsteht Stein für Stein ein dauerhaftes Band. Es wandert langsam mit dem sich ausdehnenden Meeresboden von der Entstehungszone fort.",
+     "visual_query": [
+      "seafloor spreading magnetic stripes graphic",
+      "oceanic crust formation"
+     ],
+     "on_screen": "Wandernder Meeresboden",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Dieses magnetische Streifenmuster im Gestein wurde zu einem der wichtigsten Beweise für die ständige und ruhige Bewegung der großen Erdplatten.",
+     "visual_query": [
+      "plate tectonics magnetic anomalies map",
+      "atlantic ridge magnetic pattern"
+     ],
+     "on_screen": "Beweis der Plattentektonik",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In diesen feinen Streifen zeigt sich die Geschichte unseres Planeten als ein sanfter Rhythmus aus Werden und Vergehen. Wenn neues Magma an den langen Bruchspalten der Ozeane aufsteigt, dehnt sich der Meeresboden unaufhaltsam aus. Wissenschaftler nennen diesen friedlichen Prozess der ständigen Erneuerung Ozeanbodenspreizung.",
+     "visual_query": [
+      "ocean floor spreading basaltic magma",
+      "mid atlantic ridge underwater geology"
+     ],
+     "on_screen": "Ozeanbodenspreizung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Auf beiden Seiten des Mittelatlantischen Rückens drückt die Kraft aus dem Erdinneren die harten Gesteine langsam auseinander. So wandern die stummen Zeugen der Erdgeschichte im Laufe von Jahrmillionen immer weiter voneinander fort, getragen von den langsamen und stetigen Strömungen im tiefen Mantel der Erde.",
+     "visual_query": [
+      "ocean floor spreading basaltic magma",
+      "mid atlantic ridge underwater geology"
+     ],
+     "on_screen": "Ozeanbodenspreizung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Junger Meeresboden",
+   "scenes": [
+    {
+     "narration": "Die genaue Untersuchung der Ozeanböden brachte tiefgreifende Erkenntnisse über das Alter der Gesteine auf unserem Planeten.",
+     "visual_query": [
+      "ocean floor mapping",
+      "deep sea sediment core"
+     ],
+     "on_screen": "Ozeanboden und Sedimente",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Wissenschaftliche Messungen zeigten, dass in den heutigen Ozeanen keine Lithosphäre existiert, die älter ist als zweihundert Millionen Jahre.",
+     "visual_query": [
+      "geological timeline earth",
+      "ancient ocean floor age"
+     ],
+     "on_screen": "Kein Meeresboden älter als 200 Millionen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Die Hälfte der Meeresböden aller Ozeane ist sogar noch viel jünger und nicht einmal fünfundsechzig Millionen Jahre alt.",
+     "visual_query": [
+      "young ocean crust basalt",
+      "mid ocean ridge geology"
+     ],
+     "on_screen": "Junger Meeresboden",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Diese Entdeckungen widerlegten die frühere Vorstellung, dass die Ozeane uralte Vertiefungen seien, die sich bei der Formung der ersten Kruste bildeten.",
+     "visual_query": [
+      "historic earth formation theory",
+      "deep ocean trenches"
+     ],
+     "on_screen": "Die Jugend der Ozeane",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Stattdessen bestehen die Böden der Meere, verglichen mit den festen Kontinenten, aus geologisch außerordentlich jungen Gesteinen.",
+     "visual_query": [
+      "basalt pillow lava ocean",
+      "young oceanic crust"
+     ],
+     "on_screen": "Geologisch junge Gesteine",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Aus der kontinuierlichen Neubildung an den mittelozeanischen Rücken folgt zwingend, dass ältere Meeresböden im Laufe der Zeit wieder verschwunden sein müssen.",
+     "visual_query": [
+      "subduction zone diagram",
+      "ocean floor spreading"
+     ],
+     "on_screen": "Wiederverschwinden der Meeresböden",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Da der Radius der Erde unverändert bleibt und sich die Oberfläche nicht stetig vergrößert, muss die neu gebildete Kruste an anderer Stelle wieder von der Erdoberfläche verschwinden. Dies geschieht in den tiefen Rinnen der Ozeane, wo ozeanische Lithosphäre unter andere Platten in den Erdmantel absinkt. Die Erforschung dieser Prozesse und die genaue Vermessung der Meeresböden zeigten schließlich, dass die Kontinente auf dem dichten Untergrund der Erde wandern.",
+     "visual_query": [
+      "deep ocean trenches satellite view",
+      "subduction zone diagram peaceful"
+     ],
+     "on_screen": "Die Dynamik der Ozeanböden",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "An den mittelozeanischen Rücken, den größten Gebirgssystemen unseres Planeten mit einer Gesamtlänge von etwa siebzigtausend Kilometern, entsteht diese neue ozeanische Lithosphäre in stetiger Erneuerung.",
+     "visual_query": [
+      "Unterwasserlandschaft: Mittelozeanischer Rücken mit aufquellendem basaltischem Magma",
+      "Geologischer Querschnitt zeigt die Erhebung der Kruste beim Rücken",
+      "Meeresbodenprofile: Junge heiße Gesteine neben älteren kühleren Steinen",
+      "Topographische Visualisierung der sanften Absenkung mit zunehmendem Alter"
+     ],
+     "on_screen": "Mittelozeanische Rücken | 70.000 km Gesamtlänge",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Die frisch gebildete warme Kruste hat eine geringere Dichte als die ältere, erkaltete Lithosphäre, deshalb erheben sich die Rücken mehrere tausend Meter über die umgebenden Meeresböden. Mit zunehmender Entfernung von der Spreizungszone sinkt der Ozeanboden allmählich tiefer, während die Gesteine älter und dichter werden. Diese sanfte Topographie erzählt von unserem Planeten in stetiger, langsamer Bewegung.",
+     "visual_query": [
+      "Unterwasserlandschaft: Mittelozeanischer Rücken mit aufquellendem basaltischem Magma",
+      "Geologischer Querschnitt zeigt die Erhebung der Kruste beim Rücken",
+      "Meeresbodenprofile: Junge heiße Gesteine neben älteren kühleren Steinen",
+      "Topographische Visualisierung der sanften Absenkung mit zunehmendem Alter"
+     ],
+     "on_screen": "Mittelozeanische Rücken | 70.000 km Gesamtlänge",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Satellitengeodäsie",
+   "scenes": [
+    {
+     "narration": "Moderne Messungen der Satellitengeodäsie bestätigen die langsamen Bewegungen der Erdkruste. Sie zeigen an fast allen Kontinentalrändern jährliche Driftraten von einigen Zentimetern.",
+     "visual_query": [
+      "satellite earth observation space",
+      "geodetic measurement equipment"
+     ],
+     "on_screen": "Satellitengeodäsie",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Diese präzisen Erfassungen machen die feinen Verschiebungen der Kontinente sichtbar. Sie liefern den direkten Nachweis für die anhaltende Dynamik der großen Erdplatten.",
+     "visual_query": [
+      "earth continents map animation",
+      "plate tectonics movement visualization"
+     ],
+     "on_screen": "Präzise Messungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Diese geodätisch ermittelten Raten stimmen weitgehend mit theoretischen Modellen überein. Die Bewegungen der großen Platten variieren dabei zwischen zwei und zwanzig Zentimetern pro Jahr.",
+     "visual_query": [
+      "satellite measuring earth movement",
+      "global plate tectonics map"
+     ],
+     "on_screen": "Driftraten der Platten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Neben den weltweiten Messungen der Satellitengeodäsie offenbaren auch moderne Erdmodelle diese langsamen Verschiebungen. An fast allen Kontinentalrändern zeigen sich jährliche Bewegungsraten von einem bis etwa zehn Zentimetern.",
+     "visual_query": [
+      "geodetic earth model animation",
+      "continental margins peaceful aerial view"
+     ],
+     "on_screen": "Moderne Erdmodelle",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Auch einige innerkontinentale Bruchlinien im Mittelmeerraum und in Ostafrika lassen diese rezenten Verschiebungen erkennen. Die Erde bleibt in einem ständigen, ruhigen Wandel begriffen.",
+     "visual_query": [
+      "East African Rift Valley peaceful landscape",
+      "Mediterranean region aerial view"
+     ],
+     "on_screen": "Innerkontinentale Bruchlinien",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Die neuen Methoden der Satellitengeodäsie und des Very Long Baseline Interferometry, die sich in den neunziger Jahren der Zentimeter-Genauigkeit näherten, liefern einen direkten Nachweis der Kontinentaldrift. Die Geschwindigkeit der Ozeanboden-Spreizung beträgt ebenfalls einige Zentimeter pro Jahr, variiert jedoch zwischen den einzelnen Ozeanen.",
+     "visual_query": [
+      "satellite geodesy station earth observation",
+      "slow continental movement animation earth"
+     ],
+     "on_screen": "Satellitengeodäsie bestätigt Driftraten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Diese geodätisch ermittelten Driftraten zwischen den großen Platten liegen zwischen zwei und zwanzig Zentimetern pro Jahr und stimmen mit geophysikalischen Modellen weitgehend überein. Neben diesen weltweiten Messungen offenbaren auch moderne geodätische Erdmodelle diese langsamen Verschiebungen an den Rändern der Kontinente.",
+     "visual_query": [
+      "satellite geodesy station earth observation",
+      "slow continental movement animation earth"
+     ],
+     "on_screen": "Satellitengeodäsie bestätigt Driftraten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Auch einige innerkontinentale Bruchlinien im Mittelmeerraum und in Ostafrika lassen diese rezenten Verschiebungen erkennen. Die Erde bleibt in diesem unmerklichen, aber stetigen Rhythmus gefangen, während die Kontinente auf ihrer unsichtbaren Bahn weitertreiben.",
+     "visual_query": [
+      "satellite geodesy station earth observation",
+      "slow continental movement animation earth"
+     ],
+     "on_screen": "Satellitengeodäsie bestätigt Driftraten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Konstruktive Grenzen",
+   "scenes": [
+    {
+     "narration": "An konstruktiven Plattengrenzen driften zwei Platten auseinander. Diesen Vorgang nennen Geowissenschaften Divergenz.",
+     "visual_query": [
+      "diverging tectonic plates diagram",
+      "earth crust cross section"
+     ],
+     "on_screen": "Konstruktive Plattengrenzen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In diesen Bereichen entsteht stetig neue Lithosphäre. Magma aus dem oberen Erdmantel steigt dabei empor.",
+     "visual_query": [
+      "magma rising earth mantle",
+      "volcanic fissure underwater"
+     ],
+     "on_screen": "Magmaaufstieg",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Entlang der Längsachsen schmilzt basaltisches Magma aus, steigt nach oben und kristallisiert langsam aus.",
+     "visual_query": [
+      "basalt lava pillow structure",
+      "underwater hydrothermal vent"
+     ],
+     "on_screen": "Kristallisation am Meeresboden",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Nur ein kleiner Bruchteil dieses Magmas erreicht als Lava den eigentlichen Meeresboden und kühlt ab.",
+     "visual_query": [
+      "ocean floor basalt rocks",
+      "underwater lava flow"
+     ],
+     "on_screen": "Lava am Meeresboden",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Die frisch gebildete Lithosphäre besitzt eine geringere Dichte als älteres Gestein in der Umgebung.",
+     "visual_query": [
+      "oceanic crust density layers",
+      "tectonic plate cross section"
+     ],
+     "on_screen": "Geringere Dichte",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Dadurch erheben sich die mittelozeanischen Rücken weit über den umliegenden, tiefen Ozeanboden.",
+     "visual_query": [
+      "mid ocean ridge topography",
+      "underwater mountain range"
+     ],
+     "on_screen": "Mittelozeanische Rücken",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Mit wachsendem Abstand von der Spreizungszone kühlt die Lithosphäre ab und ihre Dichte nimmt zu.",
+     "visual_query": [
+      "cooling oceanic lithosphere",
+      "plate tectonics spreading"
+     ],
+     "on_screen": "Abkühlung des Gesteins",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Deshalb sinkt der Meeresboden in größerer Entfernung zum Rücken wieder allmählich in die Tiefe ab.",
+     "visual_query": [
+      "deep ocean floor abyssal plain",
+      "ocean basin depth profile"
+     ],
+     "on_screen": "Absinkender Ozeanboden",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In diesen konstruktiven Bereichen der Erde vollzieht sich ein ständiger, leiser Wandel. Entlang der langen Bruchspalten der mittelozeanischen Rücken treten große Mengen basaltischer Lava aus, die meist in Form von Kissenlava erstarren.",
+     "visual_query": [
+      "underwater volcanic ridge pillow lava",
+      "black smoker hydrothermal vent deep sea"
+     ],
+     "on_screen": "Konstruktive Plattengrenzen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Begleitet wird dieser unterseeische Vulkanismus von hydrothermalen Schloten, den sogenannten Schwarzen und Weißen Rauchern. Sie zeugen von der tiefen Wärme, die aus dem Erdinneren aufsteigt. Die Geschwindigkeit dieser Ozeanboden-Spreizung beträgt im Durchschnitt einige Zentimeter pro Jahr.",
+     "visual_query": [
+      "underwater volcanic ridge pillow lava",
+      "black smoker hydrothermal vent deep sea"
+     ],
+     "on_screen": "Konstruktive Plattengrenzen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "So wächst der Meeresboden unaufhörlich in entgegengesetzte Richtungen auseinander und bildet das größte zusammenhängende Gebirgssystem unseres Planeten, während das junge Gestein in aller Ruhe im kühlen Wasser des Ozeans auskristallisiert.",
+     "visual_query": [
+      "underwater volcanic ridge pillow lava",
+      "black smoker hydrothermal vent deep sea"
+     ],
+     "on_screen": "Konstruktive Plattengrenzen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Mittelozeanische Rücken",
+   "scenes": [
+    {
+     "narration": "Als größte zusammenhängende Gebirgssysteme unseres Planeten erstrecken sich die mittelozeanischen Rücken über eine gewaltige Gesamtlänge von rund siebzigtausend Kilometern.",
+     "visual_query": [
+      "mid ocean ridge map",
+      "underwater mountain range"
+     ],
+     "on_screen": "70.000 Kilometer Gesamtlänge",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Ihre Flanken steigen dabei in den Tiefen der Meere relativ sanft an. Oft prägen weite Einsenkungen, der sogenannte zentrale Graben, die Kammregion dieser unterirdischen Ketten.",
+     "visual_query": [
+      "ocean ridge rift valley",
+      "underwater rift zone"
+     ],
+     "on_screen": "Der zentrale Graben",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "An genau dieser Längsachse erfolgt die ständige Neubildung von Erdkruste. Große Mengen meist basaltischen Magmas schmelzen dort aus, steigen empor und kristallisieren langsam aus.",
+     "visual_query": [
+      "basalt magma ocean floor",
+      "underwater volcanic fissure"
+     ],
+     "on_screen": "Neubildung von Erdkruste",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Nur ein kleiner Bruchteil dieses Magmas erreicht den Meeresboden direkt als glühende Lava. Die frisch gebildete Lithosphäre besitzt eine geringere Dichte als älteres Gestein.",
+     "visual_query": [
+      "oceanic crust formation",
+      "pillow lava deep sea"
+     ],
+     "on_screen": "Geringere Dichte junger Kruste",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Dies ist ein wesentlicher Grund dafür, dass sich die mittelozeanischen Rücken viele tausend Meter über den umgebenden Ozeanboden erheben und sanft in der Tiefe ruhen.",
+     "visual_query": [
+      "underwater topography map",
+      "ocean floor relief"
+     ],
+     "on_screen": "Erhebung am Meeresboden",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Quer zum zentralen Graben verlaufen zahlreiche Bruchzonen, an denen die einzelnen Abschnitte der unterirdischen Ketten gegeneinander versetzt sind. Aus diesem Grund besitzen diese Gebirgssysteme keine durchgehende, einheitliche Kammlinie.",
+     "visual_query": [
+      "underwater mid ocean ridge system topography",
+      "volcanic island iceland aerial view"
+     ],
+     "on_screen": "Struktur der mittelozeanischen Rücken",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Mit zunehmendem Abstand von der Längsachse kühlt die junge Lithosphäre langsam ab, wodurch ihre Dichte ansteigt und der Meeresboden entsprechend tiefer liegt. Unter besonderen Bedingungen kann in diesen Tiefen so viel Magma gefördert werden, dass sich die Struktur stellenweise sogar über den Meeresspiegel erhebt.",
+     "visual_query": [
+      "underwater mid ocean ridge system topography",
+      "volcanic island iceland aerial view"
+     ],
+     "on_screen": "Struktur der mittelozeanischen Rücken",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Das wohl bekannteste Beispiel für einen solchen seltenen Sonderfall ist die Insel Island, die sich direkt aus den Fluten des Nordatlantiks erhebt.",
+     "visual_query": [
+      "underwater mid ocean ridge system topography",
+      "volcanic island iceland aerial view"
+     ],
+     "on_screen": "Struktur der mittelozeanischen Rücken",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Historische Hypothesen",
+   "scenes": [
+    {
+     "narration": "Lange bevor die moderne Wissenschaft den Tanz der Erdkruste verstand, blickten Denker auf die Karten der Welt und ahnten eine verborgene Verbindung.",
+     "visual_query": [
+      "antique world map",
+      "historical atlas pages"
+     ],
+     "on_screen": "Frühe Gedanken",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Bereits im Jahr 1596 fiel dem flämischen Kartographen Abraham Ortelius die auffällige Ähnlichkeit der Küstenlinien an den Rändern des Atlantiks auf.",
+     "visual_query": [
+      "Abraham Ortelius portrait",
+      "historical map Americas Africa"
+     ],
+     "on_screen": "Abraham Ortelius, 1596",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Im siebzehnten Jahrhundert bemerkte auch Sir Francis Bacon die Linien der Westküsten, während später Gelehrte über die Gewalt einer biblischen Sintflut nachdachten.",
+     "visual_query": [
+      "Francis Bacon portrait",
+      "old theological book"
+     ],
+     "on_screen": "Sir Francis Bacon",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Im achtzehnten Jahrhundert erwog der Theologie-Professor Theodor Christoph Lilienthal, dass Afrika und Südamerika einst nah beieinander gelegen haben könnten.",
+     "visual_query": [
+      "old theological text",
+      "historic map of Atlantic"
+     ],
+     "on_screen": "Theodor Christoph Lilienthal",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Auch Benjamin Franklin äußerte in einem Brief Gedanken über die Bewegung der Kontinente, während andere die Entstehung des Ozeans durch gewaltige Ströme erklärten.",
+     "visual_query": [
+      "Benjamin Franklin portrait",
+      "historic handwritten letter"
+     ],
+     "on_screen": "Benjamin Franklin, 1782",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Alexander von Humboldt beschrieb im neunzehnten Jahrhundert die ähnliche Vegetation beider Küsten und spekulierte über einen katastrophalen Strom, der das Becken auswusch.",
+     "visual_query": [
+      "Alexander von Humboldt portrait",
+      "botanical drawing historical"
+     ],
+     "on_screen": "Alexander von Humboldt",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Schließlich veröffentlichte der Geograph Antonio Snider-Pellegrini eine Karte, die die Alte und Neue Welt noch ohne den trennenden Ozean vereint zeigte.",
+     "visual_query": [
+      "Antonio Snider Pellegrini map",
+      "joined continents historical map"
+     ],
+     "on_screen": "Antonio Snider-Pellegrini, 1858",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Um die Jahrhundertwende brachten andere Gelehrte das Auseinanderdriften der Kontinente sogar mit der Entstehung des Mondes aus dem Pazifik in Verbindung. Der österreichische Geologe Eduard Suess vertrat zunächst die Landbrücken-Theorie, um fossile Übereinstimmungen auf verschiedenen Kontinenten zu erklären, bevor er die Existenz großer, ehemals zusammenhängender Landmassen wie Gondwana postulierte.",
+     "visual_query": [
+      "historical map of Gondwana",
+      "geological charts of Eduard Suess"
+     ],
+     "on_screen": "Gondwana und Landbrücken",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Lange Zeit blieben diese frühen Ideen jedoch umstritten, da eine plausible Erklärung für die enormen Bewegungen fehlte und die beteiligten Erdwissenschaften streng voneinander getrennt waren.",
+     "visual_query": [
+      "historical world maps fading slowly",
+      "old scientific books and compass"
+     ],
+     "on_screen": "Frühe Hypothesen und ihre Grenzen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    }
+   ]
+  },
+  {
+   "title": "Vorgänger Wegeners",
+   "scenes": [
+    {
+     "narration": "Schon vor Alfred Wegener gab es in der Wissenschaft Menschen, die sich Gedanken über die Bewegungen der Erde machten.",
+     "visual_query": [
+      "old globe map",
+      "historical earth science diagram"
+     ],
+     "on_screen": "Frühe Hypothesen der Erdbewegung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Zu diesen frühen Forschern zählte Frank Bursley Taylor, der im Jahr neunzehnhundertacht vorschlug, dass Kontinente langsam auseinanderdrifteten.",
+     "visual_query": [
+      "Frank Bursley Taylor portrait",
+      "old geological map 1908"
+     ],
+     "on_screen": "Frank Bursley Taylor",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Auch Roberto Mantovani äußerte in seinen Schriften zwischen achtzehnhundertneunundachtzig und neunzehnhundertneun ähnliche Vorstellungen über die Trennung von Urkontinenten.",
+     "visual_query": [
+      "Roberto Mantovani map",
+      "historical earth expansion diagram"
+     ],
+     "on_screen": "Roberto Mantovani",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Mantovani nutzte Karten, auf denen die ursprüngliche Anordnung der Landmassen bereits erstaunlich gut zu erkennen war.",
+     "visual_query": [
+      "early continental drift sketch",
+      "historical world map"
+     ],
+     "on_screen": "Ursprüngliche Gruppierung der Kontinente",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Allerdings ging Mantovani in seinen Überlegungen von einer Erdexpansion aus, bei der sich die ozeanischen Bereiche ausdehnten.",
+     "visual_query": [
+      "expanding earth model",
+      "geological globe illustration"
+     ],
+     "on_screen": "Theorie der Erdexpansion",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Taylor hingegen sprach sich für einen konstanten Erdradius aus und beschrieb besonders die Entwicklung des Atlantiks sehr detailliert.",
+     "visual_query": [
+      "atlantic ocean map historical",
+      "earth radius illustration"
+     ],
+     "on_screen": "Konstanter Erdradius",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Diese frühen Ideen und Hypothesen bereiteten den Weg, blieben damals jedoch noch umstritten und wurden von der Fachwelt kaum beachtet.",
+     "visual_query": [
+      "old science books library",
+      "historic geology papers"
+     ],
+     "on_screen": "Vorgänger der modernen Geologie",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Auch Otto Ampferer trat im Jahr neunhundertsechs mit seiner Unterströmungstheorie dem damals vorherrschenden Fixismus entgegen. Seine Gedanken nahmen Entwicklungen vorweg, die heute als Seafloor Spreading und Subduktion verstanden werden, da er Magmenströme in der Tiefe für seitliche Verschiebungen und Einsaugungen verantwortlich machte.",
+     "visual_query": [
+      "historical geological maps and sketches",
+      "quiet educational earth crust animation"
+     ],
+     "on_screen": "Vordenker der Dynamik",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Die Fachwelt war für solche dynamischen Erklärungen jedoch noch nicht bereit. Es bedurfte erst der geophysikalischen Entdeckungen der sechziger Jahre, um diese frühen Vermutungen zu bestätigen und die Wissenschaft zu einem Wandel des Denkens zu führen.",
+     "visual_query": [
+      "historical geological maps and sketches",
+      "quiet educational earth crust animation"
+     ],
+     "on_screen": "Vordenker der Dynamik",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Auch Antonio Snider Pellegrini veröffentlichte im Jahr achtzehnhundertachtundfünfzig eine Karte, auf der die Alte und die Neue Welt ohne trennenden Ozean abgebildet waren. Dabei vermutete er ebenfalls die biblische Sintflut als Grund für die Trennung der Kontinente.",
+     "visual_query": [
+      "historical world map antonio snider pellegrini",
+      "vintage map continents joined"
+     ],
+     "on_screen": "Frühe Karten der Kontinente",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    }
+   ]
+  },
+  {
+   "title": "Wegeners Argumente",
+   "scenes": [
+    {
+     "narration": "Alfred Wegener untermauerte seine kühne Theorie mit einer Vielzahl von Beobachtungen aus unterschiedlichen Zweigen der Geowissenschaften. Er sammelte sorgsam Spuren, die weit voneinander entfernte Erdteile einst verbanden.",
+     "visual_query": [
+      "Alfred Wegener portrait",
+      "historical geology books maps"
+     ],
+     "on_screen": "Alfred Wegeners Beweise",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "In Südamerika und Afrika lassen sich Faltengürtel und Scherzonen vergleichen. Ähnliche Gesteinsabfolgen und Deformationsmuster sowie übereinstimmende Diamantlagerstätten zeugen von einer gemeinsamen geologischen Vergangenheit.",
+     "visual_query": [
+      "rock strata geological layers",
+      "diamond rough gemstone"
+     ],
+     "on_screen": "Gesteine und Lagerstätten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Auf allen Südkontinenten finden sich stumme Zeugen eines urzeitlichen Eiszeitalters. Gleichgerichtete glaziale Schleifspuren erzählen von eisigen Zeiten, die einst die heute getrennten Landmassen bedeckten.",
+     "visual_query": [
+      "glacial striations rocks",
+      "ice age landscape"
+     ],
+     "on_screen": "Klimazeugen der Vergangenheit",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Auch die Lebewesen vergangener Epochen lassen auf einstige Verbindungen schließen. Fossilien kälteliebender Landpflanzen mit zungenförmigen Blättern waren einst auf allen Südkontinenten weit verbreitet.",
+     "visual_query": [
+      "Glossopteris fossil leaf",
+      "ancient plant fossils"
+     ],
+     "on_screen": "Glossopteris-Flora",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Fossile Überreste des kleinen, im Süßwasser lebenden Reptils Mesosaurus wurden sowohl in den Gesteinen Afrikas als auch Südamerikas nachgewiesen, was die alte Nachbarschaft beider Kontinente bekräftigt.",
+     "visual_query": [
+      "Mesosaurus fossil skeleton",
+      "prehistoric reptile fossil"
+     ],
+     "on_screen": "Mesosaurus-Fossilien",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Auch die Verteilung bestimmter Tiere auf den heute getrennten Landmassen lieferte dem Forscher wertvolle Hinweise. So kommen die Rundschwanzseekühe sowohl in Westafrika als auch in Mittel- und Südamerika vor. Diese Übereinstimmungen führten Wegener zu der Überzeugung, dass einst alle bekannten Kontinentalmassen in einem einzigen Superkontinent vereint waren, den er Pangaea taufte, was übersetzt Alles Land bedeutet.",
+     "visual_query": [
+      "historical map of pangea supercontinent",
+      "manatee in clear water africa and americas"
+     ],
+     "on_screen": "Pangaea - Der Superkontinent",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Nach seiner Theorie schwamm die leichtere kontinentale Kruste auf einem dichteren, basaltischen Untergrund, ähnlich wie ein Eisberg im Meer treibt. Doch Wegeners kühne Vorstellungen konnten sich lange Zeit nicht durchsetzen, weil eine plausible Erklärung für die enormen Verschiebungen fehlte. Erst Jahrzehnte später brachten neue geophysikalische Methoden und die Erforschung der Ozeanböden die entscheidenden Beweise für diese sanfte, aber stetige Wandlung unserer Erde.",
+     "visual_query": [
+      "iceberg floating in calm dark ocean",
+      "deep ocean floor topography map"
+     ],
+     "on_screen": "Die Mechanik der Erde",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Die Kritik an Wegener",
+   "scenes": [
+    {
+     "narration": "Zu Lebzeiten stießen Alfred Wegeners revolutionäre Gedanken über die wandernden Kontinente oft auf tiefe Ablehnung und heftige Kritik in der Fachwelt.",
+     "visual_query": [
+      "Alfred Wegener portrait historical",
+      "old geology book pages"
+     ],
+     "on_screen": "Die Kritik an Wegener",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Ein wesentlicher Grund für diese Skepsis lag darin, dass Wegener keine überzeugenden und physikalisch plausiblen Ursachen für die enorme Kontinentaldrift benennen konnte.",
+     "visual_query": [
+      "historic map continental drift",
+      "old scientific instruments"
+     ],
+     "on_screen": "Fehlende Ursachen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Die von ihm vorgeschlagenen astronomischen Kräfte, wie die Fliehkraft der Erdrotation oder Gezeitenkräfte, erwiesen sich bei genauerer Betrachtung als physikalisch unzureichend.",
+     "visual_query": [
+      "historical globe earth rotation",
+      "astronomical charts antique"
+     ],
+     "on_screen": "Astronomische Kräfte",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Zudem stützte sich die damalige Geologie auf den festen Fixismus, der davon ausging, dass die Erdkruste unbeweglich und fest mit dem tiefen Untergrund verbunden ist.",
+     "visual_query": [
+      "geological cross section vintage",
+      "old earth strata diagram"
+     ],
+     "on_screen": "Das Dogma des Fixismus",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Ein weniger wissenschaftliches Motiv der Kritiker lag zudem in den starren Grenzen zwischen den damals streng voneinander getrennten Teilgebieten der Wissenschaften.",
+     "visual_query": [
+      "university library old books",
+      "historic lecture hall"
+     ],
+     "on_screen": "Fächergrenzen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Da Wegener ursprünglich in der Astronomie, der Meteorologie und der Klimatologie gearbeitet hatte, galt er vielen etablierten Geologen als ein fachfremder Quereinsteiger.",
+     "visual_query": [
+      "meteorology instruments antique",
+      "weather balloon historical"
+     ],
+     "on_screen": "Der Quereinsteiger",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "So blieb seine umfassende Theorie jahrzehntelang umstritten, bis erst spätere geophysikalische Entdeckungen den Weg für das moderne Weltbild der Plattentektonik ebneten.",
+     "visual_query": [
+      "ocean floor mapping sonar history",
+      "modern earth globe"
+     ],
+     "on_screen": "Späte Anerkennung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Erst Jahrzehnte später brachten geophysikalische Untersuchungen der Ozeanböden den lang ersehnten Wandel. In den 1960er Jahren lieferten neue Messungen an den vulkanisch aktiven mittelozeanischen Rücken schließlich die entscheidenden Beweise für das stete Auseinanderdriften der Kruste.",
+     "visual_query": [
+      "ocean floor mapping historical data",
+      "mid ocean ridge underwater topography"
+     ],
+     "on_screen": "Wandel durch Geophysik",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Zusätzlich war die damalige Geologie stark von starren Grenzen zwischen den Fachgebieten geprägt. Da Wegener ursprünglich in der Astronomie, der Meteorologie und der Klimatologie gearbeitet hatte, galt er vielen etablierten Geologen als fachfremder Quereinsteiger, weshalb seine umfassende Theorie jahrzehntelang umstritten blieb.",
+     "visual_query": [
+      "historical maps and scientific books",
+      "old library with earth science books"
+     ],
+     "on_screen": "Wegeners wissenschaftlicher Hintergrund",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Superkontinent-Zyklen",
+   "scenes": [
+    {
+     "narration": "In der unendlichen Zeit unseres Planeten wiederholen sich gewaltige Rhythmen. Immer wieder wandern die großen Kontinente über die Erdoberfläche, um sich zu unvorstellbaren Landmassen zu vereinen.",
+     "visual_query": [
+      "supercontinent cycle earth history",
+      "continental drift animation globe"
+     ],
+     "on_screen": "Superkontinent-Zyklen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Diese wiederkehrende Bildung und der Zerfall von Großkontinenten prägen das Gesicht der Erde. Sie folgen einer langsamen, aber unaufhaltsamen Dynamik im tiefen Inneren.",
+     "visual_query": [
+      "earth mantle convection internal heat",
+      "tectonic plates forming supercontinent"
+     ],
+     "on_screen": "Bildung und Zerfall",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Wenn die Erdteile zusammenfinden, entsteht ein neuer Superkontinent, umgeben von weiten Ozeanen. Doch die Stille der Verbundenheit währt nicht für immer in diesem ewigen Wandel.",
+     "visual_query": [
+      "pangea supercontinent map",
+      "ancient earth geography globe"
+     ],
+     "on_screen": "Vereinte Landmassen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "In einem langen Kreislauf brechen die riesigen Landmassen schließlich wieder auseinander. Ozeane öffnen sich, wachsen heran und schliessen sich im Laufe vieler Jahrmillionen schließlich wieder.",
+     "visual_query": [
+      "ocean basin opening closing",
+      "continental rifting process"
+     ],
+     "on_screen": "Öffnung und Schließung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "So greifen die geologischen Zahnräder ineinander. Die Zyklen der Superkontinente spiegeln den Puls der Erde wider, der ganz sanft in tiefen, zeitlosen Bahnen schlägt.",
+     "visual_query": [
+      "earth tectonic cycle abstract",
+      "geological time scale layers"
+     ],
+     "on_screen": "Der Puls der Erde",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Ein solcher Kreislauf, der sich über zweihundert bis zweihundertfünfzig Millionen Jahre erstreckt, beschreibt die Öffnung und Schließung von Ozeanbecken. Am Anfang steht ein stabiler Kontinentalblock in einer langen Ruhephase, während der die alten Gebirge langsam abgetragen werden. Schließlich bricht die Erdkruste auf, gedehnt durch die Hitze aus dem Erdinneren, und ein neues Grabensystem entsteht.",
+     "visual_query": [
+      "continental rift valley aerial view",
+      "calm landscape geological erosion"
+     ],
+     "on_screen": "Der Wilson-Zyklus",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Aus dem schmalen Graben wächst im Laufe der Zeit ein Ozean heran, in dessen Mitte basaltisches Magma emporsteigt und neue Kruste formt. Während sich die Ozeane ausdehnen und reifen, driften die riesigen Landmassen weiter über den Planeten. Erst wenn die Platten sich wieder annähern und ozeanische Kruste in die Tiefe sinkt, schließt sich das Becken langsam zu einem neuen, mächtigen Gebirge.",
+     "visual_query": [
+      "mid ocean ridge underwater typography",
+      "subduction zone geological diagram"
+     ],
+     "on_screen": "Öffnung und Schließung der Ozeane",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    }
+   ]
+  },
+  {
+   "title": "Zukunft der Erdteile",
+   "scenes": [
+    {
+     "narration": "Alle geologischen Beobachtungen weisen darauf hin, dass sich die Platten der Erde in einer ständigen, ruhigen Bewegung befinden.",
+     "visual_query": [
+      "earth globe from space",
+      "tectonic plate boundaries map"
+     ],
+     "on_screen": "Die Dynamik der Erde",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Wenn die derzeitige Bewegung der Kontinente unvermindert anhält, wird Australien in etwa sechzig Millionen Jahren gegen Asien stoßen.",
+     "visual_query": [
+      "australia continent map",
+      "asia continent satellite"
+     ],
+     "on_screen": "Zukunft der Erdteile",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Große Veränderungen sind vor allem vor Australien zu erwarten, das rasch nach Norden driftet und seinen Weg fortsetzt.",
+     "visual_query": [
+      "australia north movement",
+      "ocean tectonic drift"
+     ],
+     "on_screen": "Australiens Drift nach Norden",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Große Veränderungen sind vor allem vor Australien zu erwarten, das rasch nach Norden driftet und sich weiter fortsetzt. Indische Gesteinsmassen schieben sich derweil noch einige Zeit unter den Himalaya und werden Tibet vielleicht völlig verdecken. Dort wachsen im Norden die Erhebungen des Mongolischen Plateaus, während sich eine ausgedehnte Gebirgskette bis zum Baikalsee vorschiebt.",
+     "visual_query": [
+      "satellite view of australia drifting north",
+      "himalayas mountains formation aerial view",
+      "mongolian plateau landscape"
+     ],
+     "on_screen": "Die Zukunft der Kontinente",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In diesen fernsten Zeiten der Erdgeschichte formen sich die Kontinente in einem ewigen Kreislauf immer wieder neu. Wenn die gegenwärtige Wanderung der Erdteile ungestört anhält, lässt sich in etwa dreihundert Millionen Jahren die Entstehung eines neuen Superkontinents erwarten, der von der Forschung bisweilen als Pangaea ultima bezeichnet wird. So bleiben die langsamen Verschiebungen der Lithosphärenplatten ein leiser, stetiger Tanz, der den wandelbaren Antlitz unseres Planeten über Jahrmillionen hinweg formt.",
+     "visual_query": [
+      "earth from space continents shifting animation",
+      "slow motion geological formation timelapse"
+     ],
+     "on_screen": "Die Zukunft der Erdteile",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Wissenschaftler betrachten diese kontinentalen Bewegungen im Rahmen der Plattenkinematik, während die genauen antreibenden Kräfte bis heute Gegenstand der Forschung sind. Satellitengeodäsie und moderne Erdmodelle zeigen an fast allen Rändern der Kontinente jährliche Verschiebungen von einem bis zu zehn Zentimetern.",
+     "visual_query": [
+      "satellite view of earth continents",
+      "geological plates movement animation"
+     ],
+     "on_screen": "Plattenkinematik",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    }
+   ]
+  },
+  {
+   "title": "Der Wilson-Zyklus",
+   "scenes": [
+    {
+     "narration": "In der langsamen und stetigen Bewegung der Erde wiederholen sich Prozesse von großer Zeitlichkeit. Das Modell des Wilson-Zyklus beschreibt die Öffnung und Schließung von Ozeanbecken über viele Millionen Jahre.",
+     "visual_query": [
+      "plate tectonics animation",
+      "ocean basin map"
+     ],
+     "on_screen": "Der Wilson-Zyklus",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Ein solcher Kreislauf erstreckt sich über einen Zeitraum von etwa zweihundert bis zweihundertfünfzig Millionen Jahren. Er verbindet die Entstehung neuer Meere mit dem Zerfall und der Bildung von Superkontinenten.",
+     "visual_query": [
+      "supercontinent cycle",
+      "earth core heat"
+     ],
+     "on_screen": "Millionen Jahre",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Benannt nach dem kanadischen Geowissenschaftler John Tuzo Wilson, gliedert sich dieses fortlaufende Geschehen in aufeinanderfolgende Phasen. Am Anfang steht oft die Ruhe eines festen Kontinentalblocks.",
+     "visual_query": [
+      "John Tuzo Wilson portrait",
+      "stable continental shield"
+     ],
+     "on_screen": "John Tuzo Wilson",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Später dehnen sich die Gesteine aus, Rifts entstehen, und schließlich trennen sich die Landmassen. Ein junges Ozeanbecken öffnet sich, während an anderer Stelle Meere wieder verschwinden.",
+     "visual_query": [
+      "continental rift valley",
+      "young ocean basin"
+     ],
+     "on_screen": "Öffnung und Schließung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Am Ende eines jeden Zyklus prallen Kontinente aufeinander und bilden mächtige Gebirge. Die Natur schließt den Kreis und beginnt die ewige Reise der Gesteine von vorn.",
+     "visual_query": [
+      "mountain collision Himalayas",
+      "folded rock strata"
+     ],
+     "on_screen": "Gebirgsbildung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Zu Beginn dieses Kreislaufs ruht ein fester Kontinentalblock in absoluter Stille. Faltengebirge aus vergangenen Epochen werden im Laufe der Zeit durch die Kräfte der Natur allmählich abgetragen. Doch tief im Erdinneren bereitet sich Veränderung vor. Hotspots, Bereiche erhöhter Temperatur im Erdmantel, können die kontinentale Lithosphäre erwärmen und ausdehnen. Die Kruste gibt nach, bricht ein und weicht seitlich aus. Ein weitläufiges Grabensystem entsteht, begleitet von dehnendem Vulkanismus.",
+     "visual_query": [
+      "continental rift valley aerial view",
+      "volcanic activity geological layers"
+     ],
+     "on_screen": "Das Rift-Stadium",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Mit fortschreitender Dehnung weitet sich der Graben so stark aus, dass aufsteigendes basaltisches Magma neue ozeanische Kruste bildet. Ein junges Ozeanbecken öffnet sich, und in dessen Mitte entsteht ein mittelozeanischer Rücken. Die großen Landmassen driften unaufhaltsam auseinander.",
+     "visual_query": [
+      "red sea aerial view coast",
+      "ocean floor spreading diagram"
+     ],
+     "on_screen": "Vom Graben zum Ozean",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Über Jahrmillionen wächst das Meer zu einem reifen Ozean heran, an dessen ruhigen passiven Rändern sich dicke Sedimente ablagern. Doch da die Erde nicht wächst, muss an anderer Stelle ozeanische Kruste im schmelzenden Mantel verschwinden.",
+     "visual_query": [
+      "red sea aerial view coast",
+      "ocean floor spreading diagram"
+     ],
+     "on_screen": "Vom Graben zum Ozean",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    }
+   ]
+  },
+  {
+   "title": "Ruhephase",
+   "scenes": [
+    {
+     "narration": "Am Anfang eines großen erdgeschichtlichen Kreislaufs steht ein einzelner, großer Kontinentalblock. Er befindet sich in einem tiefen, tektonischen Ruhestadium und ruht friedlich auf der zäh fließenden Asthenosphäre.",
+     "visual_query": [
+      "continental block aerial view",
+      "vast ancient landmass landscape"
+     ],
+     "on_screen": "Die tektonische Ruhephase",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Über lange Zeiträume hinweg verändern sich die Landschaften kaum. Die Kräfte des inneren der Erde scheinen zu schlafen, während an der Oberfläche sanfte Ruhe einkehrt.",
+     "visual_query": [
+      "peaceful stable shield landscape",
+      "ancient eroded craton"
+     ],
+     "on_screen": "Langsamer Wandel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "In dieser Phase geschieht etwas Grundlegendes für die Erdkruste. Die mächtigen Faltengebirge, die aus früheren Kollisionen hervorgegangen sind, werden im Laufe der Jahrmillionen allmählich und vollständig abgetragen.",
+     "visual_query": [
+      "old eroded mountain range",
+      "gentle hills landscape"
+     ],
+     "on_screen": "Abtragung der Gebirge",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Wind, Wasser und Verwitterung arbeiten unermüdlich daran, selbst die höchsten Gipfel einzebnen und das Gestein sanft zu feinem Sediment zu zerkleinern.",
+     "visual_query": [
+      "weathered rock erosion",
+      "sediment formation river"
+     ],
+     "on_screen": "Sanfte Kräfte der Natur",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Die Erdoberfläche glättet sich zusehends. Der große Kontinent bildet ein stabiles Fundament, das bereit ist für den nächsten langsamen Schritt in der ewigen Dynamik unseres Planeten.",
+     "visual_query": [
+      "stable continental platform",
+      "flat ancient landscape"
+     ],
+     "on_screen": "Ein stabiles Fundament",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "So schließt sich ein großer Kreis der Erdgeschichte, während der ruhende Block die Basis für den Beginn eines neuen Wilson-Zyklus bildet.",
+     "visual_query": [
+      "calm earth horizon",
+      "geological cycle concept"
+     ],
+     "on_screen": "Bereit für den Neustart",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "In diesem tiefen Ruhestadium verharren die Lithosphärenplatten auf der Asthenosphäre, während sich der Planet langsam auf die kommenden Veränderungen vorbereitet. Die Kräfte im Erdinneren schlafen jedoch nie gänzlich. Irgendwann bricht die Lithosphäre auf, und eine langsame Dehnung setzt ein, die das Ende dieser friedlichen Ära einleitet.",
+     "visual_query": [
+      "ruhige kontinentale kruste satellite view",
+      "asthenosphäre erdmantel schematische darstellung"
+     ],
+     "on_screen": "Tektonische Ruhephase",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Die Kräfte im Erdinneren schlafen jedoch nie gänzlich. Ein im Erdmantel befindlicher Bereich erhöhter Temperatur kann dafür sorgen, dass die kontinentale Kruste allmählich ausgedünnt und aufgewölbt wird.",
+     "visual_query": [
+      "magma slowly rising beneath a continental block",
+      "warm mantle rock beneath Earth's crust"
+     ],
+     "on_screen": "Kontinentale Dehnung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    }
+   ]
+  },
+  {
+   "title": "Riftstadium",
+   "scenes": [
+    {
+     "narration": "Auf die lange Ruhephase der Kontinente folgt im ewigen Kreislauf das kontinentale Riftstadium. Hier beginnen die gewaltigen Kräfte aus dem Erdinneren, einen festen Kontinentalblock behutsam zu verändern.",
+     "visual_query": [
+      "continental rift valley aerial",
+      "east african rift aerial view"
+     ],
+     "on_screen": "Riftstadium",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Heiße Bereiche im Erdmantel, sogenannte Hotspots, sorgen dafür, dass die kontinentale Lithosphäre von unten erwärmt wird. Die Kruste wird langsam ausgedünnt und sanft nach oben gewölbt.",
+     "visual_query": [
+      "mantle hot spot diagram",
+      "volcanic hotspot earth crust"
+     ],
+     "on_screen": "Hotspots im Erdmantel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Durch die anhaltende Dehnungstektonik gibt die starre Kruste schließlich nach. Sie bricht ein, und die Bruchteile weichen seitlich aus. In diesem langsamen Prozess entsteht ein weitläufiges Grabensystem.",
+     "visual_query": [
+      "tectonic fault lines valley",
+      "east african rift system landscape"
+     ],
+     "on_screen": "Entstehung von Grabensystemen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Entlang der neuen Verwerfungen in der Erdkruste kommt es zu vulkanischen Aktivitäten. Meist handelt es sich dabei um basisches Magma, das den Weg nach oben findet und die Landschaft prägt.",
+     "visual_query": [
+      "basaltic lava flow aerial",
+      "volcanic fissure eruption"
+     ],
+     "on_screen": "Basischer Vulkanismus",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Ein bekanntes Beispiel für ein solches aktives Grabensystem ist der Ostafrikanische Graben, in dem sich die Kräfte der Erde auf ganz ähnliche Weise zeigen. Wenn dieser Dehnungsprozess lange genug andauert, senkt sich die Grabenzone schließlich so weit ab, dass sie unter den Meeresspiegel sinkt.",
+     "visual_query": [
+      "Ostafrikanischer Graben Landschaft aus der Luft",
+      "Rotes Meer Satellitenansicht"
+     ],
+     "on_screen": "Das kontinentale Riftstadium",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Bei ausreichender Nähe zur Küste verwandelt sich das einstige Tal dann in einen schmalen Meeresarm. In diesem neuen Stadium öffnet sich der Raum weiter, und aus der Tiefe dringt beständig basaltisches Magma empor, das neue ozeanische Kruste bildet.",
+     "visual_query": [
+      "Ostafrikanischer Graben Landschaft aus der Luft",
+      "Rotes Meer Satellitenansicht"
+     ],
+     "on_screen": "Das kontinentale Riftstadium",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Das Rote Meer gilt als ein solches junges Ozeanbecken, das zwischen der Arabischen Platte und der Afrikanischen Platte entstanden ist und diesen langsamen Wandel anschaulich widerspiegelt.",
+     "visual_query": [
+      "Ostafrikanischer Graben Landschaft aus der Luft",
+      "Rotes Meer Satellitenansicht"
+     ],
+     "on_screen": "Das kontinentale Riftstadium",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    }
+   ]
+  },
+  {
+   "title": "Ozeanisches Jungstadium",
+   "scenes": [
+    {
+     "narration": "In diesem ozeanischen Jungstadium dehnt sich die Erdkruste weiter aus. Der frühere Kontinent hat sich in zwei kleinere, sanft voneinander wegdriftende Blöcke geteilt.",
+     "visual_query": [
+      "continental rift valley aerial",
+      "red sea aerial view"
+     ],
+     "on_screen": "Ozeanisches Jungstadium",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Entlang der Dehnungsfuge steigt basaltisches Magma aus dem Erdinneren empor. Es entsteht neue ozeanische Kruste und ein junger Meeresboden beginnt zu wachsen.",
+     "visual_query": [
+      "basalt magma flow underwater",
+      "oceanic spreading center"
+     ],
+     "on_screen": "Neues Magma",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Aus der tiefen Grabenzone formt sich ein mittelozeanischer Rücken. Der schmale, neuentstandene Meeresarm wird von sanften, passiven Rändern gesäumt.",
+     "visual_query": [
+      "mid ocean ridge underwater",
+      "passive continental margin map"
+     ],
+     "on_screen": "Mittelozeanischer Rücken",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Bereits vor der Bildung ozeanischer Kruste ist das Tal so weit abgesunken, dass es unter dem Meeresspiegel liegt und sich in einen ruhigen Meeresarm verwandelt.",
+     "visual_query": [
+      "flooded rift valley sea",
+      "narrow sea aerial"
+     ],
+     "on_screen": "Abgesunkene Grabenzone",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Ein bekanntes Beispiel für diesen friedlichen Prozess ist das Rote Meer, das sich schmal und langgestreckt zwischen der afrikanischen und der arabischen Platte ausbreitet.",
+     "visual_query": [
+      "Red Sea satellite photo",
+      "coastline Red Sea desert"
+     ],
+     "on_screen": "Das Rote Meer",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "In diesem ozeanischen Jungstadium dehnt sich die Erdkruste unaufhaltsam aus, während der junge Meeresboden im sanften Rhythmus der Geologie heranwächst. Die Baffin Bay, die Davis-Straße und die Labradorsee bilden zusammen ein Becken, dessen Öffnung in einer fortgeschrittenen Phase dieses Stadiums zum Erliegen gekommen ist.",
+     "visual_query": [
+      "red sea aerial view calm water",
+      "oceanic crust formation underwater basalt"
+     ],
+     "on_screen": "Ozeanisches Jungstadium",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Weil die entsprechende Spreizungszone bereits seit mehr als dreißig Millionen Jahren nicht mehr aktiv ist, wird Grönland heute zur Nordamerikanischen Platte gezählt. Auf dem Grund dieses stillen Wassers kühlt das aufgestiegene Magma langsam ab und bildet neue ozeanische Lithosphäre, die friedlich auseinanderdriftet.",
+     "visual_query": [
+      "red sea aerial view calm water",
+      "oceanic crust formation underwater basalt"
+     ],
+     "on_screen": "Ozeanisches Jungstadium",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Die großen Kontinentalblöcke gleiten dabei auf der extrem zäh fließenden Asthenosphäre dahin, getragen von den langsamen, unhörbaren Strömungen im tiefen Inneren der Erde, während das Wasser der schmalen Meere die sanften Ränder umspült.",
+     "visual_query": [
+      "red sea aerial view calm water",
+      "oceanic crust formation underwater basalt"
+     ],
+     "on_screen": "Ozeanisches Jungstadium",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    }
+   ]
+  },
+  {
+   "title": "Reifestadium",
+   "scenes": [
+    {
+     "narration": "In diesem weit fortgeschrittenen Stadium haben sich die Ozeanbecken weit geöffnet. Die passiven Kontinentalränder liegen nun in sicherer Entfernung von den mittelozeanischen Rücken.",
+     "visual_query": [
+      "wide ocean basin map",
+      "passive continental margin"
+     ],
+     "on_screen": "Reifestadium",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Entlang dieser ruhigen Ränder der Kontinente erstrecken sich ausgedehnte Schelfe. Auf diesen flachen Meeresböden lagern sich im Laufe der Zeit mächtige Sedimentfolgen ab.",
+     "visual_query": [
+      "continental shelf sediment layers",
+      "shallow ocean floor"
+     ],
+     "on_screen": "Schelfbereiche",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "In der Mitte des Ozeanbeckens zieht sich der mittelozeanische Rücken entlang seiner Längsachse hin. Dort setzt sich der ständige Wandel der Erde unaufhaltsam fort.",
+     "visual_query": [
+      "mid ocean ridge underwater",
+      "oceanic spreading center"
+     ],
+     "on_screen": "Mittelozeanischer Rücken",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Unter ganz besonderen Umständen kann an einem solchen Rücken so viel Magma gefördert werden, dass er sich sogar über den Meeresspiegel erhebt.",
+     "visual_query": [
+      "volcanic island rising from ocean",
+      "iceland landscape aerial view"
+     ],
+     "on_screen": "Vulkanische Inseln",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Das bekannteste Beispiel für diesen besonderen Fall ist die Insel Island, wo der Rücken an der Oberfläche sichtbar wird.",
+     "visual_query": [
+      "iceland fissure landscape",
+      "volcanic rift zone iceland"
+     ],
+     "on_screen": "Island",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "So spannen sich die weiten Ozeane zwischen den Kontinenten aus, getragen von der ewigen und langsamen Dynamik unseres Planeten.",
+     "visual_query": [
+      "vast ocean horizon aerial",
+      "blue planet earth oceans"
+     ],
+     "on_screen": "Weite Ozeane",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "In diesem reifen Stadium hat sich ein Ozeanbecken weit geöffnet, flankiert von passiven Kontinentalrändern. Entlang der Längsachse zieht sich ein mittelozeanischer Rücken hin, an dem kontinuierlich basaltische Kruste gebildet wird. Die feinen Schichten der Sedimente auf den flachen Schelfen erzählen von unermesslich langen Zeiträumen, in denen die Erde in einem langsamen, unaufhaltsamen Rhythmus ruht.",
+     "visual_query": [
+      "deep ocean basin passive continental margins aerial view",
+      "mid ocean ridge underwater topography gentle slope"
+     ],
+     "on_screen": "Ozeanisches Reifestadium",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "In diesem reifen Stadium hat sich das Ozeanbecken weit geöffnet und wird von passiven Kontinentalrändern flankiert. Entlang der Längsachse zieht sich ein mittelozeanischer Rücken hin, an dem kontinuierlich basaltische Kruste gebildet wird. Die feinen Schichten der Sedimente auf den flachen Schelfen erzählen von unermesslich langen Zeiträumen, in denen die Erde in einem langsamen, unaufhaltsamen Rhythmus ruht.",
+     "visual_query": [
+      "weit geöffnete Ozeanbecken",
+      "passive Kontinentalränder und Schelfe"
+     ],
+     "on_screen": "Ozeanisches Reifestadium",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    }
+   ]
+  },
+  {
+   "title": "Ozeanbeckeninversion",
+   "scenes": [
+    {
+     "narration": "Wenn sich an den Rändern eines Ozeanbeckens neue Subduktionszonen bilden, beginnt ein langsamer Prozess des Wandels. Die ozeanische Erdkruste taucht dabei tief in den darunterliegenden Erdmantel ab.",
+     "visual_query": [
+      "subduction zone diagram",
+      "oceanic trench underwater"
+     ],
+     "on_screen": "Einsetzen der Subduktion",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Da sich die Oberfläche der Erde nicht vergrößert, führt dieser stetige Verlust von Kruste dazu, dass sich das gesamte Ozeanbecken allmählich verengt und mit der Zeit immer schmaler wird.",
+     "visual_query": [
+      "falling sand hourglass",
+      "vast open ocean from above"
+     ],
+     "on_screen": "Verengung der Ozeane",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Die zuvor weit voneinander entfernten Kontinentalblöcke an den Rändern des Beckens bewegen sich nun in einem unaufhaltsamen Rhythmus wieder aufeinander zu. Dieser Einengungsvorgang wird als Ozeanbeckeninversion bezeichnet.",
+     "visual_query": [
+      "continental drift map",
+      "puzzle pieces coming together"
+     ],
+     "on_screen": "Ozeanbeckeninversion",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "In tiefer Ruhe gleiten die großen Landmassen aufeinander zu. Das Wasser des Meeres weicht leise zurück, während die Ränder der Platten sich sanft berühren und für kommende Jahrmillionen verändern.",
+     "visual_query": [
+      "calm ocean surface aerial",
+      "misty mountains landscape"
+     ],
+     "on_screen": "Die Annäherung der Kontinente",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "So schließt sich ein Ozean durch die Kraft der Subduktion. Es ist ein beständiger Kreislauf von Werden und Vergehen, der die ewige Dynamik unseres lebendigen Planeten leise weiterträgt.",
+     "visual_query": [
+      "sunset over calm sea",
+      "earth from space dark background"
+     ],
+     "on_screen": "Das Schließen der Ozeane",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "In diesem langsamen und stetigen Wandel zeigt sich die tiefe Ordnung des Wilson-Zyklus, der die Öffnung und Schließung von Ozeanbecken über unvorstellbare Zeiträume hinweg beschreibt. Während sich die Ränder annähern, lagern sich auf den passiven Kontinentalrändern im Laufe der Jahrmillionen mächtige Sedimentfolgen ab. Die Natur formt in unendlicher Geduld neue Strukturen aus Stein und Wasser, während die Rhythmen der Erde leise ineinandergreifen.",
+     "visual_query": [
+      "ocean basin inversion process",
+      "sediment layers on continental margins"
+     ],
+     "on_screen": "Ozeanbeckeninversion",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "In diesem fortgeschrittenen Stadium wandelt sich die Natur des Beckens tiefgreifend. Die Rate der Subduktion übertrifft allmählich die Spreizung am mittelozeanischen Rücken, wodurch die verbleibende ozeanische Kruste unaufhaltsam schrumpft und der endgültigen Schließung entgegengeht.",
+     "visual_query": [
+      "subduction zone ocean floor closing animation",
+      "tectonic plates converging slowly geological map"
+     ],
+     "on_screen": "Ozeanbeckeninversion",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    }
+   ]
+  },
+  {
+   "title": "Endstadium",
+   "scenes": [
+    {
+     "narration": "Die fortgesetzte Subduktion führt zu einer fortschreitenden Schließung des Ozeanbeckens. Schließlich kommen die Kontinentalblöcke, die das Becken begrenzen, miteinander in Kontakt.",
+     "visual_query": [
+      "converging tectonic plates diagram",
+      "ocean basin closure animation"
+     ],
+     "on_screen": "Aufeinandertreffen von Kontinentalblöcken",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Dieser Zusammenstoß führt zu einer Gebirgsbildung vom Kollisionstyp. Dabei entstehen alpine Faltengebirge, während die Schelfsedimente gefaltet werden.",
+     "visual_query": [
+      "mountain folding geology illustration",
+      "alpine mountain building process"
+     ],
+     "on_screen": "Beginnende Faltungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Deckenüberschiebungen dominieren diesen Prozess, bei dem Gesteine übereinander geschoben werden und sich die Erde langsam wandelt.",
+     "visual_query": [
+      "rock strata thrust fault",
+      "tectonic nappe structure"
+     ],
+     "on_screen": "Deckenüberschiebungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Das östliche Mittelmeer und das Schwarze Meer zeigen heute Relikte solcher Prozesse, die aus der Schließung einstiger Ozeane hervorgegangen sind.",
+     "visual_query": [
+      "mediterranean sea tectonic map",
+      "black sea satellite view"
+     ],
+     "on_screen": "Reliktbecken",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "In diesem fortgeschrittenen Stadium führt die anhaltende Überschiebungstektonik zu einer enormen Verdickung der beteiligten Erdkruste. Der verdickte Krustenbereich wird durch langsame Massenausgleichsbewegungen ein Stück weit nach oben gehoben, wodurch ein mächtiges, hohes Gebirge entsteht.",
+     "visual_query": [
+      "mountain range aerial view slow pan",
+      "rock layers geological folding calm footage"
+     ],
+     "on_screen": "Kollisionsstadium und Gebirgsbildung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Die beiden Kontinentalblöcke, die zuvor durch weite Ozeanbecken voneinander getrennt waren, schmelzen in diesem Prozess zu einem einzigen, größeren Kontinentalblock zusammen. Eines der bekanntesten Beispiele für diese gewaltige Kontinent-Kontinent-Kollision ist die Entstehung des Himalaya, bei der sich die Indische und die Eurasische Platte in einem langsamen, unaufhaltsamen Prozess aufeinander zubewegt haben.",
+     "visual_query": [
+      "himalayas snow peaks peaceful clouds timelapse",
+      "continental drift earth from space smooth rotation"
+     ],
+     "on_screen": "Verschmelzung der Kontinentalblöcke",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Nachdem das Ozeanbecken vollends geschlossen und die Gebirgsbildung an ihrem Höhepunkt angelangt ist, wandelt sich die Natur der Region erneut. Der neu formierte, größere Kontinent tritt in eine lange Phase der tektonischen Ruhe ein, in der sanft und stetig die Kräfte der Verwitterung das einst so mächtige, aufgetürmte Gebirge wieder abtragen.",
+     "visual_query": [
+      "ancient eroded mountains gentle light",
+      "peaceful river valley landscape aerial"
+     ],
+     "on_screen": "Tektonische Ruhephase und Abtragung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    }
+   ]
+  },
+  {
+   "title": "Kollisionsstadium",
+   "scenes": [
+    {
+     "narration": "Das Ozeanbecken ist nun vollständig geschlossen. Die ehemals getrennten Kontinentalblöcke berühren sich und leiten damit den Höhepunkt der alpidischen Gebirgsbildung ein.",
+     "visual_query": [
+      "himalaya mountains aerial view",
+      "mountain peak snow"
+     ],
+     "on_screen": "Kollisionsstadium",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Durch den gewaltigen Druck aufeinander treffender Massen entsteht eine intensive Überschiebungstektonik. Die beteiligten Gesteinsschichten falten sich und schieben sich übereinander.",
+     "visual_query": [
+      "rock layers folded geology",
+      "mountain tectonic fault"
+     ],
+     "on_screen": "Faltengebirge und Überschiebungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Diese anhaltende Kraft führt zu einer enormen Verdickung der Erdkruste. Durch den natürlichen Massenausgleich hebt sich der verdickte Bereich weit empor.",
+     "visual_query": [
+      "crustal thickening diagram",
+      "mountain range high altitude"
+     ],
+     "on_screen": "Krustenverdickung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Auf diese Weise entstehen die mächtigen Hochgebirge unseres Planeten, wie das Beispiel des Himalayas zeigt, wo die indische und eurasische Platte aufeinanderprallen.",
+     "visual_query": [
+      "himalaya mountain range peaks",
+      "snow covered peaks"
+     ],
+     "on_screen": "Entstehung von Hochgebirgen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Die einst getrennten Kontinente sind nun zu einer großen Landmasse vereint. Ein langer Zyklus der Bewegung findet hier seinen vorläufigen, gewaltigen Höhepunkt.",
+     "visual_query": [
+      "supercontinent formation globe",
+      "earth from space view"
+     ],
+     "on_screen": "Vereinte Kontinente",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "In diesem Stadium der Erdbewegung wird die einstige Trennung zwischen den Regionen vollständig aufgehoben. Die langsame Annäherung und der anschließende Zusammenstoß der massiven Erdkrusten prägen das Bild unseres Planeten auf eine ganz besondere Weise.",
+     "visual_query": [
+      "satellitenansicht von hochgebirgen",
+      "gebirgszüge von oben"
+     ],
+     "on_screen": "Kollisionsstadium",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Während die Kontinente ineinandergreifen, beginnt eine lange und stetige Phase der Beruhigung, in der die Natur ihre gewaltigen Kräfte allmählich wieder zurückfährt. Die aufgetürmten Gesteinsmassen und die neu entstandenen Erhebungen stehen nun im Fokus eines neuen erdgeschichtlichen Kapitels, das von langsamen Veränderungsprozessen bestimmt wird.",
+     "visual_query": [
+      "satellitenansicht von hochgebirgen",
+      "gebirgszüge von oben"
+     ],
+     "on_screen": "Kollisionsstadium",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Die Wind- und Wasserelemente übernehmen die Arbeit und beginnen damit, das mächtige Gebirge Schritt für Schritt abzutragen. Dieser Ausgleich der Erdoberfläche schließt den gewaltigen Kreislauf, bis die ewige Bewegung der tektonischen Platten an anderer Stelle von Neuem beginnt.",
+     "visual_query": [
+      "satellitenansicht von hochgebirgen",
+      "gebirgszüge von oben"
+     ],
+     "on_screen": "Kollisionsstadium",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    }
+   ]
+  },
+  {
+   "title": "Plattenkinematik",
+   "scenes": [
+    {
+     "narration": "Wenn man rein geometrische Modelle der Erdkrustenbewegungen betrachtet und die zugrundeliegenden Kräfte vorerst außer Acht lässt, spricht man in den Geowissenschaften statt von Plattentektonik von Plattenkinematik.",
+     "visual_query": [
+      "geometric earth crust motion model",
+      "tectonic plates kinematic map"
+     ],
+     "on_screen": "Plattenkinematik",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Diese rein kinematischen Modelle zeigen derzeit erstaunlich geringe Diskrepanzen und bilden daher verlässliche Bezugssysteme für weltweite Koordinatenänderungen.",
+     "visual_query": [
+      "global coordinate system earth",
+      "satellite geodesy station"
+     ],
+     "on_screen": "Geometrische Modelle",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Moderne geodätische Erdmodelle und die Satellitengeodäsie veranschaulichen an fast allen Kontinentalrändern jährliche Bewegungsraten.",
+     "visual_query": [
+      "satellite orbiting earth space",
+      "geodetic measurement equipment"
+     ],
+     "on_screen": "Bewegungsraten der Kontinente",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Diese messbaren Verschiebungen reichen von einem bis etwa zehn Zentimeter pro Jahr und erfassen auch innerkontinentale Bruchlinien, wie sie im Mittelmeerraum oder in Ostafrika zu finden sind.",
+     "visual_query": [
+      "east african rift valley aerial",
+      "mediterranean tectonic fault"
+     ],
+     "on_screen": "Zentimeter im Jahr",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Der bekannteste internationale Referenzrahmen für diese fortlaufenden Bewegungen ist das ITRF, das in regelmäßigen Abständen den aktuellen Kontinentalverschiebungen angepasst wird.",
+     "visual_query": [
+      "itrf reference frame global",
+      "earth tectonic monitoring network"
+     ],
+     "on_screen": "Internationaler Referenzrahmen ITRF",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Sanft und stetig gleiten diese starren Schollen über eine tiefer liegende Schicht hinweg, die als Asthenosphäre bekannt ist. Diese rund einhundert Kilometer mächtige Zone im oberen Erdmantel besitzt eine deutlich geringere Festigkeit und bildet jenen sanften Film, auf dem sich die Kontinentalplatten bewegen. Während diese rein geometrischen Wege präzise vermessen werden können, bleibt das Zusammenspiel der inneren Kräfte ein faszinierendes Forschungsfeld der Erde.",
+     "visual_query": [
+      "ASTHENOSPHERE EARTH MANTLE LAYER",
+      "TECTONIC PLATES SLIDING SLOWLY"
+     ],
+     "on_screen": "Die Asthenosphäre als Gleitlager",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In diesen geometrischen Modellen ruht die Betrachtung auf der fragmentierten Struktur der Lithosphäre. Sie teilt sich in sieben große Platten auf, zu denen unter anderem die Nordamerikanische, die Eurasische und die Pazifische Platte gehören.",
+     "visual_query": [
+      "earth lithosphere plates map animation",
+      "tectonic plates global view quiet"
+     ],
+     "on_screen": "Plattenkinematik",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Neben diesen gewaltigen Schollen existieren zahlreiche kleinere Platten und Mikroplatten, deren genaue Abgrenzung in den Geowissenschaften teilweise noch erforscht wird. Ganz ohne Blick auf die treibenden Kräfte zeichnen diese kinematischen Bahnen ein ruhiges, klares Bild der ständigen, unhörbaren Veränderungen auf unserer Erde.",
+     "visual_query": [
+      "earth lithosphere plates map animation",
+      "tectonic plates global view quiet"
+     ],
+     "on_screen": "Plattenkinematik",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Frühere Platten",
+   "scenes": [
+    {
+     "narration": "In der langen Geschichte der Erde haben sich die Kontinente immer wieder neu formiert. Frühere Platten erlauben es uns, den Spuren vergangener Erdzeitalter zu folgen.",
+     "visual_query": [
+      "ancient earth reconstruction map",
+      "pohotography of continental drift animation"
+     ],
+     "on_screen": "Frühere Platten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Vor etwa dreihundertundzwanzig Millionen Jahren umfasste die Landmasse der Erde im Wesentlichen zwei große Kontinente. Sie trugen die Namen Gondwana und Laurasia.",
+     "visual_query": [
+      "gondwana laurasia map earth history",
+      "paleozoic world map"
+     ],
+     "on_screen": "Gondwana und Laurasia",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Diese beiden gewaltigen Landmassen wuchsen vor rund zweihundertfünfzig Millionen Jahren zum Riesenkontinent Pangaea zusammen. Umgeben war er von dem Riesenozean Panthalassa.",
+     "visual_query": [
+      "pangaea supercontinent map",
+      "panthalassa ocean earth"
+     ],
+     "on_screen": "Der Riesenkontinent Pangaea",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Wie eine riesige Bucht erstreckte sich damals die Tethys von Osten in diesen Superkontinent hinein und prägte das Bild der Erde in jener fernen Epoche.",
+     "visual_query": [
+      "tethys ocean paleogeography map",
+      "ancient sea earth history"
+     ],
+     "on_screen": "Die Tethys-Bucht",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Vor ungefähr einhundertfünfunddreißig Millionen Jahren begann die mächtige Kontinentalmasse schließlich wieder auseinanderzubrechen. Die Tethys öffnete sich dabei weiter nach Westen.",
+     "visual_query": [
+      "breaking up of pangaea map",
+      "mesozoic continental drift"
+     ],
+     "on_screen": "Austeilen der Kontinente",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Durch diesen Prozess wurde ein Südkontinent abgetrennt, der erneut als Gondwana bezeichnet wird. Der Nordkontinent zerfiel durch die Öffnung des Nord-Atlantiks.",
+     "visual_query": [
+      "opening of north atlantic ocean map",
+      "southern continent gondwana separation"
+     ],
+     "on_screen": "Südkontinent Gondwana",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Bis vor etwa einhundert Millionen Jahren setzte sich dieser Zerfall fort. Der große Südkontinent spaltete sich in Südamerika, Afrika, Indien, Antarktika und Australien auf.",
+     "visual_query": [
+      "fragmentation of southern continents map",
+      "plate tectonics history continents"
+     ],
+     "on_screen": "Aufspaltung der Landmassen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Die Tethys trennte dabei nach wie vor die Nordkontinente von den Südkontinenten, während die ewige Dynamik der Erde im Verborgenen unermüdlich weiterarbeitete.",
+     "visual_query": [
+      "earth core mantle convection representation",
+      "geological dynamic earth abstract"
+     ],
+     "on_screen": "Ewige Dynamik",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In diesen langen Zyklen öffnen und schließen sich Ozeanbecken immer wieder aufs Neue. Während die Kontinente wandern, arbeiten im Verborgenen Kräfte, die den Rhythmus der Erde bestimmen und die Gesichter der Zeitalter wandeln.",
+     "visual_query": [
+      "earth continents slowly drifting relaxation calm",
+      "ocean waves gentle abstract geological movement"
+     ],
+     "on_screen": "Die Öffnung und Schließung der Ozeane",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    }
+   ]
+  },
+  {
+   "title": "Tethys und Pangaea",
+   "scenes": [
+    {
+     "narration": "Vor rund 250 Millionen Jahren waren die großen Landmassen der Erde zu einem einzigen Riesenkontinent zusammengewachsen, der die Bezeichnung Pangaea trug.",
+     "visual_query": [
+      "supercontinent Pangaea globe map",
+      "ancient earth landmass reconstruction"
+     ],
+     "on_screen": "Pangaea vor 250 Millionen Jahren",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Dieser gewaltige Superkontinent war von einem ebenso gigantischen Ozean umgeben, der den Namen Panthalassa erhielt.",
+     "visual_query": [
+      "Panthalassa ocean globe",
+      "ancient superocean earth illustration"
+     ],
+     "on_screen": "Der Riesenozean Panthalassa",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Wie eine riesige Bucht erstreckte sich damals die Tethys von Osten aus in diesen einzigen großen Kontinentalblock hinein.",
+     "visual_query": [
+      "Tethys ocean paleogeography map",
+      "ancient Tethys seaway reconstruction"
+     ],
+     "on_screen": "Die Tethys-Bucht",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Die Erde befand sich zu dieser Zeit in einem Zustand, in dem alle bekannten Landmassen in einer einzigen gewaltigen Formation vereint waren.",
+     "visual_query": [
+      "Pangaea continent arrangement",
+      "permian earth globe"
+     ],
+     "on_screen": "Vereinte Landmassen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Doch diese Ruhe und Einheit war nur von Dauer, bis die ewige Dynamik des Erdmantels neue Bewegungen einleitete.",
+     "visual_query": [
+      "mantle convection currents earth",
+      "plate tectonics movement simulation"
+     ],
+     "on_screen": "Anhaltende Erd-Dynamik",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Die Kräfte im Inneren der Erde sollten den großen Superkontinent in der Folgezeit wieder zerbrechen und die Kontinente auf ihren heutigen Weg schicken.",
+     "visual_query": [
+      "continental drift breaking apart animation",
+      "plate tectonics shifting continents"
+     ],
+     "on_screen": "Zerbrechen des Superkontinents",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In jener fernen Epoche waren die großen Landmassen der Erde im Wesentlichen in zwei Kontinente unterteilt, die als Gondwana und Laurasia bezeichnet wurden. Diese urzeitlichen Welten bildeten die Bausteine für den späteren Superkontinent, bevor die unaufhörlichen Strömungen im Erdinneren das Antlitz unseres Planeten erneut veränderten.",
+     "visual_query": [
+      "ancient continents Gondwana Laurasia earth map illustration",
+      "slow motion geological movement earth mantle abstract"
+     ],
+     "on_screen": "Die Teilung in Gondwana und Laurasia",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Die Kräfte, die diese gewaltigen Massen lenken, entspringen dem zäh fließenden Gestein der Asthenosphäre, auf der die starren Platten langsam und stetig gleiten. So wie ein langsames Fließband transportieren die internen Mechanismen der Erde die Kontinentalblöcke auf ihren langen Wegen durch die Zeit.",
+     "visual_query": [
+      "ancient continents Gondwana Laurasia earth map illustration",
+      "slow motion geological movement earth mantle abstract"
+     ],
+     "on_screen": "Die Teilung in Gondwana und Laurasia",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Magmatischer Austausch",
+   "scenes": [
+    {
+     "narration": "Bereits im Jahr neunzehnhundertsechs verwarf Otto Ampferer im Zuge seiner Unterströmungstheorie das traditionelle Konzept des Fixismus.",
+     "visual_query": [
+      "historical geological map",
+      "early earth science book"
+     ],
+     "on_screen": "Otto Ampferers frühe Ideen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Er erkannte, dass die obere Erdkruste lediglich eine dünne Schicht darstellt, die durch tiefe Magmenströme eingeengt und überschoben wird.",
+     "visual_query": [
+      "underground magma flow diagram",
+      "earth crust layers"
+     ],
+     "on_screen": "Magmenströme in der Tiefe",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In diesen Tiefen herrscht eine hohe Plastizität, wodurch seitliche Verschiebungen mit großer Leichtigkeit eingeleitet werden können.",
+     "visual_query": [
+      "plastic rock deformation",
+      "geological layers under pressure"
+     ],
+     "on_screen": "Plastizität der Tiefe",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Parallel zu Alfred Wegeners Arbeiten erweiterte Ampferer seine Überlegungen und setzte sie mit der Kontinentalverschiebung in Bezug.",
+     "visual_query": [
+      "alfred wegener historical portrait",
+      "vintage continental drift map"
+     ],
+     "on_screen": "Kontinentalverschiebung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Dabei argumentierte er, dass die Verschiebung der Kontinente vor allem durch einen magmatischen Massenaustausch erklärbar ist.",
+     "visual_query": [
+      "magmatic exchange diagram",
+      "earth mantle convection"
+     ],
+     "on_screen": "Magmatischer Massenaustausch",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Dieser Austausch äußert sich nach seinen Worten durch Einsaugung in Form von Subduktion und durch Aufquellung als Ozeanbodenspreizung.",
+     "visual_query": [
+      "ocean floor spreading diagram",
+      "subduction zone schema"
+     ],
+     "on_screen": "Einsaugung und Aufquellung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Schon damals kam Ampferer zu dem Schluss, dass diese dynamischen Vorgänge das Bewegungsbild der Erde bestimmen.",
+     "visual_query": [
+      "geological cross section earth",
+      "tectonic plates movement"
+     ],
+     "on_screen": "Die ewige Dynamik",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In der heutigen Wissenschaft wird die Plattentektonik als das grundlegende System verstanden, das endogene Dynamiken von der Mantelkonvektion bis hin zu den oberflächlichen Folgeprozessen beschreibt. Dabei ruht die fragmentierte äußere Erdhülle auf dem oberen Erdmantel und wandert als Lithosphäre umher.",
+     "visual_query": [
+      "Erdmantel Konvektion Animation",
+      "Lithosphärenplatten Grafik"
+     ],
+     "on_screen": "Die Dynamik der Lithosphäre",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Die äußere Schicht gliedert sich in sieben große Platten, wie die Eurasische, die Afrikanische und die Pazifische Platte, sowie in zahlreiche kleinere Einheiten. Diese tektonischen Platten gleiten auf einer zäh fließenden Schicht, die den Raum zwischen starrer Lithosphäre und der Asthenosphäre bildet.",
+     "visual_query": [
+      "Tektonische Platten Erde Karte",
+      "Asthenosphäre und Lithosphäre Grenzbereich"
+     ],
+     "on_screen": "Die Großplatten der Erde",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In tiefer Ruhe ruhen die starren Platten auf dieser geschmolzenen Unterlage, während in unendlicher Langsamkeit die großen Kreisläufe der Erde fortbestehen. Die Kräfte des inneren Mantels formen still und stetig das Antlitz unserer Welt, getragen von einer sanften Dynamik, die tief im Erdinneren ihren Ursprung hat.",
+     "visual_query": [
+      "earth mantle layers slow animation",
+      "asthenesphere flow calm colors"
+     ],
+     "on_screen": "Magmatischer Austausch im Erdmantel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Die Rolle des Wassers",
+   "scenes": [
+    {
+     "narration": "Im Grenzbereich zwischen der starren Lithosphäre und der zäh fließenden Asthenosphäre entscheidet sich die mechanische Entkopplung der Erdschichten. In diesem Tiefenbereich spielen flüchtige Stoffe eine ganz wesentliche Rolle.",
+     "visual_query": [
+      "earth layers diagram",
+      "asthenosphere lithosphere boundary"
+     ],
+     "on_screen": "Die Schichten der Erde",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Wissenschaftliche Untersuchungen des Ozeanbodens zeigen, dass in diesen Tiefen eine geringviskose Schicht existiert. Diese Zone ermöglicht erst das reibungslose Gleiten der großen tektonischen Platten auf dem Erdmantel.",
+     "visual_query": [
+      "ocean floor seismic survey",
+      "tectonic plate movement"
+     ],
+     "on_screen": "Geringviskose Schicht im Mantel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Als Haupteurrsache für diese herabgesetzte Viskosität gilt das Vorkommen flüchtiger Stoffe, vor allem von Wasser, im oberen Erdmantel. Auch eine teilweise Aufschmelzung des Gesteins wird in diesem Bereich angenommen.",
+     "visual_query": [
+      "underwater hydrothermal vent",
+      "magma mantle rock"
+     ],
+     "on_screen": "Wasser im Erdmantel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "So sorgt das Wasser im Verborgenen dafür, dass die starre äußere Hülle der Erde beweglich bleibt. Es ist ein leiser, stetiger Prozess, der die ewige Dynamik unseres Planeten unermüdlich antreibt.",
+     "visual_query": [
+      "sunset over ocean",
+      "gentle waves water"
+     ],
+     "on_screen": "Die ewige Dynamik",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In diesem tiefen Bereich zwischen der starren Lithosphäre und der Asthenosphäre bewegen sich die Gesteine in einem ewigen Kreislauf. Früher galt die Reibung des konvektiven Mantels als wichtigste Triebkraft dieser Erdbewegungen. Heute betrachten Forscher jedoch andere Kräfte als die entscheidenden Auslöser der tektonischen Dynamik.",
+     "visual_query": [
+      "earth mantle cross section depth",
+      "oceanic ridge spreading tectonic plates"
+     ],
+     "on_screen": "Kräfte im Erdmantel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Dazu gehört der sogenannte Rückendruck, der von der jungen, warmen und auf dem Mantel aufschwimmenden Kruste der mittelozeanischen Rücken ausgeht. Diese hoch aufragenden Bereiche erzeugen einen horizontalen Druck, der die angrenzenden Platten von den Spreizungszonen fortbewegt. Zugleich wirkt der Plattenzug als treibende Kraft.",
+     "visual_query": [
+      "earth mantle cross section depth",
+      "oceanic ridge spreading tectonic plates"
+     ],
+     "on_screen": "Kräfte im Erdmantel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Wenn alte und kalte Lithosphäre an Subduktionszonen in den Erdmantel eintaucht, zieht sie den verbleibenden Teil der Platte unaufhaltsam mit sich in die Tiefe. Es ist ein ausgewogenes Zusammenspiel mechanischer Kräfte, das den stillen Rhythmus unseres Planeten bestimmt.",
+     "visual_query": [
+      "earth mantle cross section depth",
+      "oceanic ridge spreading tectonic plates"
+     ],
+     "on_screen": "Kräfte im Erdmantel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Die ewige Dynamik",
+   "scenes": [
+    {
+     "narration": "Die äußere Hülle unseres Planeten befindet sich in einem Zustand ständiger, langsamer Bewegung. Die Erde ist ein lebendiger Körper, dessen Antlitz sich über unvorstellbare Zeiträume hinweg leise verändert.",
+     "visual_query": [
+      "planet earth from space",
+      "blue marble globe"
+     ],
+     "on_screen": "Die Erde im Wandel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Getragen von tiefen Strömungen wandern die Kontinentalplatten in einem ewigen Rhythmus dahin. Sie driften auseinander, stoßen zusammen und formen immer wieder neue Welten.",
+     "visual_query": [
+      "tectonic plates diagram",
+      "continental drift map"
+     ],
+     "on_screen": "Ewige Dynamik",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Nichts ruht für immer. Ozeane öffnen sich und schließen sich wieder, während majestätische Gebirge aus der Tiefe emporwachsen und langsam von Wind und Wetter getragen werden.",
+     "visual_query": [
+      "mountain range aerial view",
+      "ocean waves coastline"
+     ],
+     "on_screen": "Werden und Vergehen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Diese leise und unaufhaltsame Kraft verbindet die Vergangenheit unseres Planeten mit seiner fernen Zukunft. Ein stummer Tanz der Steine, der niemals endet.",
+     "visual_query": [
+      "sunset over horizon",
+      "calm ocean surface"
+     ],
+     "on_screen": "Der ewige Tanz",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Tief unter der harten Erdkruste ruht die Asthenosphäre, eine zäh fließende Schicht, auf der die gewaltigen Platten gleiten. Einst war diese langsame Verschiebung der Kontinente umstritten, bis geophysikalische Messungen der Ozeanböden im zwanzigsten Jahrhundert die Wende brachten.",
+     "visual_query": [
+      "underwater mid ocean ridge graphic",
+      "tectonic plates movement animation"
+     ],
+     "on_screen": "Die ewige Dynamik",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Man entdeckte, dass an den mittelozeanischen Rücken neues Material aus der Tiefe aufsteigt und den Meeresboden unaufhörlich auseinanderdrückt. Zugleich taucht an anderen Stellen ozeanische Kruste wieder tief in den Erdmantel ab, sodass sich der Kreis schließt.",
+     "visual_query": [
+      "underwater mid ocean ridge graphic",
+      "tectonic plates movement animation"
+     ],
+     "on_screen": "Die ewige Dynamik",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Es ist ein Rhythmus, der in gigantischen Zyklen von Hunderten Millionen Jahren Ozeane öffnet und wieder schließt.",
+     "visual_query": [
+      "underwater mid ocean ridge graphic",
+      "tectonic plates movement animation"
+     ],
+     "on_screen": "Die ewige Dynamik",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Sanft und unaufhaltsam schieben sich die gigantischen Platten über den Planeten. An den Rändern dieses schier endlosen Kreislaufs entstehen majestätische Faltengebirge, wenn Kontinente aufeinandertreffen und sich in die Höhe wölben. Es ist eine leise und beständige Veränderung, die den Rhythmus der Erde bestimmt und uns zeigt, dass nichts auf dieser Welt für immer unbewegt bleibt.",
+     "visual_query": [
+      "slow motion aerial view of mountain ranges and tectonic plate boundaries",
+      "gentle clouds passing over peaceful ancient geological landscapes"
+     ],
+     "on_screen": "Die ewige Dynamik",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  },
+  {
+   "title": "Ausklang",
+   "scenes": [
+    {
+     "narration": "In der unendlichen Weite der Erdgeschichte wandern die Platten unaufhörlich. Es ist eine stille und stetige Veränderung, die im Rhythmus der Jahrmillionen geschieht.",
+     "visual_query": [
+      "slow moving tectonic plates earth",
+      "silent ancient landscape earth"
+     ],
+     "on_screen": "Die ewige Dynamik",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Ozeane öffnen sich und schließen sich wieder in einem großen Kreislauf. Neue Kruste entsteht aus der Tiefe, während alte an anderer Stelle sanft im Erdmantel verschwindet.",
+     "visual_query": [
+      "ocean floor spreading diagram",
+      "subduction zone underwater"
+     ],
+     "on_screen": "Werden und Vergehen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "Kontinente brechen auf, driften über die Meere und stoßen schließlich wieder zusammen, um mächtige Gebirge in den Himmel zu wölben, die im Laufe der Zeit behutsam abgetragen werden.",
+     "visual_query": [
+      "mountain range erosion clouds",
+      "continental drift map animation"
+     ],
+     "on_screen": "Der Rhythmus der Jahrmillionen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kontinentaldrift"
+    },
+    {
+     "narration": "Nichts auf unserem Planeten steht still. Die Lithosphäre gleitet auf der zäh fließenden Asthenosphäre dahin und formt das Gesicht der Erde in einem ewigen, friedlichen Wandel.",
+     "visual_query": [
+      "earth asthenosphere layers",
+      "peaceful planet earth space"
+     ],
+     "on_screen": "Die lebendige Erde",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "In diesem endlosen Kreislauf aus Öffnung und Schließung von Ozeanbecken formt sich das Gesicht unseres Planeten im Rhythmus von Jahrmillionen immer wieder neu. Die Kontinente wandern als feste Schollen über den Erdmantel, getragen von einer sanften und unaufhaltsamen Dynamik, die seit Urzeiten das Bild der Erde bestimmt und auch in fernster Zukunft weiterwirken wird.",
+     "visual_query": [
+      "satellite view of earth continents clouds",
+      "slow motion ocean waves serene"
+     ],
+     "on_screen": "Die unaufhörliche Veränderung der Erde",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Wilson-Zyklus"
+    },
+    {
+     "narration": "In diesem langsamen Rhythmus der Jahrmillionen öffnen und schließen sich Ozeanbecken immer wieder aufs Neue, während sich die Kontinente in einem unendlichen Kreislauf verbinden und trennen.",
+     "visual_query": [
+      "slow motion tectonic plates movement earth history",
+      "peaceful continents drifting over millions of years"
+     ],
+     "on_screen": "Der ewige Wandel der Erde",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "Getragen von der zäh fließenden Asthenosphäre gleiten die tektonischen Platten dahin und formen das Gesicht der Erde, getrieben von ihren eigenen inneren Kräften wie dem Rückendruck und dem Plattenzug.",
+     "visual_query": [
+      "slow motion tectonic plates movement earth history",
+      "peaceful continents drifting over millions of years"
+     ],
+     "on_screen": "Der ewige Wandel der Erde",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    },
+    {
+     "narration": "So wandern die großen Schollen leise und unaufhaltsam über unseren Planeten, und dieser ewige Wandel bestimmt seit Urzeiten das Bild der Erde und wird auch in fernster Zukunft weiterwirken.",
+     "visual_query": [
+      "slow motion tectonic plates movement earth history",
+      "peaceful continents drifting over millions of years"
+     ],
+     "on_screen": "Der ewige Wandel der Erde",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Plattentektonik"
+    }
+   ]
+  }
+ ]
+}
