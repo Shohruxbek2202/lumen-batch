@@ -1,0 +1,3293 @@
+{
+ "topic": "Kometen: Besucher aus dem äußeren Sonnensystem",
+ "title": "Kometen: Wanderer aus dem äußeren Sonnensystem",
+ "summary": "Begleiten Sie uns auf eine ruhige Reise zu den Kometen, den geheimnisvollen Besuchern aus den kalten und fernen Regionen unseres Sonnensystems. Erfahren Sie mehr über ihren Aufbau, ihre Bahnen und ihren Ursprung in der Oortschen Wolke und dem Kuipergürtel.",
+ "thumb_text": "Besucher aus der Tiefe",
+ "tags": [
+  "Kometen",
+  "Sonnensystem",
+  "Astronomie",
+  "Oortsche Wolke",
+  "Kuipergürtel",
+  "Dokumentation",
+  "Weltall",
+  "Wissenschaft"
+ ],
+ "sections": [
+  {
+   "title": "Einleitung",
+   "scenes": [
+    {
+     "narration": "Kometen sind kleine Himmelskörper von meist einigen Kilometern Durchmesser. Sie ziehen still und fern durch die Weiten des Weltalls.",
+     "visual_query": [
+      "small celestial body space",
+      "distant comet in space"
+     ],
+     "on_screen": "Kleine Himmelskörper",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Wenn sie sich der Sonne nähern, verändert sich ihr Aussehen. Eine nebelige Hülle entsteht, die weite Teile des Raumes einnimmt.",
+     "visual_query": [
+      "comet approaching sun",
+      "nebulous comet coma"
+     ],
+     "on_screen": "Annäherung an die Sonne",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Diese diffuse Hülle wird als Koma bezeichnet. Sie umgibt den meist nur wenige Kilometer großen Kometenkern und wirkt wie ein sanfter Schleier.",
+     "visual_query": [
+      "comet coma close up",
+      "diffuse comet halo"
+     ],
+     "on_screen": "Die Koma",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Das auffälligste Kennzeichen ist jedoch der leuchtende Schweif. Er bildet sich ab einer bestimmten Entfernung zur Sonne und zieht sich als Lichtspur durch das All.",
+     "visual_query": [
+      "bright comet tail",
+      "comet light trail space"
+     ],
+     "on_screen": "Der leuchtende Schweif",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "In grosser Entfernung von der Sonne bestehen Kometen im Wesentlichen aus einem Kern. Dieser setzt sich aus zu Eis erstarrtem Wasser, Trockeneis, Methan und Ammoniak zusammen, vermischt mit kleinen Staub- und Mineralienteilchen. Wegen dieser Zusammensetzung werden Kometen häufig als schmutzige Schneebälle bezeichnet.",
+     "visual_query": [
+      "comet nucleus structure space art",
+      "dirty snowball comet concept"
+     ],
+     "on_screen": "Der Kometenkern",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Raumsonden-Missionen zeigten jedoch, dass die festen Bestandteile überwiegen, weshalb man eher von eisigen Schmutzballen spricht. Umgeben ist der Kern von einer dunklen Kruste, die nur wenig Licht reflektiert, wodurch Kometenkerne zu den schwärzesten Objekten des gesamten Sonnensystems zählen.",
+     "visual_query": [
+      "comet nucleus structure space art",
+      "dirty snowball comet concept"
+     ],
+     "on_screen": "Der Kometenkern",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Schon in der Frühzeit erregten Kometen großes Interesse, weil sie plötzlich auftauchen und sich völlig anders verhalten als andere Himmelskörper. Im Altertum und bis zum Mittelalter wurden sie häufig als Schicksalsboten oder Zeichen der Götter angesehen. Die meisten dieser kleinen Himmelskörper sind Überreste der Entstehung des Sonnensystems und bildeten sich in den äußeren, kalten Bereichen, wo Wasserstoff- und Kohlenstoff-Verbindungen zu Eis erstarrten.",
+     "visual_query": [
+      "historische darstellung komet",
+      "sternenhimmel nacht"
+     ],
+     "on_screen": "Die Geschichte der Kometen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Der Ursprung im kalten All",
+   "scenes": [
+    {
+     "narration": "Die meisten Kometen sind Überreste der Entstehung des Sonnensystems. Sie haben ihren Ursprung in den äußeren, kalten Bereichen, überwiegend jenseits der Neptunbahn.",
+     "visual_query": [
+      "outer solar system cold space",
+      "nebula ice dust particles"
+     ],
+     "on_screen": "Der Ursprung im kalten All",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "In diesen weit entfernten und dunklen Regionen des Raumes war es so kalt, dass die reichlichen Wasserstoff- und Kohlenstoff-Verbindungen zu Eis resublimierten.",
+     "visual_query": [
+      "deep space stars ice formation",
+      "cold cosmic dust particles"
+     ],
+     "on_screen": "Eis und Kohlenstoff",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Dort bildeten sich aus Eis, Staub und lockerem Gestein jene kleinen Himmelskörper, die wir heute als Kometen kennen und die tief schlafend ihre Bahnen ziehen.",
+     "visual_query": [
+      "comet nucleus concept art",
+      "frozen space rock dust"
+     ],
+     "on_screen": "Kometen im äußeren All",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "In diesen äußeren Regionen entstanden bei der Bildung des Sonnensystems Überbleibsel aus Gestein, Staub und Eis. Während sich in den inneren Bereichen schnell Planeten formten, verlief dieser Prozess in den dünneren, fernen Zonen viel langsamer. Die so entstandenen Planetesimale blieben in diesen kalten Weiten zurück.",
+     "visual_query": [
+      "cold outer solar system space background",
+      "distant icy celestial bodies drifting slowly"
+     ],
+     "on_screen": "Der Ursprung im kalten All",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Ein Teil von ihnen bildet den Kuipergürtel, eine ringförmige und relativ flache Region außerhalb der Neptunbahn. In dieser Zone, die sich nahe der Ekliptik erstreckt, finden sich zahlreiche Objekte, die zu den transneptunischen Objekten gehören.",
+     "visual_query": [
+      "cold outer solar system space background",
+      "distant icy celestial bodies drifting slowly"
+     ],
+     "on_screen": "Der Ursprung im kalten All",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Man vermutet, dass ein Großteil der Kometen mit mittleren Perioden aus diesem Kuipergürtel stammt. Gravitative Wechselwirkungen, insbesondere mit dem Planeten Neptun, verstreuten viele dieser Himmelskörper nach außen und drängen sie gelegentlich in das innere Sonnensystem. Dort zeigen sie sich dann als Kometen.",
+     "visual_query": [
+      "cold outer solar system space background",
+      "distant icy celestial bodies drifting slowly"
+     ],
+     "on_screen": "Der Ursprung im kalten All",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Weit jenseits des Kuipergürtels, in den alleräußersten Bereichen des Sonnensystems, liegt zudem die Oortsche Wolke. Diese kugelschalenförmige Ansammlung umschließt die übrigen Zonen des Sonnensystems in riesigem Abstand.",
+     "visual_query": [
+      "cold outer solar system space background",
+      "distant icy celestial bodies drifting slowly"
+     ],
+     "on_screen": "Der Ursprung im kalten All",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Durch den Einfluss der Gravitationsfelder benachbarter Sterne und galaktischer Gezeiten werden auch aus dieser weiten Wolke immer wieder Umlaufbahnen gestörte Objekte ins innere Sonnensystem gelenkt, wo sie als langperiodische Kometen erscheinen.",
+     "visual_query": [
+      "cold outer solar system space background",
+      "distant icy celestial bodies drifting slowly"
+     ],
+     "on_screen": "Der Ursprung im kalten All",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    }
+   ]
+  },
+  {
+   "title": "Der Aufbau eines Kometen",
+   "scenes": [
+    {
+     "narration": "In großer Entfernung von der Sonne, fernab aller Wärme, bestehen Kometen im Wesentlichen aus einem Kern. Dieser setzt sich aus zu Eis erstarrtem Wasser zusammen.",
+     "visual_query": [
+      "distant sun cold space",
+      "ice crystal formation macro"
+     ],
+     "on_screen": "Der Kometenkern",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Neben gefrorenem Wasser finden sich in diesem fernen Kern auch Trockeneis, Kohlenmonoxid-Eis sowie Methan und Ammoniak, die friedlich im ewigen Frost ruhen.",
+     "visual_query": [
+      "frozen methane dry ice",
+      "ammonia crystals science"
+     ],
+     "on_screen": "Eisarten im Kern",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Hinzu kommen Beimengungen aus meteoritenähnlichen kleinen Staub- und Mineralienteilchen wie Silikaten und Nickeleisen, die dem Kern seine Grundstruktur verleihen.",
+     "visual_query": [
+      "silicate dust particles space",
+      "meteorite iron mineral macro"
+     ],
+     "on_screen": "Staub und Mineralien",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Wegen dieser Mischung aus festen und gefrorenen Stoffen werden Kometen häufig und treffend als schmutzige Schneebälle bezeichnet.",
+     "visual_query": [
+      "dirty snow ball space",
+      "snow mixed with dark soil"
+     ],
+     "on_screen": "Schmutzige Schneebälle",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Beobachtungen von Raummissionen haben zudem gezeigt, dass in den Außenbereichen die festen Bestandteile gegenüber den flüchtigen Elementen sogar überwiegen können.",
+     "visual_query": [
+      "space mission comet nucleus",
+      "rocky dusty surface texture"
+     ],
+     "on_screen": "Feste Bestandteile",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Überraschenderweise ist dieser Kern von einer tiefschwarzen Kruste umgeben, die nur einen sehr geringen Teil des Sonnenlichts reflektiert.",
+     "visual_query": [
+      "dark charcoal surface texture",
+      "black rocky asteroid surface"
+     ],
+     "on_screen": "Die schwarze Kruste",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Obwohl Kometen später als spektakuläre Leuchterscheinungen am Nachthimmel zu bewundern sind, zählen ihre Kerne zu den schwärzesten Objekten des gesamten Sonnensystems.",
+     "visual_query": [
+      "dark comet nucleus space",
+      "darkest objects in space"
+     ],
+     "on_screen": "Schwärzeste Objekte",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "In der Frühzeit erregten diese wandernden Himmelskörper großes Interesse und wurden im Altertum oft als Zeichen der Götter angesehen. Erst im späten sechzehnten Jahrhundert konnte Tycho Brahe durch die Bestimmung einer großen Entfernung nachweisen, dass Kometen keine Ausdünstungen der Erdatmosphäre sind, womit die wissenschaftliche Kometenforschung begann. Später wies Edmond Halley nach, dass sich der nach ihm benannte Komet auf einer langgestreckten Ellipse in sechsundsiebzig Jahren um die Sonne bewegt.",
+     "visual_query": [
+      "historical star chart ancient astronomy",
+      "comet observation in night sky vintage illustration"
+     ],
+     "on_screen": "Historische Kometenbeobachtung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Koma und Schweif",
+   "scenes": [
+    {
+     "narration": "Wenn sich ein Komet auf seiner Bahn der Sonne nähert, beginnt eine sanfte Verwandlung im kalten All. Die Wärme der Sonne entfacht ein leises Ausgasen der flüchtigen Stoffe.",
+     "visual_query": [
+      "comet approaching sun space",
+      "astronomical art comet warming"
+     ],
+     "on_screen": "Annäherung an die Sonne",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Um den meist nur wenige Kilometer großen Kometenkern bildet sich nun eine diffuse, nebelige Hülle. Diese sogenannte Koma kann eine gewaltige Ausdehnung von mehreren Millionen Kilometern erreichen.",
+     "visual_query": [
+      "comet coma close up",
+      "nebula around comet nucleus"
+     ],
+     "on_screen": "Die Koma",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Zusammen bilden der feste Kern und die nebelige Koma den Kopf des Kometen. Sie schweben als sanfte, leuchtende Erscheinungen durch den finsteren Raum des Sonnensystems.",
+     "visual_query": [
+      "comet head coma nucleus",
+      "telescope view comet head"
+     ],
+     "on_screen": "Der Kometenkopf",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Ab einer Sonnenentfernung von weniger als zwei Astronomischen Einheiten geschieht das eigentliche Wunder. Es entsteht das auffälligste Kennzeichen, das die Menschen seit jeher bestaunen.",
+     "visual_query": [
+      "comet tail forming space",
+      "bright comet night sky"
+     ],
+     "on_screen": "Entstehung des Schweifs",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Der leuchtende Schweif erstreckt sich oft über viele Millionen Kilometer. Bei besonders großen und sonnennahen Objekten zieht er sich wie eine mächtige Lichtspur durch das Weltall.",
+     "visual_query": [
+      "long comet tail stars",
+      "astrophotography comet tail"
+     ],
+     "on_screen": "Die Lichtspur im All",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Mit Annäherung an die Sonne beginnen die eisigen Besucher stärker zu leuchten. Die Entwicklung von Helligkeit und Schweif lässt sich jedoch nie genau voraussagen. Wirklich eindrucksvolle Erscheinungen dieser Himmelskörper gibt es nur etwa zehn pro Jahrhundert.",
+     "visual_query": [
+      "comet shining brightly in dark space",
+      "astronomy telescope observing night sky"
+     ],
+     "on_screen": "Kometenbeobachtung im Fernrohr",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Die meisten neu entdeckten Kometen sowie solche von früheren Umläufen bleiben so schwach, dass sie nur im Fernrohr sichtbar sind.",
+     "visual_query": [
+      "comet shining brightly in dark space",
+      "astronomy telescope observing night sky"
+     ],
+     "on_screen": "Kometenbeobachtung im Fernrohr",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Auf ihrer Reise durch das All bestehen diese kleinen Körper in großer Entfernung von der Sonne nur aus ihrem Kern, der im Wesentlichen aus zu Eis erstarrtem Wasser, Trockeneis, Methan und Ammoniak zusammengesetzt ist. Hinzu kommen Beimengungen kleiner Staub- und Mineralienteilchen wie Silikate und Nickeleisen.",
+     "visual_query": [
+      "comet shining brightly in dark space",
+      "astronomy telescope observing night sky"
+     ],
+     "on_screen": "Kometenbeobachtung im Fernrohr",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Historische Deutungen",
+   "scenes": [
+    {
+     "narration": "Schon in der Frühzeit erregten Kometen großes Interesse, weil sie plötzlich am Nachthimmel auftauchen. Sie verhalten sich völlig anders als die ruhigen, beständigen Himmelskörper.",
+     "visual_query": [
+      "historical comet woodcut",
+      "ancient night sky drawing"
+     ],
+     "on_screen": "Kometen in früher Zeit",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Im Altertum und bis hinein ins Mittelalter wurden die leuchtenden Erscheinungen deshalb häufig als Schicksalsboten oder als direkte Zeichen der Götter angesehen.",
+     "visual_query": [
+      "medieval manuscript comet",
+      "ancient gods painting"
+     ],
+     "on_screen": "Schicksalsboten und Götterzeichen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "In der Antike versuchte man, diese ungewöhnlichen Himmelsphänomene zu deuten. So hielten Gelehrte wie Aristoteles und Ptolemäus Kometen für Ausdünstungen der Erdatmosphäre.",
+     "visual_query": [
+      "ancient greek philosopher statue",
+      "old astronomy manuscript"
+     ],
+     "on_screen": "Antike Deutungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Doch gab es in der Geschichte auch andere Stimmen. So lehrte Pythagoras nach einer Legende, dass Kometen Himmelskörper mit geschlossenen Kreisbahnen seien.",
+     "visual_query": [
+      "pythagoras portrait engraving",
+      "ancient star chart"
+     ],
+     "on_screen": "Regelmäßige Wiederkehr",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "In antiken Großreichen war man sogar enttäuscht, wenn vorhergesagte Kometen nicht wiederkehrten. Die Beobachtung des Sternenhimmels war tief mit dem Lauf des Lebens verbunden.",
+     "visual_query": [
+      "ancient roman astronomy",
+      "old telescope and globe"
+     ],
+     "on_screen": "Erwartung am Himmel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Erst langsam wandelte sich der Blick auf diese geheimnisvollen Besucher. Der Weg von göttlichen Zeichen hin zu eigenständigen Himmelskörpern brauchte viele Generationen.",
+     "visual_query": [
+      "renaissance star map",
+      "early astronomical instruments"
+     ],
+     "on_screen": "Der Weg zur Wissenschaft",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Ein bedeutender Wendepunkt in der Geschichte der Kometenforschung war das Jahr 1577. Damals gelang es dem Astronomen Tycho Brahe nachzuweisen, dass diese leuchtenden Himmelskörper keine Ausdünstungen der Erdatmosphäre sein können. Er stellte fest, dass sich ein Komet in enormer Entfernung bewegen musste.",
+     "visual_query": [
+      "historic astronomical instruments night sky",
+      "old star charts and celestial globes"
+     ],
+     "on_screen": "Wissenschaftliche Entdeckungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Doch selbst danach dauerte es noch viele Jahrzehnte, bis sich diese wissenschaftliche Erkenntnis gegen alte Zweifel durchsetzen konnte. Erst im späten siebzehnten Jahrhundert gelang Edmond Halley der Nachweis, dass bestimmte Schweifstern auf elliptischen Bahnen periodisch zur Sonne zurückkehren.",
+     "visual_query": [
+      "historic astronomical instruments night sky",
+      "old star charts and celestial globes"
+     ],
+     "on_screen": "Wissenschaftliche Entdeckungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Damit verwandelten sich die einst gefürchteten Götterboten allmählich in faszinierende, regelmäßige Besucher aus den fernsten Bereichen unseres Sonnensystems.",
+     "visual_query": [
+      "historic astronomical instruments night sky",
+      "old star charts and celestial globes"
+     ],
+     "on_screen": "Wissenschaftliche Entdeckungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Atmosphärische Irrtümer",
+   "scenes": [
+    {
+     "narration": "In der antiken Wissenschaft gab es lange Zeit ganz andere Erklärungen für die geheimnisvollen Erscheinungen am Nachthimmel.",
+     "visual_query": [
+      "ancient greek astronomy instruments",
+      "historical star chart manuscript"
+     ],
+     "on_screen": "Antike Astronomie",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "So beobachteten Gelehrte im Altertum Ereignisse am Himmel, bei denen Planeten nahe an Sternen vorüberzogen.",
+     "visual_query": [
+      "ancient telescope observation drawing",
+      "historical celestial map"
+     ],
+     "on_screen": "Beobachtungen der Antike",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Obwohl man damals erkannte, dass bei solchen engen Begegnungen am Firmament keineswegs immer Schweifsterne entstanden, dachte man anders über ihren Ursprung.",
+     "visual_query": [
+      "antique astronomical text",
+      "old celestial globe"
+     ],
+     "on_screen": "Frühe Deutungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Sowohl Aristoteles als auch Ptolemäus waren davon überzeugt, dass es sich bei Kometen keineswegs um ferne Himmelskörper handelte.",
+     "visual_query": [
+      "Aristotle bust sculpture",
+      "Ptolemy ancient astronomer drawing"
+     ],
+     "on_screen": "Aristoteles und Ptolemäus",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Stattdessen hielten sie Kometen für Ausdünstungen, die aus der Erdatmosphäre aufstiegen und dort oben entfacht wurden.",
+     "visual_query": [
+      "earths atmosphere illustration",
+      "historical meteorological diagram"
+     ],
+     "on_screen": "Atmosphärische Irrtümer",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Diese Annahme prägte das astronomische Weltbild über viele Jahrhunderte hinweg. Noch der berühmte Gelehrte Galilei widersetzte sich der neuen Sichtweise, als Kometen schließlich als eigenständige Himmelskörper erkannt wurden. Erst die genauen Messungen und Berechnungen von Tycho Brahe brachten im späten sechzehnten Jahrhundert einen grundlegenden Wandel.",
+     "visual_query": [
+      "historical astronomy instruments night sky peaceful documentary",
+      "ancient celestial map stars gentle atmosphere"
+     ],
+     "on_screen": "Die Überwindung des atmosphärischen Irrtums",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Als Tycho Brahe den Kometen von siebenzehnundsiebzig beobachtete, stellte er fest, dass dieser sich in enormer Entfernung befinden musste und keineswegs eine lokale Erscheinung der Erde war.",
+     "visual_query": [
+      "historical astronomy instruments night sky peaceful documentary",
+      "ancient celestial map stars gentle atmosphere"
+     ],
+     "on_screen": "Die Überwindung des atmosphärischen Irrtums",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Damit war der Grundstein für die wissenschaftliche Kometenforschung gelegt, auch wenn es noch viele Jahrzehnte dauern sollte, bis sich diese Erkenntnis im Bewusstsein der Menschen und Forscher vollständig durchsetzen konnte.",
+     "visual_query": [
+      "historical astronomy instruments night sky peaceful documentary",
+      "ancient celestial map stars gentle atmosphere"
+     ],
+     "on_screen": "Die Überwindung des atmosphärischen Irrtums",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "In der Frühzeit erregten Kometen großes Interesse, weil sie plötzlich auftauchen und sich völlig anders verhalten als andere Himmelskörper. Im Altertum und bis zum Mittelalter wurden sie deshalb häufig als Schicksalsboten oder Zeichen der Götter angesehen.",
+     "visual_query": [
+      "historical astronomy drawing comets",
+      "ancient night sky observation"
+     ],
+     "on_screen": "Kometen als Zeichen der Götter",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Frühe Berechnungen",
+   "scenes": [
+    {
+     "narration": "In der Antike erregten Kometen großes Interesse. Sie erschienen plötzlich und ganz unerwartet am Himmel und verhielten sich völlig anders als die bekannten Gestirne. Diese rätselhaften Wanderer faszinierten die Gelehrten der damaligen Zeit ganz besonders.",
+     "visual_query": [
+      "comet ancient sky observations",
+      "night sky ancient Greece"
+     ],
+     "on_screen": "Die Antike",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Der Philosoph Aristoteles beschrieb in seiner Schrift Meteorologica um 350 vor Christus eine merkwürdige Begegnung. Gemeinsam mit Ptolemäus vermutete er, dass Kometen bloße Ausdünstungen der Erdatmosphäre seien.",
+     "visual_query": [
+      "Aristoteles portrait ancient",
+      "Meteorologica manuscript scroll"
+     ],
+     "on_screen": "Aristoteles, ~350 v.Chr.",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Nach einer alten Überlieferung lehrte Pythagoras von Samos etwas ganz anderes. Er verband Kometen mit geschlossenen Kreisbahnen und glaubte, dass diese rätselhaften Wanderer in regelmäßigen Zeitintervallen wiederkehren würden.",
+     "visual_query": [
+      "Pythagoras of Samos portrait",
+      "circular orbit diagram ancient"
+     ],
+     "on_screen": "Pythagoras von Samos",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Nach dem Historiker Diodor von Sizilien konnten bereits die alten Babylonier und Chaldäer Kometen beobachten und sogar ihre Wiederkehr berechnen. Diese frühen Astronomen sammelten wertvolles astronomisches Wissen.",
+     "visual_query": [
+      "Babylonian astronomy star charts",
+      "ancient Chaldean observers"
+     ],
+     "on_screen": "Babylonier und Chaldäer",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "In den antiken Großreichen wurde man bitter enttäuscht, wenn die berechneten Kometen nicht zurückkehrten. Die schönen Prognosen erwiesen sich als falsch, und die Hoffnung auf regelmäßige Wiederkehr wurde schwer gedämpft.",
+     "visual_query": [
+      "ancient scholars disappointed prediction",
+      "Roman comet expectations"
+     ],
+     "on_screen": "Enttäuschte Erwartungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Die entscheidende wissenschaftliche Wende kam erst in der Renaissance. Der Gelehrte Regiomontanus erkannte 1472, dass Kometen eigenständige Himmelskörper waren und nicht bloß atmosphärische Erscheinungen.",
+     "visual_query": [
+      "Regiomontanus Renaissance astronomer",
+      "1472 comet observation"
+     ],
+     "on_screen": "Regiomontanus, 1472",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Er versuchte erstmals, die Bahnen dieser Kometen systematisch und sorgfältig zu vermessen. Mit diesen bahnbrechenden Erkenntnissen begannen die Gelehrten allmählich, von den alten abergläubischen Vorstellungen abzurücken.",
+     "visual_query": [
+      "Renaissance astronomy measurement tools",
+      "orbit calculation diagram"
+     ],
+     "on_screen": "Erste Bahnmessungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Sie begannen, die rätselhaften Himmelskörper mit wissenschaftlichem und mathematischem Blick zu betrachten. Und so begann langsam eine neue, moderne Ära der Kometenforschung.",
+     "visual_query": [
+      "Renaissance astronomy instruments",
+      "comet orbit calculations"
+     ],
+     "on_screen": "Beginn der Wissenschaft",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Dieser Wandel von abergläubischen Deutungen zur wissenschaftlichen Forschung markierte einen Wendepunkt in der Astronomie. Die Kometen wurden endlich als echte Himmelskörper ernst genommen und erforscht.",
+     "visual_query": [
+      "scientific astronomy Renaissance transition",
+      "ancient superstition to science"
+     ],
+     "on_screen": "Neuer Blick auf die Kometen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Wissenschaftliche Wende",
+   "scenes": [
+    {
+     "narration": "Lange Zeit glaubten die Menschen, Kometen seien nichts weiter als flüchtige Dünste und Ausdünstungen hoch oben in der irdischen Atmosphäre.",
+     "visual_query": [
+      "ancient astronomy manuscript sky",
+      "historical comet drawing clouds"
+     ],
+     "on_screen": "Irrtümer der Vergangenheit",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Doch im späten sechzehnten Jahrhundert brachte eine bahnbrechende Erkenntnis von Tycho Brahe Licht in diese kosmischen Rätsel.",
+     "visual_query": [
+      "Tycho Brahe portrait",
+      "Renaissance astronomical observatory"
+     ],
+     "on_screen": "Tycho Brahe",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Durch genaue Beobachtungen des berühmten Kometen aus dem Jahr siebenzehnhundertsiebenundsiebzig erkannte er, dass diese Himmelskörper in ungeheurer Ferne die Erde umkreisen mussten.",
+     "visual_query": [
+      "comet observation historical equipment",
+      "starry night sky drawing"
+     ],
+     "on_screen": "Der Komet von 1577",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Er bewies, dass Kometen keineswegs in unserer Lufthülle entstehen, sondern tief aus dem weiten, fernen Weltenraum zu uns herüberreisen.",
+     "visual_query": [
+      "deep space stars calm",
+      "comet passing earth orbit"
+     ],
+     "on_screen": "Besucher aus dem All",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Diese wichtige Entdeckung markierte den wahren Beginn der wissenschaftlichen Kometenforschung und veränderte den Blick auf das Universum für immer.",
+     "visual_query": [
+      "old telescope astronomy book",
+      "historic star chart"
+     ],
+     "on_screen": "Wissenschaftliche Wende",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Es dauerte viele Jahrzehnte, bis sich diese bahnbrechende Einsicht in der Fachwelt vollständig durchsetzen konnte. Selbst berühmte Forscher wie Galileo Galilei widersetzten sich der neuen Annahme zunächst noch. Die jahrhundertealte Vorstellung, dass Kometen lediglich Ausdünstungen der Erde seien, saß tief.",
+     "visual_query": [
+      "historical astronomy books and star charts",
+      "old telescope pointing at the night sky"
+     ],
+     "on_screen": "Wissenschaftliche Wende",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Doch allmählich wandelte sich das Verständnis der Gelehrten. Man begann zu begreifen, dass diese kosmischen Wanderer eigenständige Himmelskörper fernab unseres Planeten darstellen. Damit war der Grundstein gelegt, um die wahren Bahnen und den Ursprung der Schweifsterne zu ergründen.",
+     "visual_query": [
+      "historical astronomy books and star charts",
+      "old telescope pointing at the night sky"
+     ],
+     "on_screen": "Wissenschaftliche Wende",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Erst im siebzehnten Jahrhundert gelang es dem englischen Astronomen Edmond Halley, die Bahnen bestimmter Schweifsterne genauer zu berechnen. Er wies nach, dass der im Jahr sechstzehnhundertzweiundachtzig erschienene Komet sich auf einer langgestreckten Ellipse bewegt und in regelmäßigen Abständen von etwa sechsundsiebzig Jahren zur Sonne zurückkehrt. Damit war bewiesen, dass es sich um periodisch wiederkehrende Himmelskörper handelte.",
+     "visual_query": [
+      "historical astronomy chart comets ellipse orbit",
+      "old observatory night sky stars telescope"
+     ],
+     "on_screen": "Die Entdeckung periodischer Kometenbahnen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Der Halleysche Komet",
+   "scenes": [
+    {
+     "narration": "Im Jahr sechzehnhundertzwei gelang es dem Astronomen Edmond Halley erstmals, einen dieser faszinierenden Himmelskörper als periodisch wiederkehrenden Schweifstern nachzuweisen. Seine Berechnungen zeigten, dass er auf einer langgestreckten Umlaufbahn reist.",
+     "visual_query": [
+      "Edmond Halley portrait",
+      "historic astronomical manuscript"
+     ],
+     "on_screen": "Edmond Halley, 1682",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Dieser nach ihm benannte Komet bewegt sich auf einer langgestreckten Ellipse in sechsundsiebzig Jahren um die Sonne. Auch in den Jahren sechzehnhundertsieben, fünfzehnhunderteinunddreißig und vierzehnhundertsechsundfünfzig wurde er beobachtet.",
+     "visual_query": [
+      "comet orbit ellipse diagram",
+      "historic star chart"
+     ],
+     "on_screen": "Umlaufzeit von 76 Jahren",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Die genaue Untersuchung solcher historischen Wiederkehren gab den Wissenschaftlern wichtige Hinweise auf die Bahnstörungen, die durch die großen Planeten verursacht werden, und machte die Bahnbestimmung immer sicherer.",
+     "visual_query": [
+      "astronomical calculations page",
+      "vintage telescope observatory"
+     ],
+     "on_screen": "Historische Bahnbestimmung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Bei der Wiederkehr im Jahr achtzehnhundertfünfunddreißig widmete sich Friedrich Wilhelm Bessel intensiv den Erscheinungsformen des Halleyschen Kometen und dokumentierte diese auch bildlich. Auf Basis seiner Beobachtungen formulierte er die Annahme, dass bei der Annäherung an die Sonne feinstes Kometenmaterial verdampft und dieses durch die Wirkung von Polarkräften der Sonne in seiner Bewegungsrichtung beeinflusst wird.",
+     "visual_query": [
+      "historical astronomy drawings of Halley's comet",
+      "astronomical charts from the nineteenth century"
+     ],
+     "on_screen": "Wiederkehr 1835 und Beszels Hypothese",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Diese zutreffende Überlegung stieß bei einigen seiner Zeitgenossen, besonders jedoch bei Johann Franz Encke, auf heftigen Widerspruch. Spätere wissenschaftliche Arbeiten und Beobachtungen brachten dann immer mehr Licht in das Wesen der Kometen und ihrer Bahnen, deren Entdeckungsrate im Laufe der Jahrhunderte stetig anstieg.",
+     "visual_query": [
+      "old observatory telescope interior",
+      "stargazing at night with telescope"
+     ],
+     "on_screen": "Wissenschaftliche Debatte und Kometenforschung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Um die Mitte des neunzehnten Jahrhunderts spiegelte sich das Wissen über diese faszinierenden Himmelskörper auch in der Kultur wider. So widmete ihnen Emanuel Geibel ein humorvolles Lied, in dem Alexander von Humboldt mit staunenden Worten die erstaunlich geringe Masse im Verhältnis zum weiten Raum beschrieb.",
+     "visual_query": [
+      "historic astronomical texts and nineteenth century star charts",
+      "historical book pages about comets"
+     ],
+     "on_screen": "Die Kometenforschung im 19. Jahrhundert",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Auch im späten neunzehnten Jahrhundert blieb das Interesse ungebrochen, was sich in umfassenden Werken wie Johann Karl Friedrich Zöllners Schrift Über die Natur der Cometen zeigte, welche die astronomische Forschung mit erkenntnistheoretischen Überlegungen verknüpfte.",
+     "visual_query": [
+      "historic astronomical texts and nineteenth century star charts",
+      "historical book pages about comets"
+     ],
+     "on_screen": "Die Kometenforschung im 19. Jahrhundert",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Friedrich Wilhelm Bessels Forschungen",
+   "scenes": [
+    {
+     "narration": "Friedrich Wilhelm Bessel widmete sich im neunzehnten Jahrhundert intensiv der genauen Erforschung dieser Himmelskörper. Er bestimmte im Jahr achtzehnhundertundvier die Bahn des Halleyschen Kometen bei dessen früherer Sonnenannäherung völlig neu.",
+     "visual_query": [
+      "Friedrich Wilhelm Bessel portrait",
+      "historical astronomy calculations paper"
+     ],
+     "on_screen": "Friedrich Wilhelm Bessel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Für seine darauffolgende Arbeit über den Großen Kometen von achtzehnhundertundsieben erhielt er im Jahr elf den Lalande-Preis. Bei der Wiederkehr des Halleyschen Kometen im Jahr achtzehnhundertenfünfunddreißig folgten weitere intensive Beobachtungen.",
+     "visual_query": [
+      "Great Comet of 1807 illustration",
+      "astronomical observatory telescope 19th century"
+     ],
+     "on_screen": "Großer Komet von 1807",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Er hielt die Erscheinungsformen bildlich fest und veröffentlichte seine Aufzeichnungen. Auf dieser fundierten Basis formulierte der Forscher eine wegweisende Hypothese zur Entstehung der Kometenschweife im Sonnensystem.",
+     "visual_query": [
+      "historic comet drawings 1835",
+      "astronomy publication 19th century"
+     ],
+     "on_screen": "Beobachtungen von 1835",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Bessel nahm an, dass bei der Annäherung an die Sonne feinstes Kometenmaterial verdampft. Dieses Material wird durch die Wirkung von Polarkräften, die von der Sonne ausgehen, in seiner Bewegungsrichtung beeinflusst.",
+     "visual_query": [
+      "comet tail formation diagram",
+      "sun corona solar wind illustration"
+     ],
+     "on_screen": "Entstehung der Schweife",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Obwohl diese Annahme zutreffend war, stieß sie bei einigen seiner Zeitgenossen, besonders jedoch bei Johann Franz Encke, auf heftigen Widerspruch. Die Natur der Schweifsterne gab der Wissenschaft weiterhin Rätsel auf.",
+     "visual_query": [
+      "Johann Franz Encke portrait",
+      "historic scientific debate astronomy"
+     ],
+     "on_screen": "Wissenschaftlicher Widerspruch",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Um die Mitte des neunzehnten Jahrhunderts spiegelte sich das Wissen über diese faszinierenden Himmelskörper auch in der Kultur wider. So widmete ihnen der Dichter Joseph Victor von Scheffel humorvolle Zeilen in seinem Lied Der Komet.",
+     "visual_query": [
+      "historical astronomy book pages nineteenth century",
+      "historic observatory nineteenth century illustration"
+     ],
+     "on_screen": "Kometenforschung im 19. Jahrhundert",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Darin wurde die Frage aufgeworfen, wie ein Komet mit allerkleinster Masse den allergrößten Raum füllen könne, während er viel dünner als Schaum erscheine. Diese poetischen Betrachtungen zeugten von der anhaltenden Faszination, welche die geheimnisvollen Schweifsterne auf die Menschen ausübten.",
+     "visual_query": [
+      "historical astronomy book pages nineteenth century",
+      "historic observatory nineteenth century illustration"
+     ],
+     "on_screen": "Kometenforschung im 19. Jahrhundert",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Jahrzehnte später, im Jahr achtzehnhundertzweiundsiebzig, veröffentlichte Johann Karl Friedrich Zöllner eine umfangreiche Schrift über die Natur der Kometen. Dieses Werk verband die astronomische Forschung mit erkenntnistheoretischen Überlegungen.",
+     "visual_query": [
+      "historical astronomy book pages nineteenth century",
+      "historic observatory nineteenth century illustration"
+     ],
+     "on_screen": "Kometenforschung im 19. Jahrhundert",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Aperiodische und periodische Kometen",
+   "scenes": [
+    {
+     "narration": "Kometen lassen sich anhand ihrer Bahnen und Erscheinungsintervalle in verschiedene Gruppen unterteilen. Sie werden vor allem in aperiodische und periodische Kometen unterschieden.",
+     "visual_query": [
+      "comet orbit diagram space",
+      "astronomy night sky stars"
+     ],
+     "on_screen": "Einteilung der Kometen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Aperiodische Kometen besitzen parabolische oder hyperbolische Bahnen. Aufgrund dieser Bahnen kehren sie sicher nicht wieder in die Nähe der Sonne zurück.",
+     "visual_query": [
+      "parabolic orbit astronomy",
+      "hyperbolic comet trajectory"
+     ],
+     "on_screen": "Aperiodische Kometen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Manchmal handelt es sich bei aperiodischen Kometen auch um Einzelbeobachtungen, über die mangels genauer Bahnbestimmung noch keine endgültige Aussage getroffen werden kann.",
+     "visual_query": [
+      "telescope night observation",
+      "astronomer looking through telescope"
+     ],
+     "on_screen": "Einzelbeobachtungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Periodische Kometen hingegen umkreisen die Sonne auf einer stabilen Umlaufbahn. Ihre Wiederkehr ist anhand ihrer Bahnelemente wissenschaftlich gesichert.",
+     "visual_query": [
+      "elliptical orbit sun",
+      "periodic comet path"
+     ],
+     "on_screen": "Periodische Kometen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Diese periodischen Kometen werden weiter unterteilt in langperiodische und kurzperiodische Kometen, je nachdem, wie lange sie für einen Umlauf benötigen.",
+     "visual_query": [
+      "solar system planets orbits",
+      "comet journey space"
+     ],
+     "on_screen": "Umlaufzeiten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Langperiodische Kometen haben eine Umlaufzeit von mehr als zweihundert Jahren. Sie kommen vermutlich aus der weit entfernten Oortschen Wolke.",
+     "visual_query": [
+      "Oort cloud concept art",
+      "distant stars space"
+     ],
+     "on_screen": "Langperiodische Kometen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Kurzperiodische Kometen besitzen Umlaufzeiten von weniger als zweihundert Jahren. Sie stammen vermutlich aus dem Bereich des Kuipergürtels.",
+     "visual_query": [
+      "Kuiper belt artist concept",
+      "icy bodies space"
+     ],
+     "on_screen": "Kurzperiodische Kometen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "So zieht jeder dieser stillen Wanderer auf seiner ganz eigenen Bahn durch das weite, dunkle All, eingebunden in die ewigen Zyklen unseres Sonnensystems.",
+     "visual_query": [
+      "comet tail glowing space",
+      "peaceful starry night sky"
+     ],
+     "on_screen": "Stille Wanderer des Alls",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Ein Großteil der Kometen mit mittleren Perioden stammt schätzungsweise aus dem Kuipergürtel, einer ringförmigen und relativ flachen Region außerhalb der Neptunbahn. Dieser Bereich erstreckt sich in einer Entfernung von ungefähr dreißig bis fünfzig Astronomischen Einheiten nahe der Ekliptik.",
+     "visual_query": [
+      "Kuipergürtel schematische Darstellung Sonnensystem",
+      "Transneptunische Objekte Animation"
+     ],
+     "on_screen": "Der Kuipergürtel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Die dort befindlichen Objekte gehören zu den transneptunischen Objekten und umfassen zahlreiche kleine Himmelskörper. Man vermutet, dass die Kometen dort während der Planetenbildung in einer ähnlichen Region entstanden sind, in der sie auch heute noch beobachtet werden.",
+     "visual_query": [
+      "Kuipergürtel schematische Darstellung Sonnensystem",
+      "Transneptunische Objekte Animation"
+     ],
+     "on_screen": "Der Kuipergürtel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    }
+   ]
+  },
+  {
+   "title": "Langperiodische Kometen",
+   "scenes": [
+    {
+     "narration": "Langperiodische Kometen besitzen Umlaufzeiten von mehr als zweihundert Jahren. Sie bewegen sich auf stark gestreckten Bahnen und benötigen für einen einzigen Umlauf bis zu einhundert Millionen Jahre.",
+     "visual_query": [
+      "long period comet orbit diagram",
+      "comet elliptical path space"
+     ],
+     "on_screen": "Langperiodische Kometen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Ihre Herkunft wird in der Oortschen Wolke vermutet, einer kugelschalenförmigen Ansammlung im äußersten Bereich des Sonnensystems. Die Exzentrizitäten ihrer Bahnen liegen dabei nahe bei eins.",
+     "visual_query": [
+      "Oort cloud spherical shell space",
+      "distant icy comets"
+     ],
+     "on_screen": "Die Oortsche Wolke",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Obwohl sie sich auf so ungeheuer langen Reisen befinden, bleiben diese Kometen durch die Schwerkraft an unsere Sonne gebunden und kehren nach unvorstellbar langen Zeiten in ihre Nähe zurück.",
+     "visual_query": [
+      "sun and distant comets",
+      "gravitational bounds space"
+     ],
+     "on_screen": "Gravitative Bindung an die Sonne",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Ihre Bahnneigungen sind statistisch völlig gleichmäßig verteilt. Sie umkreisen die Sonne sowohl im gleichen Sinn wie die Planeten als auch in genau entgegengesetzter Richtung.",
+     "visual_query": [
+      "retrograde comet orbit illustration",
+      "solar system plane view"
+     ],
+     "on_screen": "Statistisch verteilte Bahnneigungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Manchmal rufen Bahnstörungen beim Vorbeifliegen an den großen Planeten Exzentrizitäten hervor, die größer als eins sind. In seltenen Fällen verlassen diese Schweifsterne das Sonnensystem für immer.",
+     "visual_query": [
+      "planet gravitational deflection space",
+      "hyperbolic comet trajectory"
+     ],
+     "on_screen": "Seltene Hyperbelbahnen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Durch den Einfluss der Gravitationsfelder benachbarter Sterne sowie der galaktischen Gezeiten werden die Umlaufbahnen dieser fernsten Himmelskörper sanft gestört. Einige dieser Objekte geraten daraufhin in das innere Sonnensystem, wo sie nach unvorstellbar langen Reisen als langperiodische Kometen erscheinen.",
+     "visual_query": [
+      "oort cloud comets deep space astronomy ruhige animation",
+      "sterne gravitation galaktische gezeiten weltall"
+     ],
+     "on_screen": "Die Reise aus der Oortschen Wolke",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Dabei wird zwischen dynamisch neuen Kometen, die das innere Sonnensystem zum ersten Mal erreichen, und dynamisch alten Kometen unterschieden. Letztere haben bei früheren Passagen durch den Einfluss der Planeten ihre große Halbachse schrittweise reduziert.",
+     "visual_query": [
+      "comet approaching inner solar system sun gently glowing",
+      "langperiodische kometen sonnennähe"
+     ],
+     "on_screen": "Dynamisch neue und alte Kometen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Die Oortsche Wolke gliedert sich in eine innere und eine äußere Region. Dabei verhindert die sogenannte Jupiter-Barriere, dass Objekte mit kleineren Halbachsen in das innere Sonnensystem vordringen können.",
+     "visual_query": [
+      "outer space sphere oort cloud representation",
+      "distant comets solar system edge"
+     ],
+     "on_screen": "Die Oortsche Wolke",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    }
+   ]
+  },
+  {
+   "title": "Kurzperiodische Kometen",
+   "scenes": [
+    {
+     "narration": "Einige Kometen kehren in verhältnismäßig kurzen Abständen zu unserer Sonne zurück. Diese kurzperiodischen Kometen benötigen für einen Umlauf weniger als zweihundert Jahre.",
+     "visual_query": [
+      "short period comet orbit",
+      "solar system animation"
+     ],
+     "on_screen": "Kurzperiodische Kometen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Ihre Bahnen verlaufen meist im üblichen Umlaufsinn der Planeten und liegen nahe an der Ebene des Sonnensystems, der Ekliptik.",
+     "visual_query": [
+      "eciptic plane solar system",
+      "planet orbits diagram"
+     ],
+     "on_screen": "Bahnen nahe der Ekliptik",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Bei mehr als der Hälfte dieser Himmelskörper liegt der sonnenfernste Punkt ihrer Bahn direkt in der Nähe der Jupiterbahn.",
+     "visual_query": [
+      "jupiter orbit diagram",
+      "gas giant planet"
+     ],
+     "on_screen": "Die Jupiter-Familie",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Man nennt diese Gruppe daher auch die Jupiter Familie. Es handelt sich oft um ursprünglich längerperiodische Körper.",
+     "visual_query": [
+      "jupiter gravity effect",
+      "comet trajectory"
+     ],
+     "on_screen": "Einfluss des Jupiters",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Durch die gewaltige Anziehungskraft des Planeten Jupiter wurde ihre ursprüngliche Bahn im Laufe der Zeit tiefgreifend verändern.",
+     "visual_query": [
+      "planet jupiter space",
+      "gravitational pull diagram"
+     ],
+     "on_screen": "Gravitative Veränderung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "So lenkte die Schwerkraft des Riesenplaneten sie auf engere Bahnen, auf denen sie nun beständig um unsere Sonne kreisen.",
+     "visual_query": [
+      "comet orbiting sun",
+      "space calmness"
+     ],
+     "on_screen": "Ständige Begleiter",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Neben den kurzperiodischen Kometen existieren auch langperiodische Vertreter. Ihre Umlaufzeit von mehr als zweihundert Jahren führt sie weit hinaus in die kalten Regionen des Sonnensystems. Man vermutet, dass diese Himmelskörper aus der Oortschen Wolke stammen, einer kugelschalenförmigen Ansammlung im äußersten Bereich des Systems.",
+     "visual_query": [
+      "deep space stars long period comet orbit visualization",
+      "oort cloud spherical shell solar system animation"
+     ],
+     "on_screen": "Langperiodische Kometen aus der Oortschen Wolke",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Im Gegensatz zur Jupiter-Familie bewegen sich langperiodische Kometen sowohl im gleichen Umlaufsinn wie die Planeten als auch in entgegengesetzter Richtung. Die Exzentrizitäten ihrer Bahnen liegen nahe bei eins, wodurch sie für einen einzigen Umlauf bis zu einhundert Millionen Jahre benötigen.",
+     "visual_query": [
+      "deep space stars long period comet orbit visualization",
+      "oort cloud spherical shell solar system animation"
+     ],
+     "on_screen": "Langperiodische Kometen aus der Oortschen Wolke",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Dennoch bleiben sie durch die Schwerkraft an unsere Sonne gebunden und kehren auf ihren langgestreckten Bahnen gelegentlich in das innere Sonnensystem zurück.",
+     "visual_query": [
+      "deep space stars long period comet orbit visualization",
+      "oort cloud spherical shell solar system animation"
+     ],
+     "on_screen": "Langperiodische Kometen aus der Oortschen Wolke",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Benennung und Systematik",
+   "scenes": [
+    {
+     "narration": "Neu entdeckte Kometen erhalten von der Internationalen Astronomischen Union zunächst eine vorläufige Bezeichnung, die sich aus dem Entdeckungsjahr und einem großen Buchstaben zusammensetzt.",
+     "visual_query": [
+      "astronomy observatory night sky",
+      "scientific telescope dome stars"
+     ],
+     "on_screen": "Internationale Astronomische Union",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Diese Buchstaben werden beginnend mit A am ersten Januar und B am sechzehnten Januar im Halbmonatsrhythmus vergeben, wobei der Buchstabe I ausgelassen wird.",
+     "visual_query": [
+      "astronomical calendar months",
+      "star chart constellation map"
+     ],
+     "on_screen": "Halbmonatsrhythmus",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Zusätzlich wird eine Zahl angehängt, um mehrere Kometen unterscheiden zu können, die im selben halben Monat entdeckt wurden.",
+     "visual_query": [
+      "astronomical data numbers",
+      "scientific catalog records"
+     ],
+     "on_screen": "Zahlung und Unterscheidung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Sobald die Bahnelemente genauer bestimmt sind, wird dem Namen entsprechend einer festen Systematik ein weiterer Buchstabe vorangestellt.",
+     "visual_query": [
+      "orbital trajectory calculation",
+      "math formulas space orbit"
+     ],
+     "on_screen": "Systematische Bahnbestimmung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Der bekannte Komet Hyakutake wird beispielsweise unter der Bezeichnung C/1996 B2 geführt, da er der zweite Komet war, der in der zweiten Januarhälfte des Jahres neunzehnhundertsechsundneunzig entdeckt wurde.",
+     "visual_query": [
+      "Comet Hyakutake in night sky",
+      "astrophotography tail of comet"
+     ],
+     "on_screen": "C/1996 B2 Hyakutake",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Üblicherweise erhalten Kometen zusätzlich den Namen ihrer Entdecker, wie etwa der Komet Shoemaker-Levy neun zeigt, der von mehreren Astronomen gemeinsam gefunden wurde.",
+     "visual_query": [
+      "multiple astronomers collaborating",
+      "telescope control room monitors"
+     ],
+     "on_screen": "Entdeckernamen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Da bei neu entdeckten Kometen zunächst nur kurze Bahnbögen beobachtet werden, berechnen Astronomen in der Regel parabolische Bahnen. Da eine Parabel jedoch einen reinen Grenzfall darstellt und in der Natur nicht vorkommt, bewegen sich Kometen in der Realität auf Ellipsen oder Hyperbeln. Mit zunehmender Beobachtungsdauer lässt sich diese Bahnform genauer bestimmen.",
+     "visual_query": [
+      "astronomers calculating comet orbits",
+      "parabolic and elliptic orbit diagram"
+     ],
+     "on_screen": "Bahnbestimmung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Von rund sechshundertsechzig untersuchten Kometen zeigten die Analysen eine vielfältige Verteilung der Umlaufbahnen. So entfielen etwa achtundvierzig Prozent auf Parabeln und langperiodische Ellipsen mit einer Umlaufszeit von über zweihundert Jahren. Siebzehn Prozent wurden als kurzperiodische Ellipsen mit kürzeren Umlaufzeiten klassifiziert, während fünfzehn Prozent auf Hyperbeln entfielen.",
+     "visual_query": [
+      "comet orbit distribution chart",
+      "elliptical and hyperbolic comet paths"
+     ],
+     "on_screen": "Umlaufbahnen im Vergleich",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Mathematische Bahnen",
+   "scenes": [
+    {
+     "narration": "Da bei neu entdeckten Kometen zunächst nur kurze Bahnbögen beobachtet werden können, berechnen die Astronomen in einem ersten Schritt meist eine parabolische Bahn.",
+     "visual_query": [
+      "parabola mathematical curve drawing",
+      "astronomy calculation desk night"
+     ],
+     "on_screen": "Parabolische Bahnen bei neuen Entdeckungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Da eine mathematische Parabel jedoch nur einen Grenzfall darstellt und in der freien Natur als solche niemals vorkommt, verbergen sich dahinter andere Kurven.",
+     "visual_query": [
+      "mathematical formulas on paper",
+      "starry night sky long exposure"
+     ],
+     "on_screen": "Mathematische Grenzfälle",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Jede noch so winzige Störung im Raum sorgt dafür, dass sich der Himmelskörper in Wahrheit auf einer geschlossenen Ellipse oder einer offenen Hyperbel bewegt.",
+     "visual_query": [
+      "ellipse orbit diagram space",
+      "hyperbola math graph"
+     ],
+     "on_screen": "Ellipsen und Hyperbeln",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Wenn die Beobachtungszeit der Forscher länger andauert und zusätzliches astrometrisches Datenmaterial gewonnen wird, lässt sich die tatsächliche Umlaufbahn genau bestimmen.",
+     "visual_query": [
+      "observatory telescope dome night",
+      "astronomer working at computer"
+     ],
+     "on_screen": "Astrometrische Positionsbestimmung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Ein kurzer Beobachtungszeitraum lässt langgestreckte Ellipsen häufig fälschlicherweise wie eine Parabel erscheinen, weshalb erst Geduld und viele Messungen die wahre Natur enthüllen.",
+     "visual_query": [
+      "stargazer looking through telescope",
+      "night sky with constellations"
+     ],
+     "on_screen": "Längere Sichtbarkeit",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Mit diesen präzisen mathematischen Bahnbestimmungen gelingt es der Wissenschaft schließlich auch, den engen Zusammenhang zwischen Kometen und Meteorschwärmen zu untersuchen.",
+     "visual_query": [
+      "meteor shower streak in sky",
+      "shooting star night photography"
+     ],
+     "on_screen": "Meteorastronomie und Bahnen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Von rund sechshundertsechzig wissenschaftlich untersuchten Kometen zeigt sich eine bemerkenswerte Verteilung ihrer Umlaufbahnen. Etwa dreiundvierzig Prozent werden zunächst als Parabeln klassifiziert, während fünfundzwanzig Prozent auf langperiodische Ellipsen entfallen, deren Umlaufszeit mehr als zweihundert Jahre beträgt.",
+     "visual_query": [
+      "astronomers calculating comet orbits",
+      "historical star charts and mathematics"
+     ],
+     "on_screen": "Statistik der Kometenbahnen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Kurzperiodische Ellipsen mit einer Umlaufzeit von bis zu zweihundert Jahren machen siebzehn Prozent aus, und fünfzehn Prozent bewegen sich auf offenen Hyperbeln.",
+     "visual_query": [
+      "astronomers calculating comet orbits",
+      "historical star charts and mathematics"
+     ],
+     "on_screen": "Statistik der Kometenbahnen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Der hohe anfängliche Anteil an parabolischen Bahnen erklärt sich jedoch durch den oft zu kurzen Beobachtungszeitraum vieler Kometenerscheinungen, bei dem langgestreckte Ellipsen nicht von einer echten Parabel unterschieden werden können.",
+     "visual_query": [
+      "astronomers calculating comet orbits",
+      "historical star charts and mathematics"
+     ],
+     "on_screen": "Statistik der Kometenbahnen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Entdeckung und moderne Suche",
+   "scenes": [
+    {
+     "narration": "Während bis zum Beginn des zwanzigsten Jahrhunderts nur etwa fünf bis zehn neue Kometen pro Jahr entdeckt wurden, hat sich dieser Blick auf das Firmament grundlegend gewandelt.",
+     "visual_query": [
+      "historical astronomical observatory telescope",
+      "starry night sky long exposure"
+     ],
+     "on_screen": "Historische Kometensuche",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "In der heutigen Zeit liegt die Zahl neu entdeckter Kometen im Jahresverlauf deutlich höher. Die Dunkelziffer früherer Jahre ist längst einer kontinuierlichen Erfassung gewichen.",
+     "visual_query": [
+      "modern automated telescope dome",
+      "astronomy control room screens"
+     ],
+     "on_screen": "Moderne Himmelsüberwachung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Wesentlich beteiligt an dieser Entwicklung sind automatische Himmels-Durchmusterungen und hochsensible Teleskope, die den Nachthimmel unermüdlich und systematisch absuchen.",
+     "visual_query": [
+      "automated survey telescope array",
+      "night sky digital scanning"
+     ],
+     "on_screen": "Automatische Durchmusterungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Auch moderne Raumsonden tragen ihren Teil dazu bei, das ferne All nach verborgenen Wanderern zu durchkämmen und die wissenschaftliche Erforschung stetig voranzutreiben.",
+     "visual_query": [
+      "space telescope in orbit",
+      "scientific satellite deep space"
+     ],
+     "on_screen": "Beobachtung durch Raumsonden",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Neben diesen großen technischen Anlagen spielen zudem engagierte Amateurastronomen eine wichtige Rolle, die sich in aller Welt der Suche nach Kometen widmen.",
+     "visual_query": [
+      "amateur astronomer backyard telescope",
+      "person looking through telescope night"
+     ],
+     "on_screen": "Amateurastronomie",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Besonders in Regionen wie Japan und Australien haben sich zahlreiche Beobachter auf diese beharrliche Suche spezialisiert und dabei immer wieder neue Himmelskörper aufgespürt.",
+     "visual_query": [
+      "astronomer night sky binoculars",
+      "stargazing field equipment"
+     ],
+     "on_screen": "Systematische Suche",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Für die visuellen Beobachtungen dieser stillen Himmelskörper eignen sich besonders lichtstarke Feldstecher oder spezielle Kometensucher. Dabei ist eine schwache Vergrößerung bei gleichzeitig hoher Lichtstärke von Bedeutung, damit die feine und oft geringe Flächenhelligkeit des Kometen erhalten bleibt.",
+     "visual_query": [
+      "astronomer looking through binoculars at night sky",
+      "telescope dome open under starry night"
+     ],
+     "on_screen": "Beobachtung und Fotografie",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Die Austrittspupille des verwendeten Instruments sollte sich dabei an der des dunkeladaptierten menschlichen Auges orientieren. Für fotografische Aufnahmen greift man heute vorwiegend zu Kameras mit hochempfindlichen Sensoren, während bei detailreichen Aufnahmen der Kometenschweif durch eine Nachführung direkt auf das Objekt im All gerichtet wird.",
+     "visual_query": [
+      "astronomer looking through binoculars at night sky",
+      "telescope dome open under starry night"
+     ],
+     "on_screen": "Beobachtung und Fotografie",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Amateurastronomie",
+   "scenes": [
+    {
+     "narration": "Neben großen Forschungseinrichtungen und automatischen Teleskopen leisten auch Amateurastronomen einen wertvollen Beitrag zur Erforschung des Himmels. Sie haben sich oftmals auf die Entdeckung neuer Kometen spezialisiert.",
+     "visual_query": [
+      "amateur astronomer with telescope",
+      "night sky observation setup"
+     ],
+     "on_screen": "Beitrag der Amateure",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Besonders in Ländern wie Japan und Australien widmen sich viele Sternfreunde dieser Aufgabe. Sie suchen den Nachthimmel mit großer Ausdauer und Hingabe nach den wandernden Lichtspuren ab.",
+     "visual_query": [
+      "telescope dome at night",
+      "starry night sky in australia"
+     ],
+     "on_screen": "Suche in Japan und Australien",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Zu den erfolgreichsten Beobachtern zählt der neuseeländische Astronom William Bradfield. Zwischen neunzehnhundertzweiundsiebzig und neunzehnhundertfünfundneunzig entdeckte er siebzehn Kometen, die nach ihm benannt wurden.",
+     "visual_query": [
+      "astronomer portrait vintage",
+      "telescope eyepiece view"
+     ],
+     "on_screen": "William Bradfield",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Er suchte seinen Heimatnachthimmel systematisch am Dämmerungshimmel bis zu neunzig Grad Sonnenabstand ab. Für diese Suche wandte er jährlich etwa einhundert Stunden seiner Zeit auf.",
+     "visual_query": [
+      "twilight sky horizon",
+      "sunset over landscape"
+     ],
+     "on_screen": "Systematische Himmelsuche",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Für solche visuellen Beobachtungen eignen sich lichtstarke Feldstecher oder spezielle Kometensucher besonders gut. Sie verbinden eine schwache Vergrößerung mit einer hohen Lichtstärke.",
+     "visual_query": [
+      "astronomical binoculars",
+      "vintage telescope optics"
+     ],
+     "on_screen": "Beobachtungstechniken",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Dadurch bleibt die relativ geringe Flächenhelligkeit der Kometen erhalten. Dies ermöglicht es den Beobachtern, die zarten nebeligen Hüllen der fernen Besucher überhaupt erst wahrzunehmen.",
+     "visual_query": [
+      "fuzzy comet in telescope",
+      "deep space nebula"
+     ],
+     "on_screen": "Flächenhelligkeit im Fernrohr",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Heute nutzen viele Astrofotografen hochempfindliche CCD-Sensoren. Bei Detailaufnahmen von Kometenschweifen wird die Kamera dabei nicht den Sternen nachgeführt, sondern direkt dem sich bewegenden Kometen.",
+     "visual_query": [
+      "ccd astrophotography camera",
+      "telescope tracking mount"
+     ],
+     "on_screen": "Moderne CCD-Kameras",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Die meisten Kometen sind bei ihrer Entdeckung noch weit entfernt im äußeren Sonnensystem und erscheinen im Teleskop zunächst nur als ein diffuses Sternchen von schwacher Helligkeit.",
+     "visual_query": [
+      "distant comet through telescope view point",
+      "faint diffuse star in night sky astronomy"
+     ],
+     "on_screen": "Kometen im Fernrohr",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Bis in die neunziger Jahre lag die Zahl neu entdeckter Kometen bei etwa zehn pro Jahr. Seither ist sie durch den Einsatz automatischer Suchprogramme und großer Weltraumteleskope merklich angestiegen und liegt mittlerweile im Mittel bei zwanzig bis dreißig Entdeckungen pro Jahr.",
+     "visual_query": [
+      "automated telescope scanning night sky",
+      "modern space observatory telemetry"
+     ],
+     "on_screen": "Kometenentdeckungen heute",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Beobachtungstechniken",
+   "scenes": [
+    {
+     "narration": "Für die visuelle Beobachtung eignen sich besonders lichtstarke Feldstecher oder spezielle Kometensucher. Wichtig ist dabei eine schwache Vergrößerung bei gleichzeitig hoher Lichtstärke.",
+     "visual_query": [
+      "binoculars astronomy night sky",
+      "comet sweeper telescope"
+     ],
+     "on_screen": "Visuelle Beobachtung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Auf diese Weise bleibt die oft nur geringe Flächenhelligkeit der Kometen gut erhalten, ähnlich wie bei der ruhigen Betrachtung von nebligen Objekten am nächtlichen Sternenhimmel.",
+     "visual_query": [
+      "fuzzy comet in binoculars view",
+      "nebula observation telescope eyepiece"
+     ],
+     "on_screen": "Flächenhelligkeit und Optik",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Die Austrittspupille des verwendeten Instruments soll im Idealfall genau jener des dunkeladaptierten menschlichen Auges entsprechen, um das schwache Licht optimal einzufangen.",
+     "visual_query": [
+      "dark adapted eye pupil night",
+      "astronomy binoculars closeup"
+     ],
+     "on_screen": "Dunkeladaptiertes Auge",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Für fotografische Aufnahmen greift die moderne Astronomie heute meist auf empfindliche Kameras mit elektronischen Sensoren zurück.",
+     "visual_query": [
+      "astrophotography ccd sensor camera",
+      "telescope digital camera setup"
+     ],
+     "on_screen": "Fotografische Aufnahmen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Soll die feine Struktur des Kometenschweifs im Detail abgebildet werden, wird die Kamera während der langen Belichtung nicht den Sternen nachgeführt.",
+     "visual_query": [
+      "long exposure astrophotography sky",
+      "telescope tracking mount night"
+     ],
+     "on_screen": "Detailfotografie des Schweifs",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Stattdessen folgt die Nachführung mithilfe genäherter Bahnberechnungen direkt dem sich bewegenden Kometen selbst, um gestochen scharfe Bilder der stillen Besucher zu erhalten.",
+     "visual_query": [
+      "comet motion tracking astrophotography",
+      "astronomical software tracking comet"
+     ],
+     "on_screen": "Nachführung auf den Kometen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Viele dieser Himmelskörper zeigen sich bei ihrer ersten Entdeckung im äußeren Sonnensystem zunächst nur als ein unscheinbarer, diffuser Lichtpunkt von fünfzehnter bis zwanzigster Magnitude. Erst durch langwierige und systematische Himmelsdurchmusterungen lassen sich die schwachen Spuren dieser fernen Reisenden sicher aufspüren.",
+     "visual_query": [
+      "telescope dome night starry sky",
+      "astronomer computer screen data analysis"
+     ],
+     "on_screen": "Entdeckung im äußeren Sonnensystem",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Bis in die neunziger Jahre lag die Zahl neu entdeckter Kometen bei etwa zehn pro Jahr. Durch den Einsatz moderner automatischer Suchprogramme und Weltraumteleskope ist dieser Wert seither merklich angestiegen und liegt heute bei durchschnittlich zwanzig bis dreißig Entdeckungen pro Jahr.",
+     "visual_query": [
+      "automated sky survey telescope dome night",
+      "modern astronomical observatory control room screens"
+     ],
+     "on_screen": "Anstieg der Neuentdeckungen durch automatische Suchprogramme",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Die Oortsche Wolke",
+   "scenes": [
+    {
+     "narration": "Im Jahr neunzehnhundertfünfzig postulierte der niederländische Astronom Jan Hendrik Oort einen weit entfernten Ursprungsort für die langperiodischen Kometen, tief draußen im kalten Raum.",
+     "visual_query": [
+      "Jan Hendrik Oort portrait",
+      "astronomer studying star charts"
+     ],
+     "on_screen": "Jan Hendrik Oort",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Diese hypothetische Region wird als Oortsche Wolke oder zirkumsolare Kometenwolke bezeichnet und umschließt das gesamte Sonnensystem in einer riesigen, kugelschalenförmigen Ansammlung.",
+     "visual_query": [
+      "spherical comet cloud space",
+      "outer solar system concept art"
+     ],
+     "on_screen": "Die Oortsche Wolke",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Die Wolke erstreckt sich in gigantischen Abständen bis zu einhunderttausend Astronomischen Einheiten weit von der Sonne, was rund ein Komma sechs Lichtjahren entspricht.",
+     "visual_query": [
+      "deep space stars quiet",
+      "distant sun in dark space"
+     ],
+     "on_screen": "Bis zu 100.000 Astronomische Einheiten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Schätzungen zufolge befinden sich in dieser fernen Hülle zwischen einhundert Milliarden und einer Billion kleiner Himmelskörper, die dort in absoluter Stille driften.",
+     "visual_query": [
+      "billions of stars galaxy",
+      "frozen celestial bodies space"
+     ],
+     "on_screen": "Milliarden winziger Himmelskörper",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Diese Objekte bestehen aus Gestein, Staub und Eis und blieben einst bei der Entstehung des Sonnensystems übrig, als sich die Planeten formten.",
+     "visual_query": [
+      "icy space rock debris",
+      "primitive solar system planetesimals"
+     ],
+     "on_screen": "Überreste der Entstehung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Die großen Gasplaneten hatten diese sogenannten Planetesimale in grauer Vorzeit weit nach draußen geschleudert, wo sie heute einen ruhigen Gürtel bilden.",
+     "visual_query": [
+      "gas giant planet deep space",
+      "distant planetary orbit"
+     ],
+     "on_screen": "Durch Planeten nach außen geschleudert",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Obwohl sie so unfassbar weit entfernt sind, hält die unsichtbare Schwerkraft der Sonne diese eisigen Wanderer dennoch für immer an unser System gebunden.",
+     "visual_query": [
+      "sun gravitational pull space",
+      "dim distant sun cosmos"
+     ],
+     "on_screen": "An die Sonne gebunden",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Durch den Einfluss der Schwerkraftfelder benachbarter Sterne sowie galaktischer Gezeiten werden die Umlaufbahnen dieser fernsten Himmelskörper im Laufe langer Zeiträume sanft gestört. Manchmal geraten dadurch einige dieser eisigen Wanderer auf den Weg in das innere Sonnensystem, wo sie nach Jahrtausenden als langperiodische Kometen sichtbar werden.",
+     "visual_query": [
+      "distant stars influencing comet orbits oort cloud",
+      "kuiper belt beyond neptune icy bodies"
+     ],
+     "on_screen": "Die Oortsche Wolke und der Kuipergürtel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Die Oortsche Wolke ist jedoch nicht die einzige Heimat dieser Besucher, denn in der flacheren Region jenseits der Neptunbahn erstreckt sich der Kuipergürtel, in dem sich ebenfalls zahlreiche kleine und größere Körper aus Eis und Gestein befinden.",
+     "visual_query": [
+      "distant stars influencing comet orbits oort cloud",
+      "kuiper belt beyond neptune icy bodies"
+     ],
+     "on_screen": "Die Oortsche Wolke und der Kuipergürtel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    }
+   ]
+  },
+  {
+   "title": "Ausmaß der Oortschen Wolke",
+   "scenes": [
+    {
+     "narration": "Weit draußen im äußersten Bereich des Sonnensystems liegt die Oortsche Wolke. Diese kugelschalenförmige Ansammlung astronomischer Objekte umschließt die übrigen Zonen des Systems in einem gewaltigen Ausmaß.",
+     "visual_query": [
+      "spherical shell space",
+      "outer solar system artist concept"
+     ],
+     "on_screen": "Die Oortsche Wolke",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Die Entfernungen sind so unvorstellbar groß, dass sie sich bis zu einhunderttausend Astronomische Einheiten zur Sonne erstrecken können. Das entspricht einer enormen Distanz von rund einheitlich gemessenen 1,6 Lichtjahren.",
+     "visual_query": [
+      "astronomical units diagram",
+      "deep space stars"
+     ],
+     "on_screen": "Bis zu 100.000 AE",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Zum Vergleich: Der sonnenfernste Planet Neptun ist im Gegensatz dazu nur etwa dreißig Astronomische Einheiten von der Sonne entfernt. Die Oortsche Wolke dehnt sich also weit hinaus in die unendliche Stille des kalten Weltalls.",
+     "visual_query": [
+      "neptune orbit diagram",
+      "solar system scale"
+     ],
+     "on_screen": "Vergleich mit Neptun",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Schätzungen zufolge befinden sich in dieser fernen Region zwischen einhundert Milliarden und einer Billion einzelner Objekte. Sie bestehen aus Gestein, Staub und Eis, die dort in friedlicher Dunkelheit ruhen.",
+     "visual_query": [
+      "icy bodies space",
+      "comet nucleus dust"
+     ],
+     "on_screen": "Milliarden von Objekten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Trotz dieser unfassbaren Distanz zur wärmenden Sonne sind diese Himmelskörper durch die unsichtbaren Bänder der Schwerkraft fest an unser Sonnensystem gebunden und bilden den Ursprung der langperiodischen Kometen.",
+     "visual_query": [
+      "gravitational pull stars",
+      "distant sun view"
+     ],
+     "on_screen": "An die Sonne gebunden",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Die Oortsche Wolke wird von Wissenschaftlern in zwei unterschiedliche Bereiche unterteilt. Die innere und die äußere Zone trennen sich an einer unsichtbaren Grenzlinie von etwa zehntausend bis zwanzigtausend Astronomischen Einheiten.",
+     "visual_query": [
+      "Oort Cloud inner outer regions structure",
+      "Jupiter barrier solar system boundary",
+      "Oort Cloud Kuiper Belt transition zone",
+      "heliosphere solar wind protective sphere"
+     ],
+     "on_screen": "Innere Oortsche Wolke: 10.000–20.000 AU Äußere",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Diese Unterteilung ist notwendig, weil es eine sogenannte Jupiter-Barriere gibt, die verhindert, dass Objekte aus der inneren Zone leicht in unser inneres Sonnensystem gelangen. Während die äußere Oortsche Wolke sanft in den Kuipergürtel übergeht, bleiben die fernen Objekte der inneren Region in stiller Dunkelheit.",
+     "visual_query": [
+      "Oort Cloud inner outer regions structure",
+      "Jupiter barrier solar system boundary",
+      "Oort Cloud Kuiper Belt transition zone",
+      "heliosphere solar wind protective sphere"
+     ],
+     "on_screen": "Innere Oortsche Wolke: 10.000–20.000 AU Äußere",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Die Heliosphäre, jenes von der Sonne ausgehende Windfeld, erstreckt sich nur auf etwa einhundertzwanzig Astronomische Einheiten. So durchdringt die Oortsche Wolke diese kosmische Schutzzone weit hinaus und reicht in Regionen, wo die Gravitation anderer Sterne spürbar wirkt.",
+     "visual_query": [
+      "Oort Cloud inner outer regions structure",
+      "Jupiter barrier solar system boundary",
+      "Oort Cloud Kuiper Belt transition zone",
+      "heliosphere solar wind protective sphere"
+     ],
+     "on_screen": "Innere Oortsche Wolke: 10.000–20.000 AU Äußere",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    }
+   ]
+  },
+  {
+   "title": "Entstehung der Oortschen Wolke",
+   "scenes": [
+    {
+     "narration": "Die Oortsche Wolke besteht nach heutiger Auffassung aus Gesteins-, Staub- und Eiskörpern unterschiedlicher Größe. Sie sind Überbleibsel, die bei der Entstehung des Sonnensystems und dem Zusammenschluss zu Planeten übriggeblieben sind.",
+     "visual_query": [
+      "rocky ice debris space",
+      "solar system formation art"
+     ],
+     "on_screen": "Überbleibsel der Planetenbildung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Diese sogenannten Planetesimale entstanden in der Frühzeit unseres Systems. Sie wurden im Laufe der Zeit von Jupiter und den anderen großen Planeten in die äußeren Bereiche des Sonnensystems geschleudert.",
+     "visual_query": [
+      "gas giant planet gravity",
+      "planetesimals in deep space"
+     ],
+     "on_screen": "Transport nach außen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Durch den gravitativen Einfluss benachbarter Sterne wurden die Bahnen dieser fernen Objekte im Laufe der Zeit verändert. Heute sind sie fast isotrop in einer riesigen Schale um die Sonne herum verteilt.",
+     "visual_query": [
+      "distant stars gravitational field",
+      "spherical cloud in space"
+     ],
+     "on_screen": "Schale um die Sonne",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Trotz ihrer enormen Entfernung zur Sonne sind diese Körper aufgrund dieser Gravitation weiterhin an sie gebunden. Sie bilden somit feste, wenn auch weit entfernte Bestandteile unseres Sonnensystems.",
+     "visual_query": [
+      "sun gravitational pull space",
+      "deep space distant sun"
+     ],
+     "on_screen": "An die Sonne gebunden",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Die Oortsche Wolke umschließt die übrigen Zonen des Sonnensystems in einer riesigen Kugelschale, deren Abstand zur Sonne sich bis zu einhunderttausend astronomische Einheiten erstreckt. Diese unvorstellbare Distanz entspricht etwa einheitlich sechs Zehntel Lichtjahren.",
+     "visual_query": [
+      "Oort cloud spherical shell visualization",
+      "distant sun among stars deep space"
+     ],
+     "on_screen": "Die Oortsche Wolke im äußeren Sonnensystem",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Die Schätzungen über die Anzahl der dort ruhenden Objekte liegen zwischen einhundert Milliarden und einer Billion.",
+     "visual_query": [
+      "Oort cloud spherical shell visualization",
+      "distant sun among stars deep space"
+     ],
+     "on_screen": "Die Oortsche Wolke im äußeren Sonnensystem",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Nach Berechnungen von Astrophysikern könnten sogar mehr als die Hälfte dieser fernen Himmelskörper intersten Ursprungs sein, die einst aus den Orbitalsystemen benachbarter Sterne hinausgeschleudert und von der Schwerkraft unserer Sonne eingefangen wurden.",
+     "visual_query": [
+      "Oort cloud spherical shell visualization",
+      "distant sun among stars deep space"
+     ],
+     "on_screen": "Die Oortsche Wolke im äußeren Sonnensystem",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "In großer Entfernung zur Sonne bestehen Kometen aus einem Kern, der im Wesentlichen aus zu Eis erstarrtem Wasser, Trockeneis, Methan und Ammoniak sowie kleinen Staub- und Mineralteilchen zusammengesetzt ist.",
+     "visual_query": [
+      "distant comet nucleus in space",
+      "ice and dust composition representation"
+     ],
+     "on_screen": "Zusammensetzung des Kometenkerns",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Störungen und neue Bahnen",
+   "scenes": [
+    {
+     "narration": "In der unermesslichen Weite der Oortschen Wolke ziehen die eisigen Himmelskörper friedlich und langsam ihre Bahnen um die ferne Sonne, weit entfernt von jedem Licht und jeder Eile.",
+     "visual_query": [
+      "deep space stars icy comets",
+      "distant sun in dark space"
+     ],
+     "on_screen": "Die Oortsche Wolke",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Doch diese Ruhe ist nicht völlig ungestört. Vorbeigehende Nachbarsterne üben über immense Entfernungen hinweg einen sanften gravitativen Einfluss auf die weit entfernten Objekte aus.",
+     "visual_query": [
+      "passing stars gravity simulation",
+      "stellar gravitational field space"
+     ],
+     "on_screen": "Einfluss von Nachbarsternen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Zusätzlich wirken die Gezeitenkräfte der gesamten Milchstraße auf die äußeren Bereiche der Kometenwolke ein und verändern behutsam die Bewegungen der uralten Körper.",
+     "visual_query": [
+      "milky way galaxy arms",
+      "galactic tide concept art"
+     ],
+     "on_screen": "Galaktische Gezeiten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Durch diese winzigen, über Jahrmillionen anhaltenden Störungen geraten manche dieser schlafenden Welten allmählich in Bewegung und verlassen ihre gewohnten Bahnen in der Dunkelheit.",
+     "visual_query": [
+      "comet changing orbit space",
+      "slow moving comet ice"
+     ],
+     "on_screen": "Veränderte Bahnen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Einige wenige von ihnen schlagen daraufhin einen Kurs ein, der sie tief hinein in das innere Sonnensystem führt, wo sie nach unvorstellbar langer Zeit als Kometen sichtbar werden.",
+     "visual_query": [
+      "comet entering inner solar system",
+      "icy body near sun"
+     ],
+     "on_screen": "Reise ins innere Sonnensystem",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Wegen der weitaus größeren Entfernung zu den Nachbarsternen bleiben die eisigen Welten der Oortschen Wolke trotz dieses großen Abstandes gravitativ an die Sonne gebunden und sind feste Bestandteile des Sonnensystems.",
+     "visual_query": [
+      "deep space stars Oort cloud comets",
+      "ice and dust cosmic bodies drifting peacefully"
+     ],
+     "on_screen": "Die Oortsche Wolke im äußeren Sonnensystem",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Die dort ruhenden Körper sind Überreste aus der Entstehung des Sonnensystems und bestehen aus Gestein, Staub und Eis.",
+     "visual_query": [
+      "deep space stars Oort cloud comets",
+      "ice and dust cosmic bodies drifting peacefully"
+     ],
+     "on_screen": "Die Oortsche Wolke im äußeren Sonnensystem",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Nach statistischen Untersuchungen an interstellaren Kometen wird zudem die These diskutiert, dass möglicherweise ein nennenswerter Austausch dieser Himmelskörper zwischen verschiedenen Sternsystemen stattfindet, wodurch auch Objekte aus fremden Systemen von der Schwerkraft der Sonne eingefangen werden könnten.",
+     "visual_query": [
+      "deep space stars Oort cloud comets",
+      "ice and dust cosmic bodies drifting peacefully"
+     ],
+     "on_screen": "Die Oortsche Wolke im äußeren Sonnensystem",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    }
+   ]
+  },
+  {
+   "title": "Innere und äußere Oortsche Wolke",
+   "scenes": [
+    {
+     "narration": "Die Oortsche Wolke wird in eine innere und eine äußere Region unterteilt. Die Grenze zwischen beiden Abschnitten wird bei einer großen Halbachse von zehntausend bis zu zwanzigtausend Astronomischen Einheiten angenommen.",
+     "visual_query": [
+      "distant oort cloud concept",
+      "astronomical distance diagram"
+     ],
+     "on_screen": "Innere und äußere Oortsche Wolke",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Der Grund für diese Einteilung liegt in der sogenannten Jupiter-Barriere. Diese verhindert, dass Kometen mit einer großen Halbachse kleiner als etwa zehntausend Astronomische Einheiten in das innere Sonnensystem gelangen können.",
+     "visual_query": [
+      "jupiter planet in space",
+      "orbit barrier graphic"
+     ],
+     "on_screen": "Die Jupiter-Barriere",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Objekte der inneren Oortschen Wolke gelten daher als nicht beobachtbar. Kometen, die im inneren Sonnensystem ankommen und eine kleinere Halbachse besitzen, stammen folglich aus der äußeren Wolke.",
+     "visual_query": [
+      "deep space comet journey",
+      "solar system outer edge"
+     ],
+     "on_screen": "Nicht beobachtbare innere Region",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Diese Körper haben wahrscheinlich schon mehrere Umläufe hinter sich. Ihre Umlaufbahnen wurden dabei durch den gravitativen Einfluss der Planeten schrittweise verändert.",
+     "visual_query": [
+      "comet elliptical orbit",
+      "planets gravitational influence"
+     ],
+     "on_screen": "Schrittweise Bahnänderung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Man bezeichnet solche Himmelskörper als dynamisch alte Kometen. Im Gegensatz dazu stehen dynamisch neue Kometen, die das innere Sonnensystem direkt aus der äußeren Wolke zum ersten Mal erreichen.",
+     "visual_query": [
+      "comet approaching sun",
+      "ice and dust nucleus"
+     ],
+     "on_screen": "Dynamisch alte und neue Kometen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Ein möglicher Bewohner dieses Übergangsbereichs zwischen dem äußeren System und der Oortschen Wolke ist der Planetoid Sedna, dessen sonnenfernster Punkt bei etwa neunhundertsechsundzwanzig Astronomischen Einheiten liegt.",
+     "visual_query": [
+      "deep space astronomical illustration showing distant icy bodies",
+      "gently glowing distant stars and cometary orbits in space"
+     ],
+     "on_screen": "Die fernen Regionen der Oortschen Wolke",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Seine genaue Zuordnung wird in der Wissenschaft jedoch weiterhin diskutiert, da viele Forscher diesen Himmelskörper noch als zu sonnennah ansehen, um ihn zur Oortschen Wolke zu zählen.",
+     "visual_query": [
+      "deep space astronomical illustration showing distant icy bodies",
+      "gently glowing distant stars and cometary orbits in space"
+     ],
+     "on_screen": "Die fernen Regionen der Oortschen Wolke",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Abseits dieser ungeklärten Grenzbereiche prägen vor allem die gravitativen Einflüsse benachbarter Sterne und galaktische Gezeiten das Geschehen in der fernen Wolke. Durch diese Kräfte werden die Bahnen der dort ruhenden Eiskörper stetig gestört.",
+     "visual_query": [
+      "deep space astronomical illustration showing distant icy bodies",
+      "gently glowing distant stars and cometary orbits in space"
+     ],
+     "on_screen": "Die fernen Regionen der Oortschen Wolke",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Manchmal führt dies dazu, dass sich einzelne dieser Himmelskörper aus ihrer Verankerung lösen und ihren langen Weg in das innere Sonnensystem antreten.",
+     "visual_query": [
+      "deep space astronomical illustration showing distant icy bodies",
+      "gently glowing distant stars and cometary orbits in space"
+     ],
+     "on_screen": "Die fernen Regionen der Oortschen Wolke",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    }
+   ]
+  },
+  {
+   "title": "Der Kuipergürtel",
+   "scenes": [
+    {
+     "narration": "Weiter draußen im Sonnensystem, weit hinter der Bahn des Planeten Neptun, erstreckt sich eine ringförmige und relativ flache Region.",
+     "visual_query": [
+      "outer solar system diagram",
+      "Neptune orbit illustration"
+     ],
+     "on_screen": "Die Region außerhalb des Neptun",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Dieser Bereich befindet sich in einer Entfernung von ungefähr dreißig bis fünfzig Astronomischen Einheiten und liegt nahe der Ekliptik.",
+     "visual_query": [
+      "Kuiper belt location space",
+      "astronomical units diagram"
+     ],
+     "on_screen": "Dreißig bis fünfzig Astronomische Einheiten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Benannt ist dieser ferne Ort nach dem Astronomen Gerard Peter Kuiper, weshalb er als Kuipergürtel bekannt wurde.",
+     "visual_query": [
+      "Gerard Kuiper portrait",
+      "astronomy historical photo"
+     ],
+     "on_screen": "Der Kuipergürtel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Man vermutet, dass in dieser flachen und kalten Zone der Ursprung für einen Großteil der Kometen mit mittleren Perioden liegt.",
+     "visual_query": [
+      "comet origin space",
+      "icy bodies in space"
+     ],
+     "on_screen": "Ursprung periodischer Kometen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "In dieser weitläufigen und kalten Zone befinden sich schätzungsweise mehr als siebzigtausend Himmelskörper mit einem Durchmesser von über ein Hundert Kilometern, begleitet von einer unzähligen Menge kleinerer Objekte. Diese Körper werden als Kuipergürtelobjekte bezeichnet und gehören zu den transneptunischen Objekten.",
+     "visual_query": [
+      "Kuiper belt objects distribution solar system",
+      "transneptunian objects space art"
+     ],
+     "on_screen": "Kuipergürtelobjekte",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Die Gesamtmasse dieser Region ist vergleichsweise gering und wird auf etwa ein Zehntel der Erdmasse geschätzt. Die dortigen Himmelskörper entstanden in den frühen Phasen der Planetenbildung vermutlich nahe der Region, in der sie auch heute noch beobachtet werden.",
+     "visual_query": [
+      "early solar system formation planetesimals",
+      "cold outer space dust disk"
+     ],
+     "on_screen": "Masse und Entstehung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Während im dichteren inneren Bereich des Sonnensystems Planetesimale rasch zu großen Planeten heranwuchsen, vollzog sich dieser langsame Prozess in den dünneren äußeren Bereichen über lange Zeiträume, wodurch diese friedlichen und urtümlichen Überbleibsel bis heute erhalten blieben.",
+     "visual_query": [
+      "distant ice worlds calm space",
+      "outer solar system calm background"
+     ],
+     "on_screen": "Urtümliche Überbleibsel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Die Namensgebung dieses fernen Ortes ist jedoch zum Teil umstritten, da auch andere Wissenschaftler wie der irische Astronom Kenneth Edgeworth bereits früh ähnliche Thesen aufgestellt hatten. Daher ist in der Fachwelt gelegentlich auch vom Edgeworth-Kuiper-Gürtel die Rede.",
+     "visual_query": [
+      "outer solar system cold region",
+      "astronomy space background gentle"
+     ],
+     "on_screen": "Der Kuipergürtel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    }
+   ]
+  },
+  {
+   "title": "Klassifizierung im Kuipergürtel",
+   "scenes": [
+    {
+     "narration": "Die bekannten Objekte des Kuipergürtels lassen sich anhand ihrer Bahnelemente in verschiedene Gruppen unterteilen, die uns viel über die fernen Regionen unseres Sonnensystems verraten.",
+     "visual_query": [
+      "Kuiper belt objects diagram",
+      "outer solar system orbit"
+     ],
+     "on_screen": "Klassifizierung im Kuipergürtel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Klassische Kuipergürtelobjekte, auch Cubewanos genannt, bewegen sich mit geringen Exzentrizitäten auf nahezu kreisförmigen Bahnen zwischen einundvierzig und fünfzig Astronomischen Einheiten um die Sonne.",
+     "visual_query": [
+      "classical Kuiper belt objects orbit",
+      "astronomical objects space"
+     ],
+     "on_screen": "Klassische KBOs",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Diese klassische Region setzt sich wiederum aus einer dynamisch kalten und einer dynamisch heißen Population zusammen, die sich in ihrer Bahnneigung und ihrer Farbe voneinander unterscheiden.",
+     "visual_query": [
+      "cold classical Kuiper belt",
+      "hot population KBOs"
+     ],
+     "on_screen": "Kalte und heiße Population",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Resonante Objekte hingegen befinden sich auf Bahnen, die in einem festen mathematischen Verhältnis zu Neptun stehen, was ihre Umlaufbahnen über lange Zeiträume hinweg stabilisiert.",
+     "visual_query": [
+      "Neptune resonance orbits",
+      "resonant Kuiper belt objects"
+     ],
+     "on_screen": "Resonante KBOs",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Plutinos mit einer Drei zu Zwei Resonanz bei etwa vierzig Astronomischen Einheiten gehören ebenso zu dieser Gruppe wie Twotinos, die die Sonne in einer Zwei zu Eins Resonanz umkreisen.",
+     "visual_query": [
+      "Pluto orbit resonance",
+      "Plutinos Kuiper belt"
+     ],
+     "on_screen": "Plutinos und Twotinos",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Schließlich gibt es noch die gestreuten Kuipergürtelobjekte, die sich auf stark elliptischen Bahnen bewegen und deren sonnennächste Punkte nahe der Bahn des Neptuns liegen.",
+     "visual_query": [
+      "scattered disk objects",
+      "elliptical comet orbits"
+     ],
+     "on_screen": "Gestreute KBOs",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Durch gravitative Wechselwirkungen, insbesondere mit Neptun, wurden diese Himmelskörper auf ihre weiten Bahnen gelenkt, und einige von ihnen wandern im Laufe der Zeit in Richtung des inneren Sonnensystems.",
+     "visual_query": [
+      "Neptune gravitational scattering",
+      "distant ice worlds"
+     ],
+     "on_screen": "Bahnstörungen und Ursprung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Wegen ihrer instabilen Natur wird vermutet, dass diese gestreuten Objekte der Ursprungsort vieler kurz- und mittelperiodischer Kometen des Sonnensystems sind. Ihre dynamischen Umlaufbahnen drängen sie gelegentlich in das innere Sonnensystem, wo sie zunächst zu Zentauren und dann zu Kometen werden.",
+     "visual_query": [
+      "scattered disk objects animation",
+      "orbits in outer solar system"
+     ],
+     "on_screen": "Gestreute Kuipergürtelobjekte als mögliche Kometenquellen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    }
+   ]
+  },
+  {
+   "title": "Dynamisch kalte und heiße Population",
+   "scenes": [
+    {
+     "narration": "Innerhalb des Kuipergürtels unterscheidet die Wissenschaft zwischen zwei ganz unterschiedlichen Gruppen von Himmelskörpern, die sich in ihren Bahnen deutlich voneinander abheben.",
+     "visual_query": [
+      "Kuiper belt diagram orbit",
+      "astronomical charts space"
+     ],
+     "on_screen": "Klassifizierung im Kuipergürtel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Die dynamisch kalte Population bewegt sich auf nahezu kreisrundem Kurs um die Sonne, ähnlich ruhig wie die großen Planeten des Systems.",
+     "visual_query": [
+      "circular orbit simulation",
+      "peaceful solar system"
+     ],
+     "on_screen": "Dynamisch kalte Population",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Im Gegensatz dazu zieht die dynamisch heiße Population ihre Bahnen in stark geneigten Winkeln, wilder und ungeordneter im Raum verteilt.",
+     "visual_query": [
+      "inclined orbit space",
+      "chaotic asteroid belt"
+     ],
+     "on_screen": "Dynamisch heiße Population",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Auch äußerlich zeigen sich feine Unterschiede. Die kalten Objekte leuchten in einem sanften Rot und besitzen eine hellere Oberfläche als ihre heißen Verwandten.",
+     "visual_query": [
+      "red space object",
+      "distant icy body"
+     ],
+     "on_screen": "Farbe und Albedo",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Diese stillen Verschiedenheiten verraten den Astronomen, dass diese fernen Körper einst an ganz unterschiedlichen Orten des jungen Sonnensystems entstanden sein müssen.",
+     "visual_query": [
+      "formation of solar system",
+      "distant stars space"
+     ],
+     "on_screen": "Verschiedene Ursprungsorte",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Während die dynamisch kalte Population in ihrer friedlichen Ruhe verharrt, zieht die heiße Population ihre Bahnen weit jenseits der Planeten. Diese feurigen Bahnen sind stark zur Ekliptik geneigt, manchmal um bis zu dreißig Grad.",
+     "visual_query": [
+      "Kuiper belt objects tilted orbits deep space documentary",
+      "Neptune migration scattered icy bodies space animation"
+     ],
+     "on_screen": "Die dynamisch heiße Population",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Astronomen vermuten, dass diese unruhigen Körper einst in der Nähe der ursprünglichen Umlaufbahn des Neptun entstanden. Als sich die großen Riesenplaneten bewegten und ihre Positionen veränderten, wurden diese fernen Himmelskörper weit nach außen verstreut.",
+     "visual_query": [
+      "Kuiper belt objects tilted orbits deep space documentary",
+      "Neptune migration scattered icy bodies space animation"
+     ],
+     "on_screen": "Die dynamisch heiße Population",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Im sanften Licht der fernen Sonne ziehen sie nun ihre einsamen Bahnen, stumme Zeugen der kosmischen Umwälzungen in der Jugend unseres Sonnensystems.",
+     "visual_query": [
+      "Kuiper belt objects tilted orbits deep space documentary",
+      "Neptune migration scattered icy bodies space animation"
+     ],
+     "on_screen": "Die dynamisch heiße Population",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Die Benennung dieser beiden Gruppen erfolgt übrigens in Analogie zu Teilchen in einem Gas, die ihre Relativgeschwindigkeit erhöhen, wenn sie erhitzt werden. Neben den unterschiedlichen Bahnen und Farben zeigt sich auch bei der Masse ein deutliches Ungleichgewicht. So ist die Masse der dynamisch kalten Population etwa dreißigmal geringer als die der heißen Verwandten.",
+     "visual_query": [
+      "Kuiper Belt objects space dust visualization",
+      "astronomical cold and hot population orbits"
+     ],
+     "on_screen": "Dynamik des Kuipergürtels",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    }
+   ]
+  },
+  {
+   "title": "Die Kuiper-Klippe",
+   "scenes": [
+    {
+     "narration": "In einer Entfernung von etwa fünfzig Astronomischen Einheiten von der Sonne verändert sich die Region des Kuipergürtels auf bemerkenswerte und unerwartete Weise.",
+     "visual_query": [
+      "outer solar system diagram",
+      "deep space stars"
+     ],
+     "on_screen": "Kuipergürtel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Hier befindet sich eine markante Grenze, die als Kuiper-Klippe bekannt ist. Hinter dieser gedachten Linie sind nur noch sehr wenige Objekte bekannt.",
+     "visual_query": [
+      "astronomical chart space",
+      "distant stars background"
+     ],
+     "on_screen": "Die Kuiper-Klippe",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Frühere Modelle hatten angenommen, dass sich die Zahl großer Himmelskörper in diesen weiten Außenbereichen deutlich erhöhen würde. Doch dieser plötzliche und drastische Rückgang trat unerwartet ein.",
+     "visual_query": [
+      "space telescope view",
+      "dark cosmos"
+     ],
+     "on_screen": "Unerwarteter Rückgang",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Wissenschaftliche Untersuchungen bestätigen, dass dieser schnelle Abfall real ist und nicht auf Beobachtungsfehler zurückgeführt werden kann.",
+     "visual_query": [
+      "astronomy research telescope",
+      "computer data analysis"
+     ],
+     "on_screen": "Wissenschaftliche Befunde",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Mögliche Erklärungen deuten darauf hin, dass das Material in dieser großen Kälte zu knapp war, um sich zu massiven Körpern zusammenzuballen.",
+     "visual_query": [
+      "icy space dust",
+      "frozen particles cosmos"
+     ],
+     "on_screen": "Mögliche Ursachen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Oder aber spätere, dynamische Prozesse haben die dort einst entstandenen Objekte im Laufe langer Zeitalter entfernt oder zerstört.",
+     "visual_query": [
+      "distant sun in space",
+      "orbit simulation dark"
+     ],
+     "on_screen": "Verborgene Weiten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "In diesen weiten und kalten Regionen des äußeren Sonnensystems befinden sich schätzungsweise mehr als siebzigtausend Objekte mit einem Durchmesser von mehr als einhundert Kilometern, begleitet von einer unzähligen Menge kleinerer Himmelskörper.",
+     "visual_query": [
+      "outer solar system distant sun starry background",
+      "ice and dust particles in deep space"
+     ],
+     "on_screen": "Kuipergürtel: Überreste der Entstehung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Diese sogenannten Kuipergürtelobjekte erstrecken sich in einer ringförmigen und relativ flachen Region nahe der Ekliptik. Ihre Gesamtmasse wird von Forschern auf ungefähr ein Zehntel der Erdmasse geschätzt.",
+     "visual_query": [
+      "outer solar system distant sun starry background",
+      "ice and dust particles in deep space"
+     ],
+     "on_screen": "Kuipergürtel: Überreste der Entstehung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Während sich im dichteren inneren Bereich des Sonnensystems Planeten rasch bildeten, verlief dieser Prozess in diesen dünneren äußeren Zonen deutlich langsamer, sodass diese eisigen Körper als Überbleibsel aus der Entstehungszeit des Sonnensystems zurückblieben.",
+     "visual_query": [
+      "outer solar system distant sun starry background",
+      "ice and dust particles in deep space"
+     ],
+     "on_screen": "Kuipergürtel: Überreste der Entstehung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Man vermutet, dass ein Großteil der Kometen mit mittleren Perioden aus genau diesem Gürtel stammt, wenn spätere Einflüsse sie auf Bahnen in Richtung des inneren Sonnensystems lenken.",
+     "visual_query": [
+      "outer solar system distant sun starry background",
+      "ice and dust particles in deep space"
+     ],
+     "on_screen": "Kuipergürtel: Überreste der Entstehung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    }
+   ]
+  },
+  {
+   "title": "Große Kuipergürtelobjekte",
+   "scenes": [
+    {
+     "narration": "In der weiten Region des Kuipergürtels kreisen neben unzähligen kleineren Himmelskörpern auch einige sehr große Objekte, die zu den transneptunischen Körpern gezählt werden.",
+     "visual_query": [
+      "outer solar system diagram",
+      "deep space distant planets"
+     ],
+     "on_screen": "Große Kuipergürtelobjekte",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Zu diesen bekannten großen Körpern und Zwergplaneten in dieser kalten Region gehören weltbekannte Welten wie Pluto und sein großer Begleiter Charon.",
+     "visual_query": [
+      "Pluto and Charon image",
+      "dwarf planet surface space"
+     ],
+     "on_screen": "Pluto und Charon",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Auch weitere ferne Eiswelten wie Eris, Makemake und Haumea ziehen dort auf ruhigen Umlaufbahnen ihre langen Bahnen um die ferne Sonne.",
+     "visual_query": [
+      "Makemake dwarf planet",
+      "Haumea shape in space"
+     ],
+     "on_screen": "Makemake und Haumea",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Weitere große Vertreter dieser fernen Zone sind Quaoar, Gonggong und Orcus, die tief im äußeren Sonnensystem verborgen liegen.",
+     "visual_query": [
+      "Quaoar concept art space",
+      "distant icy world"
+     ],
+     "on_screen": "Quaoar und Gonggong",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "In dieser fernen und ruhigen Zone befinden sich klassische Kuipergürtelobjekte, deren Umlaufbahnen oft kreisähnlich verlaufen. Während viele kleinere Himmelskörper diese Region füllen, zeigt sich, dass sich die Objekte in ihrer Zusammensetzung und Färbung voneinander unterscheiden.",
+     "visual_query": [
+      "Kuiper Belt objects orbiting distant Sun",
+      "astronomical chart of transneptunian region"
+     ],
+     "on_screen": "Die dynamischen Populationen des Kuipergürtels",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "So existieren in diesem Bereich verschiedene dynamische Populationen, die leise ihre Bahnen ziehen. Jenseits dieses klassischen Gürtels erstreckt sich eine Region, in der sich die Objekte auf stabilen, resonanten Bahnen bewegen.",
+     "visual_query": [
+      "Kuiper Belt objects orbiting distant Sun",
+      "astronomical chart of transneptunian region"
+     ],
+     "on_screen": "Die dynamischen Populationen des Kuipergürtels",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Diese feinen Wechselwirkungen sorgen dafür, dass die Körper in einem harmonischen Rhythmus um die ferne Sonne kreisen, während das äußere Sonnensystem in tiefer Stille ruht.",
+     "visual_query": [
+      "Kuiper Belt objects orbiting distant Sun",
+      "astronomical chart of transneptunian region"
+     ],
+     "on_screen": "Die dynamischen Populationen des Kuipergürtels",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "In diesen fernen Zonen jenseits der Planeten verbergen sich die Überreste der Entstehung unseres Sonnensystems. Während die äußeren Regionen viele kleine Himmelskörper bergen, ziehen diese fernen Welten in aller Ruhe ihre Bahnen. Die Gesamtemasse dieses äußeren Gürtels wird dabei auf etwa ein Zehntel der Erdmasse geschätzt.",
+     "visual_query": [
+      "outer solar system cold region artistic view",
+      "distant icy bodies in space serene documentary"
+     ],
+     "on_screen": "Die Masse des Kuipergürtels",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    }
+   ]
+  },
+  {
+   "title": "Entdeckungsgeschichte transneptunischer Objekte",
+   "scenes": [
+    {
+     "narration": "Die Erforschung der fernen Regionen jenseits der Neptunbahn begann im Jahr 1930 mit der Entdeckung des Pluto, der damals noch als Planet eingestuft wurde.",
+     "visual_query": [
+      "Pluto discovery telescope archive",
+      "historic telescope dome observatory"
+     ],
+     "on_screen": "Entdeckung des Pluto 1930",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Lange vor dieser Entdeckung hatten Forscher wie Kenneth Edgeworth und Gerard Kuiper die Theorie aufgestellt, dass sich jenseits der bekannten Planeten eine Ansammlung kosmischer Objekte befinden müsse.",
+     "visual_query": [
+      "astronomer portrait vintage photo",
+      "starry night sky deep space"
+     ],
+     "on_screen": "Theorien über ferne Welten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Im Jahr 1978 folgte die Entdeckung des Plutomondes Charon, wodurch das erste bekannte Doppelsystem in dieser fernen Zone des Sonnensystems näher untersucht werden konnte.",
+     "visual_query": [
+      "Pluto and Charon artist concept",
+      "binary star system space art"
+     ],
+     "on_screen": "Entdeckung von Charon 1978",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Ein weiterer Meilenstein gelang im Januar 1992 mit der Entdeckung des ersten Objekts jenseits der Plutobahn, das zunächst als 1992 QB1 bezeichnet wurde.",
+     "visual_query": [
+      "distant Kuiper belt object concept",
+      "deep space starry background"
+     ],
+     "on_screen": "Das erste Objekt hinter Pluto 1992",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "In den folgenden Jahren wuchs die Zahl der Funde stetig. 1996 wurde mit 1996 TL66 das erste gestreute Objekt des äußeren Gürtels entdeckt.",
+     "visual_query": [
+      "scattered disc object concept art",
+      "distant icy rock in space"
+     ],
+     "on_screen": "Erstes gestreutes Objekt 1996",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Mit dem Fund von Eris im Jahr 2005 wurde ein transneptunisches Objekt entdeckt, dessen Größe zunächst die des Pluto zu übersteigen schien.",
+     "visual_query": [
+      "dwarf planet Eris space art",
+      "ice and rock in deep space"
+     ],
+     "on_screen": "Entdeckung des Zwergplaneten Eris",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Schließlich wurden Makemake und Haumea im Jahr 2008 von der Internationalen Astronomischen Union offiziell als Zwergplaneten deklariert.",
+     "visual_query": [
+      "dwarf planets Makemake Haumea concept",
+      "icy worlds in outer solar system"
+     ],
+     "on_screen": "Zwergplaneten Makemake und Haumea",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Im Jahr 2015 erreichte die Raumsonde New Horizons schließlich das Pluto-System und erforschte im Januar 2019 das Objekt Arrokoth. Damit wurden erstmals Kuipergürtelobjekte direkt durch eine Raumsonde untersucht.",
+     "visual_query": [
+      "New Horizons spacecraft near Pluto",
+      "Arrokoth Kuiper belt object"
+     ],
+     "on_screen": "Erforschung des Kuipergürtels durch Raumsonden",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Im Jahr 1992 wurde zudem mit dem zweiten Zentaur Pholus ein weiterer Himmelskörper entdeckt. Kurz darauf folgten im Jahr 1993 die ersten Plutinos, deren Entdeckung eine intensive Diskussion über den Planetenstatus des Pluto auslöste. In den folgenden Jahren wurden durch kontinuierliche Himmelsbeobachtungen immer mehr transneptunische Objekte wie Varuna, Quaoar und Sedna gefunden, die unser Wissen über die äußeren Grenzen des Sonnensystems stetig erweiterten.",
+     "visual_query": [
+      "deep space stars quiet documentary style",
+      "distant icy celestial bodies slow motion"
+     ],
+     "on_screen": "Meilensteine der Entdeckungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    }
+   ]
+  },
+  {
+   "title": "Erforschung durch Raumsonden",
+   "scenes": [
+    {
+     "narration": "Raumsonden haben im Laufe der Zeit den Weg in die entlegensten Regionen des Sonnensystems angetreten, um ferne Himmelskörper aus der Nähe zu betrachten.",
+     "visual_query": [
+      "spacecraft flying in deep space",
+      "probe in front of distant planet"
+     ],
+     "on_screen": "Erforschung durch Raumsonden",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Im Jahr 2015 erreichte die Raumsonde New Horizons das ferne Pluto-System am Rande des Planetensystems und schickte faszinierende Aufnahmen zur Erde.",
+     "visual_query": [
+      "New Horizons spacecraft model",
+      "Pluto landscape space art"
+     ],
+     "on_screen": "New Horizons am Pluto-System",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Wenige Jahre später, im Januar 2019, flog dieselbe Sonde an dem weit entfernten Objekt Arrokoth vorbei, das damals noch als Ultima Thule bekannt war.",
+     "visual_query": [
+      "Arrokoth Kuiper belt object",
+      "distant space rock close up"
+     ],
+     "on_screen": "Vorbeiflug an Arrokoth 2019",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Durch diese sorgsam geplanten Missionen wurden erstmals echte Kuipergürtelobjekte durch eine Raumsonde direkt erforscht und für die Menschheit sichtbar gemacht.",
+     "visual_query": [
+      "deep space exploration data",
+      "scientific instruments in space"
+     ],
+     "on_screen": "Erforschung des Kuipergürtels",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Neben den fernsten Grenzregionen unseres Systems galten auch die Kometen im inneren Bereich lange als geheimnisvolle Besucher. Raumsonden haben im Laufe der Jahre den Weg zu einigen dieser Schweifsterne angetreten, um sie aus der Nähe zu betrachten und ihre verborgenen Strukturen zu enthüllen.",
+     "visual_query": [
+      "spacecraft approaching comet nucleus",
+      "dark comet nucleus structure in space"
+     ],
+     "on_screen": "Erforschung der Kometenkerne",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Dabei zeigten die Untersuchungen der Raumsonde Giotto am Kometen Halley, dass die Kerne dieser Himmelskörper von einer dunklen Kruste umgeben sind, die nur einen sehr geringen Teil des Sonnenlichts reflektiert.",
+     "visual_query": [
+      "spacecraft approaching comet nucleus",
+      "dark comet nucleus structure in space"
+     ],
+     "on_screen": "Erforschung der Kometenkerne",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Obwohl Kometen am Nachthimmel als spektakuläre Leuchterscheinungen zu beobachten sind, gehören ihre Kerne zu den schwärzesten Objekten des gesamten Sonnensystems. Die Missionen brachten auch Erkenntnisse über die Zusammensetzung dieser eisigen Wanderer, die aus gefrorenem Wasser, Kohlendioxid, Methan, Ammoniak und kleinen Staub- sowie Mineralienteilchen bestehen.",
+     "visual_query": [
+      "spacecraft approaching comet nucleus",
+      "dark comet nucleus structure in space"
+     ],
+     "on_screen": "Erforschung der Kometenkerne",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Der schmutzige Schneeball",
+   "scenes": [
+    {
+     "narration": "Im großen All, weit entfernt von der Sonne, bestehen Kometen nur aus ihrem Kern. Dieser ist im Wesentlichen aus zu Eis erstarrtem Wasser zusammengesetzt, vermischt mit Trockeneis, Kohlendioxid-Eis, gefrorenem Methan und Ammoniak. Ein simpler Aufbau.",
+     "visual_query": [
+      "comet nucleus ice structure",
+      "frozen water materials space"
+     ],
+     "on_screen": "Der Kometenkern",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Doch in diesen gefrorenen Materialien sind auch kleine Staub- und Mineralienteilchen eingelagert. Silikate und Nickeleisen durchsetzen das kalte Gemenge gleichmäßig. Diese Mischung aus Eis und feinem Gestein gibt den Kometen ihren charakteristischen Namen.",
+     "visual_query": [
+      "silicate dust particles",
+      "iron nickel minerals"
+     ],
+     "on_screen": "Mineralien im Kern",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Astronomen nennen Kometen deshalb häufig schmutzige Schneebälle. Das englische Wort dirty snowballs beschreibt präzise die Natur dieser Himmelswanderer – eine Mischung aus reinem Eis, gefrorenen Gasen und feinem Mineralienschmutz, vermischt in kosmischer Eintracht.",
+     "visual_query": [
+      "dirty snowball comet diagram",
+      "ice dust mixture illustration"
+     ],
+     "on_screen": "Schmutzige Schneebälle",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Doch die Raumsonde Deep Impact zeigte uns Überraschendes. Bei genauen Beobachtungen des Kometen Tempel 1 stellten Forscher fest: Die festen Bestandteile überwiegen deutlich gegenüber den flüchtigen Elementen, den gefrorenen Gasen also.",
+     "visual_query": [
+      "Deep Impact Tempel 1 impact",
+      "comet spacecraft mission"
+     ],
+     "on_screen": "Komet Tempel 1",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Diese Erkenntnis führte zu einer neuen, präziseren Bezeichnung. Statt schmutziger Schneeball sprachen Astronomen nun von einem eisigen Schmutzball – snowy dirtball im Englischen. Eine poetische Umkehr der Begriffe, die der Wahrheit näher kommt.",
+     "visual_query": [
+      "snowy dirtball comet model",
+      "comet composition chart"
+     ],
+     "on_screen": "Eisiger Schmutzball",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Doch es gibt noch mehr Geheimnisse im Innern der Kometen. Die Raumsonde Giotto beobachtete den berühmten Halleyschen Kometen und entdeckte eine schwarze Kruste, die den Kern umgibt. Kaum vier Prozent des Lichts reflektiert sie.",
+     "visual_query": [
+      "Giotto Halley comet image",
+      "comet black crust surface"
+     ],
+     "on_screen": "Raumsonde Giotto",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Diese schwarze Oberfläche ist bemerkenswert. Mit einer Albedo von nur etwa vier Prozent ist sie außergewöhnlich dunkel. Sie verschluckt das Licht der Sonne fast völlig, als wäre sie das dunkle Geheimnis des Weltalls selbst.",
+     "visual_query": [
+      "dark comet nucleus surface",
+      "comet albedo darkness"
+     ],
+     "on_screen": "Albedo 4 Prozent",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Und hier liegt ein faszinierendes Paradoxon verborgen. Während wir Kometen als spektakuläre, leuchtende Erscheinungen am Himmel bewundern, sind ihre Kerne tatsächlich die schwärzesten Objekte unseres ganzen Sonnensystems. Ein wundersames Geheimnis zwischen Helligkeit und Finsternis.",
+     "visual_query": [
+      "bright comet tail dark core",
+      "comet luminosity contrast"
+     ],
+     "on_screen": "Hell und Dunkel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Die schwarze Kruste",
+   "scenes": [
+    {
+     "narration": "Obwohl Kometen als spektakuläre Leuchterscheinungen am Nachthimmel beobachtet werden, besitzen ihre Kerne überraschenderweise eine sehr geringe Reflektion des Sonnenlichts.",
+     "visual_query": [
+      "comet nucleus close up space",
+      "dark asteroid surface"
+     ],
+     "on_screen": "Die schwarze Kruste",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Beobachtungen der Raumsonde Giotto am Kometen Halley zeigten, dass diese Himmelskörper von einer dunklen Schicht umgeben sind.",
+     "visual_query": [
+      "Giotto spacecraft comet Halley",
+      "dark comet nucleus rendering"
+     ],
+     "on_screen": "Raumsonde Giotto",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Diese äußere Schicht reflektiert lediglich etwa vier Prozent des einfallenden Lichts, was einer sehr niedrigen Albedo entspricht.",
+     "visual_query": [
+      "low albedo dark space rock",
+      "reflectivity of space dust"
+     ],
+     "on_screen": "Geringe Albedo",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Trotz ihrer hellen und strahlenden Erscheinungen bei der Annäherung an die Sonne sind die Kometenkerne somit die schwärzesten Objekte im gesamten Sonnensystem.",
+     "visual_query": [
+      "blackest objects in solar system",
+      "comet in deep space"
+     ],
+     "on_screen": "Schwärzeste Objekte",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Verantwortlich für diese dunklen und lichtschluckenden Oberflächen sind komplexe organische Verbindungen und fein verteilter Staub, die sich im eisigen Kern vereinen. In den weit entfernten und kalten Regionen jenseits der Neptunbahn, wo diese Himmelskörper einst entstanden sind, resublimierten reichliche Wasserstoff- und Kohlenstoff-Verbindungen zu Eis. Die winzigen mineralischen Beimengungen, darunter silikate und Nickeleisen, verleihen dem Kern eine Beschaffenheit, die eher an einen eisigen Schmutzball erinnert als an reinen Schnee.",
+     "visual_query": [
+      "comet nucleus surface texture deep space",
+      "astronomical dust and ice particles microscopic view"
+     ],
+     "on_screen": "Zusammensetzung des Kometenkerns",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Wenn sich diese stillen Wanderer im Laufe langer Jahrtausende auf ihren elliptischen Bahnen der Sonne nähern, verändert sich ihre äußere Gestalt nur langsam. Beginnen sie in Sonnennähe durch das Ausgasen flüchtiger Elemente eine nebelige Koma und einen leuchtenden Schweif zu entwickeln, bleibt ihr innerster Kern dennoch dunkel. Diese geheimnisvollen Besucher aus dem äußeren Sonnensystem bewahren so selbst im hellen Sonnenlicht ihre tiefschwarze Natur.",
+     "visual_query": [
+      "comet approaching sun glowing coma tail",
+      "deep space calm comet orbit visualization"
+     ],
+     "on_screen": "Annäherung an die Sonne",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Interstellare Besucher",
+   "scenes": [
+    {
+     "narration": "Einige Kometen haben ihren Ursprung nachweislich in anderen Sternsystemen. Sie bilden sich fernab unserer Sonne und werden durch die Schwerkraft von Sternen eingefangen.",
+     "visual_query": [
+      "deep space stars interstellar",
+      "distant star system simulation"
+     ],
+     "on_screen": "Interstellare Besucher",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Statistische Untersuchungen an interstellaren Objekten legen nahe, dass ein beachtlicher Austausch von Himmelskörpern zwischen verschiedenen Systemen im weiten Kosmos stattfindet.",
+     "visual_query": [
+      "galaxy star cluster night sky",
+      "interstellar comet trajectory"
+     ],
+     "on_screen": "Austausch von Himmelskörpern",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "So könnten auch in der Oortschen Wolke zahlreiche Objekte existieren, die einst aus den Orbitalsystemen benachbarter Sterne hinausgeschleudert wurden und den Weg zu uns fanden.",
+     "visual_query": [
+      "Oort cloud artistic representation",
+      "comet passing distant stars"
+     ],
+     "on_screen": "Objekte aus Nachbarsystemen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Umgekehrt wechseln auf diese Weise auch eigene Himmelskörper aus der Sonne in den Schwerkraftbereich anderer Sterne und durchwandern so die Weiten des Alls.",
+     "visual_query": [
+      "comet leaving solar system",
+      "deep space journey"
+     ],
+     "on_screen": "Reise in andere Systeme",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Auch in anderen Sternensystemen haben sich kometenähnliche Strukturen gebildet. Um den Stern Fomalhaut wurde beispielsweise ein massereicher Staubgürtel entdeckt, dessen Form auf vergleichbare Prozesse hinweist. Solche extrasolaren Ansammlungen zeigen, dass die Entstehung von kleinen Eiskörpern am Rande von Planetensystemen im Universum ein weit verbreitetes Phänomen ist.",
+     "visual_query": [
+      "distant star system dust belt illustration",
+      "Fomalhaut star system debris disk"
+     ],
+     "on_screen": "Extrasolare Staubgürtel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Durch den Einfluss der Gravitationsfelder benachbarter Sterne und der galaktischen Gezeiten werden die Umlaufbahnen der Objekte in der Oortschen Wolke gestört. Einige von ihnen geraten dadurch in das innere Sonnensystem und erscheinen dort als langperiodische Kometen mit einer Umlaufzeit von mehreren tausend Jahren.",
+     "visual_query": [
+      "Oort cloud comets journey",
+      "Kuiper belt structure space"
+     ],
+     "on_screen": "Die Ursprünge der Kometen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Kurzperiodische Kometen hingegen können sich nicht aus diesen fernsten Körpern bilden, da die dafür benötigte Störung durch die großen Gasplaneten zu gering ist. Bei einer mittleren Periodenlänge stammen diese stattdessen aus dem Kuipergürtel, der sich außerhalb der Neptunbahn erstreckt.",
+     "visual_query": [
+      "Oort cloud comets journey",
+      "Kuiper belt structure space"
+     ],
+     "on_screen": "Die Ursprünge der Kometen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    }
+   ]
+  },
+  {
+   "title": "Bahnstörungen durch Planeten",
+   "scenes": [
+    {
+     "narration": "Auf ihren langen Reisen durch den Raum begegnen Kometen immer wieder den großen Gasplaneten unseres Sonnensystems. Durch deren immense Anziehungskraft werden die ursprünglichen Bahnen der Himmelskörper tiefgreifend verändert.",
+     "visual_query": [
+      "gas giant planets in solar system",
+      "outer planets space art"
+     ],
+     "on_screen": "Bahnstörungen durch Planeten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Die Schwerkraft dieser Giganten wirkt wie eine unsichtbare Hand, die den Kurs der kleinen Besucher lenkt, sie ablenkt, beschleunigt oder in ganz neue Bahnen lenkt.",
+     "visual_query": [
+      "gravitational pull space concept",
+      "planet orbit deflection"
+     ],
+     "on_screen": "Gravitative Einflüsse",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Manche Kometen, die einst aus den fernsten Regionen des Systems zu uns vordrangen, finden durch diese planetaren Störungen eine völlig neue Bestimmung als kurzperiodische Schweifsterne.",
+     "visual_query": [
+      "comet orbit change diagram",
+      "periodic comet trajectory"
+     ],
+     "on_screen": "Neue Umlaufbahnen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Andere wiederum erhalten durch eine enge Begegnung so viel zusätzliche Energie, dass ihre Bahn hyperbolisch wird und sie das Sonnensystem für immer verlassen.",
+     "visual_query": [
+      "hyperbolic comet trajectory",
+      "escaping solar system"
+     ],
+     "on_screen": "Verlassen des Sonnensystems",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "So formen die großen Planeten unermüdlich das kosmische Umfeld und sorgen dafür, dass die Wege der eisigen Wanderer im weiten All niemals ganz starr und unveränderlich bleiben.",
+     "visual_query": [
+      "planets and comets in motion",
+      "solar system peaceful space"
+     ],
+     "on_screen": "Ewiger Wandel im All",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Besonders deutlich wird dieser planetarische Einfluss bei der Entstehung von kurzperiodischen Kometen, deren Umlaufzeiten bei weniger als zweihundert Jahren liegen. Viele dieser Schweifsterne stammen vermutlich aus dem Kuipergürtel, einer ringförmigen Region außerhalb der Neptunbahn.",
+     "visual_query": [
+      "Kuipergürtel Sonnensystem Neptun",
+      "Gasriesen Gravitation Kometen"
+     ],
+     "on_screen": "Bahnstörungen durch große Planeten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Durch gravitative Wechselwirkungen, insbesondere mit dem Planeten Neptun, geraten diese Körper in instabile Umlaufbahnen, die sie gelegentlich in das innerste Sonnensystem drängen. Zunächst werden sie zu Zentauren, bevor sie schließlich als Kometen auf Bahnen gelangen, die sie in die Nähe der Sonne führen.",
+     "visual_query": [
+      "Kuipergürtel Sonnensystem Neptun",
+      "Gasriesen Gravitation Kometen"
+     ],
+     "on_screen": "Bahnstörungen durch große Planeten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Eine ähnliche Herkunft wird für jene Kometen angenommen, deren größter Sonnenabstand in der Nähe der Jupiterbahn liegt und die als Jupiter-Familie bekannt sind.",
+     "visual_query": [
+      "Kuipergürtel Sonnensystem Neptun",
+      "Gasriesen Gravitation Kometen"
+     ],
+     "on_screen": "Bahnstörungen durch große Planeten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Auch diese Objekte waren ursprünglich längerperiodisch, bis die Anziehungskraft des größten Gasplaneten ihre Bahn grundlegend veränderte und sie dauerhaft an den inneren Bereich unseres planetaren Systems band.",
+     "visual_query": [
+      "Kuipergürtel Sonnensystem Neptun",
+      "Gasriesen Gravitation Kometen"
+     ],
+     "on_screen": "Bahnstörungen durch große Planeten",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Dynamisch alte und neue Kometen",
+   "scenes": [
+    {
+     "narration": "Kometen, die aus der äußeren Oortschen Wolke in das innere Sonnensystem gelangen, unterscheiden sich grundlegend in ihrer Vorgeschichte und ihrem Zustand.",
+     "visual_query": [
+      "comet in deep space",
+      "distant oort cloud concept"
+     ],
+     "on_screen": "Dynamisch alte und neue Kometen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Objekte mit einer großen Halbachse von weniger als zehntausend astronomischen Einheiten werden durch die sogenannte Jupiter-Barriere davon abgehalten, ins innere Sonnensystem vorzudringen.",
+     "visual_query": [
+      "jupiter giant planet space",
+      "orbit barrier diagram"
+     ],
+     "on_screen": "Die Jupiter-Barriere",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Kometen aus der äußeren Oortschen Wolke, die das innere Sonnensystem erreichen, haben auf ihren früheren Umlaufbahnen durch den Einfluss von Planeten bereits Veränderungen erfahren.",
+     "visual_query": [
+      "comet approaching sun",
+      "solar system outer planets"
+     ],
+     "on_screen": "Äußere Oortsche Wolke",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Durch Bahnstörungen durch Planeten wurde ihre große Halbachse bei vorherigen Passagen schrittweise reduziert, weshalb diese Körper als dynamisch alt bezeichnet werden.",
+     "visual_query": [
+      "comet elliptical orbit",
+      "gravitational perturbation space"
+     ],
+     "on_screen": "Dynamisch alte Kometen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Im Gegensatz dazu stehen jene Kometen, die direkt aus der Oortschen Wolke kommen und das innere Sonnensystem zum allerersten Mal erreichen.",
+     "visual_query": [
+      "comet first pass sun",
+      "icy body in space"
+     ],
+     "on_screen": "Dynamisch neue Kometen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Während dynamisch alte Kometen durch ihre Vergangenheit geprägt sind, existieren auch Körper, deren Wiederkehr anhand ihrer Bahnelemente gesichert ist. Diese periodischen Kometen umkreisen die Sonne auf einer für einen gewissen Zeitraum stabilen Umlaufbahn.",
+     "visual_query": [
+      "orbit of comet in solar system animation",
+      "jupiter and comet trajectory simulation"
+     ],
+     "on_screen": "Periodische Kometen und die Jupiter-Familie",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Diejenigen mit Umlaufzeiten von weniger als zweihundert Jahren stammen vermutlich aus dem Kuipergürtel und bewegen sich meist im üblichen Umlaufsinn. Ihre Inklination liegt im Mittel bei etwa zwanzig Grad und befindet sich damit nahe der Ekliptik.",
+     "visual_query": [
+      "orbit of comet in solar system animation",
+      "jupiter and comet trajectory simulation"
+     ],
+     "on_screen": "Periodische Kometen und die Jupiter-Familie",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Bei mehr als der Hälfte dieser kurzperiodischen Kometen der Jupiter-Familie liegt der größte Sonnenabstand in der Nähe der Jupiterbahn zwischen fünf und sechs Astronomischen Einheiten. Auch diese Körper waren ursprünglich längerperiodisch, bis die Gravitationskraft des Jupiter ihre Bahn veränderte.",
+     "visual_query": [
+      "orbit of comet in solar system animation",
+      "jupiter and comet trajectory simulation"
+     ],
+     "on_screen": "Periodische Kometen und die Jupiter-Familie",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Meteorschwärme und Kometen",
+   "scenes": [
+    {
+     "narration": "Da viele Meteorschwärme vom Material früherer oder aktiver Kometen stammen, untersucht die Meteorastronomie mit Hilfe der Bahnbestimmung den faszinierenden Zusammenhang zwischen diesen verlorenen Spuren und leuchtenden Sternschnuppen am Nachthimmel.",
+     "visual_query": [
+      "meteor shower night sky",
+      "falling stars space"
+     ],
+     "on_screen": "Meteorschwärme und Kometen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Auf ihren Umlaufbahnen verlieren Kometen im Laufe der Zeit kontinuierlich feines Material aus Staub und lockerem Gestein, das sich entlang ihrer gesamten Bahn im Raum verteilt.",
+     "visual_query": [
+      "comet trail dust particles",
+      "space debris orbit"
+     ],
+     "on_screen": "Verlorenes Kometenmaterial",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Wenn die Erde auf ihrer jährlichen Reise um die Sonne die Kreuzungspunkte mit diesen alten Kometenbahnen passiert, trifft sie auf diese Wolken aus winzigen Partikeln.",
+     "visual_query": [
+      "earth orbit sun diagram",
+      "space dust particles"
+     ],
+     "on_screen": "Kreuzung der Bahnen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Die kleinen Staubkörner dringen mit hoher Geschwindigkeit in die Erdatmosphäre ein und bringen die Luftmoleküle zum Leuchten, was wir als Sternschnuppen wahrnehmen.",
+     "visual_query": [
+      "shooting star atmosphere",
+      "meteor streak night"
+     ],
+     "on_screen": "Sternschnuppen am Himmel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "So schließt sich der Kreis zwischen den fernen, eisigen Besuchern des äußeren Sonnensystems und den flüchtigen Leuchterscheinungen in unserer eigenen Lufthülle.",
+     "visual_query": [
+      "night sky stars calm",
+      "astronomy night landscape"
+     ],
+     "on_screen": "Spuren im All",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Durch die Erforschung von Meteorschwärmen und den Spuren früherer Kometen blickt die Astronomie tief in die Entstehungsgeschichte unseres Sonnensystems zurück.",
+     "visual_query": [
+      "meteor shower night sky long exposure",
+      "ice crystals in deep space simulation",
+      "outer solar system stars background"
+     ],
+     "on_screen": "Kometenmaterial und der Ursprung im Sonnensystem",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Die Mehrheit der Kometen gilt als Überrest dieser planetaren Entstehung, die sich in den fernen, kalten Bereichen jenseits der Neptunbahn bildeten, wo reichliche Wasserstoff- und Kohlenstoff-Verbindungen zu Eis resublimierten.",
+     "visual_query": [
+      "meteor shower night sky long exposure",
+      "ice crystals in deep space simulation",
+      "outer solar system stars background"
+     ],
+     "on_screen": "Kometenmaterial und der Ursprung im Sonnensystem",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Neben diesen Objekten aus dem Kuipergürtel und der Oortschen Wolke vermutet man zudem, dass einige Kometen aus anderen Sternsystemen stammten und im Laufe der Zeit gravitativ von unserem Sonnensystem eingefangen wurden.",
+     "visual_query": [
+      "meteor shower night sky long exposure",
+      "ice crystals in deep space simulation",
+      "outer solar system stars background"
+     ],
+     "on_screen": "Kometenmaterial und der Ursprung im Sonnensystem",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "So verbinden diese winzigen Staubkörner und verlorenen Spuren am Nachthimmel uns direkt mit den Ursprüngen und den weiten, äußeren Grenzen unseres kosmischen Umfelds.",
+     "visual_query": [
+      "meteor shower night sky long exposure",
+      "ice crystals in deep space simulation",
+      "outer solar system stars background"
+     ],
+     "on_screen": "Kometenmaterial und der Ursprung im Sonnensystem",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Extrasolare Gürtel",
+   "scenes": [
+    {
+     "narration": "Nicht nur unser eigenes Sonnensystem beherbergt ausgedehnte Zonen aus Eis und Staub. Ähnliche Strukturen zeigen sich auch um andere ferne Sterne im weiten Kosmos.",
+     "visual_query": [
+      "distant star field space",
+      "extrasolar planetary system art"
+     ],
+     "on_screen": "Andere Sternsysteme",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Ein besonders anschauliches Beispiel dafür bietet der Stern Fomalhaut. Um ihn herum erstreckt sich ein gewaltiger staubiger Ring, der unserem heimischen Kuipergürtel gleicht.",
+     "visual_query": [
+      "Fomalhaut debris disk hubble",
+      "dust ring around star"
+     ],
+     "on_screen": "Der Stern Fomalhaut",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "In diesem fernen System konnte ein massereicher Begleiter direkt innerhalb des Staubgürtels entdeckt werden. Er zieht dort leise seine weiten Bahnen.",
+     "visual_query": [
+      "exoplanet orbit dust disk",
+      "astronomical observation Fomalhaut b"
+     ],
+     "on_screen": "Begleiter im Staubgürtel",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Solche Planeten sind in unserem eigenen System in dieser Form nicht zu erwarten. Ihre Anwesenheit würde den Gesamtschwerpunkt spürbar verschieben.",
+     "visual_query": [
+      "solar system barycenter diagram",
+      "planets orbit center of mass"
+     ],
+     "on_screen": "Gravitative Einflüsse",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "So spiegeln die fernen eisigen Ringe und Kometen wie in einem sanften Spiegel die universellen Prozesse wider, nach denen Welten entstehen.",
+     "visual_query": [
+      " protoplanetary disk space art",
+      "cosmic dust clouds"
+     ],
+     "on_screen": "Universelle Prozesse",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "In fernen Sternensystemen wie um Fomalhaut zeigen sich auch jenseits dieser staubigen Ringe Prozesse, die an unsere eigene kosmische Nachbarschaft erinnern. Die Entstehung solcher Himmelskörper beruht auf universellen Gesetzmäßigkeiten, bei denen aus winzigen Bausteinen im Laufe langer Zeiträume eisige und felsige Welten heranwachsen.",
+     "visual_query": [
+      "distant star system with dust ring",
+      "cold outer space with ice particles"
+     ],
+     "on_screen": "Eisige Speicher in fernen Systemen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Während im inneren Bereich der Systeme Planeten rasch entstehen, bleiben in den kühlen und dünneren Außenbereichen unzählige Überreste zurück. Diese fernen Relikte bilden ausgedehnte, stille Speicher aus Eis und Staub.",
+     "visual_query": [
+      "distant star system with dust ring",
+      "cold outer space with ice particles"
+     ],
+     "on_screen": "Eisige Speicher in fernen Systemen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Sie umkreisen ihre Gestirne in eisiger Ruhe und bewahren die Erinnerung an die Entstehungsgeschichte ganzer Welten.",
+     "visual_query": [
+      "distant star system with dust ring",
+      "cold outer space with ice particles"
+     ],
+     "on_screen": "Eisige Speicher in fernen Systemen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Die friedlichen Bahnen dieser fernen eisigen Körper spiegeln dabei die unsichtbare Ordnung wider, die den gesamten Kosmos durchdringt, und verbinden unser Sonnensystem auf sanfte Weise mit den unendlichen Weiten des Alls.",
+     "visual_query": [
+      "distant star system with dust ring",
+      "cold outer space with ice particles"
+     ],
+     "on_screen": "Eisige Speicher in fernen Systemen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    }
+   ]
+  },
+  {
+   "title": "Bürgerwissenschaft",
+   "scenes": [
+    {
+     "narration": "Bei der Erforschung des Weltalls spielen heute auch engagierte Freiwillige eine wichtige Rolle. Solche Projekte der Bürgerwissenschaft machen es möglich, dass Menschen ohne besondere Vorkenntnisse in der Astronomie aktiv an wissenschaftlichen Entdeckungen mitwirken.",
+     "visual_query": [
+      "volunteers looking at computers",
+      "citizen science astronomy project"
+     ],
+     "on_screen": "Bürgerwissenschaft",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Ein bekanntes Beispiel war das Projekt IceHunters. Freiwillige suchten dabei im Vorfeld des Vorbeiflugs der Raumsonde New Horizons an Pluto nach geeigneten Zielen im Kuipergürtel.",
+     "visual_query": [
+      "icehunters citizen science",
+      "computer screen with stars"
+     ],
+     "on_screen": "Projekt IceHunters",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Dazu werteten die Teilnehmer astronomische Bilder aus, die aus der Subtraktion von in zeitlichen Abständen aufgenommenen Aufnahmen gewonnen wurden. Auf diese Weise konnten bewegte Objekte im fernen Sonnensystem aufgespürt werden.",
+     "visual_query": [
+      "astronomical image subtraction",
+      "stargazing computer analysis"
+     ],
+     "on_screen": "Auswertung von Aufnahmen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Vorkenntnisse waren für diese Tätigkeit nicht erforderlich. Durch die Mithilfe vieler fleißiger Hände lässt sich eine immense Datenmenge analysieren, die professionelle Astronomen alleine kaum bewältigen könnten.",
+     "visual_query": [
+      "people working together on laptops",
+      "night sky data analysis"
+     ],
+     "on_screen": "Mithilfe von Freiwilligen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Das tatsächliche Ziel für den späteren Vorbeiflug der Raumsonde New Horizons war schliesslich Arrokoth, ein Objekt der klassischen Kuipergürtel-Klasse. Dieses besondere Ziel wurde im Januar 2019 von der Raumsonde besucht und war im Jahr 2014 mit dem Hubble-Weltraumteleskop entdeckt worden.",
+     "visual_query": [
+      "distant view of space telescope hubble orbiting earth",
+      "peaceful deep space background with stars and nebula"
+     ],
+     "on_screen": "Bürgerwissenschaft bei der Erforschung des Kuipergürtels",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Solche Entdeckungen erweitern unser stetig wachsendes Wissen über die fernen Regionen unseres Sonnensystems beständig. Die Zusammenarbeit zwischen professionellen Astronomen und engagierten Freiwilligen zeigt, wie wertvoll gemeinsame Anstrengungen bei der Erforschung des Weltalls sind.",
+     "visual_query": [
+      "distant view of space telescope hubble orbiting earth",
+      "peaceful deep space background with stars and nebula"
+     ],
+     "on_screen": "Bürgerwissenschaft bei der Erforschung des Kuipergürtels",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Während draußen im ruhigen All die winzigen Himmelskörper lautlos ihre Bahnen ziehen, tragen die Menschen auf der Erde dazu bei, ihre Geheimnisse Schritt für Schritt zu entschlüsseln.",
+     "visual_query": [
+      "distant view of space telescope hubble orbiting earth",
+      "peaceful deep space background with stars and nebula"
+     ],
+     "on_screen": "Bürgerwissenschaft bei der Erforschung des Kuipergürtels",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    },
+    {
+     "narration": "Die unendlichen Weiten des Kosmos bewahren sich so ihren stillen Zauber, während die Wissenschaft ihnen mit vereinten Kräften begegnet.",
+     "visual_query": [
+      "distant view of space telescope hubble orbiting earth",
+      "peaceful deep space background with stars and nebula"
+     ],
+     "on_screen": "Bürgerwissenschaft bei der Erforschung des Kuipergürtels",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Kuiperg%C3%BCrtel"
+    }
+   ]
+  },
+  {
+   "title": "Die Helligkeitsentwicklung",
+   "scenes": [
+    {
+     "narration": "Mit Annäherung an die Sonne beginnen Kometen stärker zu leuchten. Doch stellt die genaue Vorhersage dieser Helligkeitsentwicklung und der Schweifentwicklung die Wissenschaft vor große Herausforderungen.",
+     "visual_query": [
+      "comet approaching sun bright",
+      "astronomers studying comet brightness"
+     ],
+     "on_screen": "Die Helligkeitsentwicklung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Zwar ist bekannt, dass die eisigen Körper auf ihrem Weg in wärmere Regionen aktiv werden, aber exakte Voraussagen über das Verhalten des Lichts und des Materials bleiben schwierig.",
+     "visual_query": [
+      "comet coma dust tail glow",
+      "telescope night sky observation"
+     ],
+     "on_screen": "Helligkeit und Schweif",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Wirkliche eindrucksvolle Erscheinungen am Nachthimmel sind selten und zeigen sich nur etwa zehn Mal in einem Jahrhundert. Die meisten Kometen bleiben unauffällig.",
+     "visual_query": [
+      "bright great comet night sky",
+      "faint telescopic comet"
+     ],
+     "on_screen": "Seltene Erscheinungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Viele dieser friedlichen Boten aus dem äußeren Sonnensystem sind selbst mit optischen Hilfsmitteln nur als ferne, schwache Lichtpunkte im Fernrohr auszumachen.",
+     "visual_query": [
+      "small telescope astronomy night",
+      "diffuse comet in telescope view"
+     ],
+     "on_screen": "Beobachtung im Fernrohr",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Schon in der Frühzeit erregten Kometen großes Interesse, weil sie plötzlich auftauchen und sich völlig anders als andere Himmelskörper verhalten. Im Altertum und bis zum Mittelalter wurden sie deshalb häufig als Schicksalsboten oder Zeichen der Götter angesehen.",
+     "visual_query": [
+      "historical star chart ancient astronomy",
+      "night sky ancient manuscript"
+     ],
+     "on_screen": "Historische Kometenbeobachtung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Als Beginn der wissenschaftlichen Kometenforschung kann die Erkenntnis Tycho Brahes gelten, dass sie keine Erscheinungen der Erdatmosphäre sind. Denn er stellte beim Kometen von 1577 fest, dass er mindestens 230 Erdradien entfernt sein müsse.",
+     "visual_query": [
+      "historical telescope observatory old astronomy",
+      "antique star maps celestial sphere"
+     ],
+     "on_screen": "Wissenschaftliche Entdeckung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "In der Nähe der Sonne bildet sich dann ab einer Entfernung von unter zwei Astronomischen Einheiten meist ein leuchtender Schweif aus. Dieser kann bei großen und sonnennahen Objekten eine Länge von mehreren hundert Millionen Kilometern erreichen. Meistens bleibt er jedoch bei einigen zehn Millionen Kilometern.",
+     "visual_query": [
+      "comet tail glowing in space",
+      "space probe near a comet nucleus"
+     ],
+     "on_screen": "Die Schweifentwicklung und Erforschung durch Raumsonden",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Um diese faszinierenden Himmelskörper genauer zu verstehen, wurden im Laufe der Zeit verschiedene Raumsonden zu Kometen entsandt, die wertvolle Einblicke in ihre Beschaffenheit und ihren inneren Aufbau ermöglicht haben.",
+     "visual_query": [
+      "comet tail glowing in space",
+      "space probe near a comet nucleus"
+     ],
+     "on_screen": "Die Schweifentwicklung und Erforschung durch Raumsonden",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Seltene Erscheinungen",
+   "scenes": [
+    {
+     "narration": "Von der Erde aus beobachten wir den Himmel oft in stiller Erwartung. Viele neu entdeckte Himmelskörper ziehen leise vorbei, doch wirklich eindrucksvolle Erscheinungen sind selten.",
+     "visual_query": [
+      "night sky stars telescope",
+      "stargazer looking up dark"
+     ],
+     "on_screen": "Stille Himmelsbeobachtung",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Statistiken zeigen, dass es im Laufe eines ganzen Jahrhunderts nur etwa zehn wirklich außergewöhnliche und helle Kometen gibt, die unser Auge am Nachthimmel erfreuen.",
+     "visual_query": [
+      "bright comet night sky",
+      "comet tail long exposure"
+     ],
+     "on_screen": "Seltene Lichterscheinungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Die große Mehrzahl aller neuen Kometen sowie jener, die auf ihren bekannten Umlaufbahnen wiederkehren, bleibt für das bloße Auge unsichtbar.",
+     "visual_query": [
+      "small telescope astronomy",
+      "faint star field telescope view"
+     ],
+     "on_screen": "Unsichtbare Wanderer",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Diese fernen Besucher zeigen sich meist nur durch die Optik eines Fernrohrs als zarte, neblige Schleier im weiten, dunklen Raum unseres Sonnensystems.",
+     "visual_query": [
+      "astronomical observatory dome night",
+      "starry night background peaceful"
+     ],
+     "on_screen": "Blick durch das Fernrohr",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "So bleibt jeder dieser großen, hellen Kometen ein seltenes Geschenk des Kosmos, das uns für kurze Zeit an die friedlichen Ursprünge unserer kosmischen Nachbarschaft erinnert.",
+     "visual_query": [
+      "comet over horizon peaceful",
+      "deep space nebula calm"
+     ],
+     "on_screen": "Ein seltenes Geschenk",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Besonders in der Vergangenheit trugen oft engagierte Amateurastronomen maßgeblich dazu bei, solche nebligen Himmelskörper zu entdecken, während heute vor allem automatische Himmels-Durchmusterungen und Raumsonden diese Aufgabe übernehmen.",
+     "visual_query": [
+      "amateur astronomer looking through telescope at night sky",
+      "night sky with stars and faint comet"
+     ],
+     "on_screen": "Seltene Himmelserscheinungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Bei visuellen Beobachtungen zeigt sich dabei, dass lichtstarke Feldstecher oder spezielle Kometensucher besonders geeignet sind, um die geringe Flächenhelligkeit der Besucher aus dem All zu erkennen.",
+     "visual_query": [
+      "amateur astronomer looking through telescope at night sky",
+      "night sky with stars and faint comet"
+     ],
+     "on_screen": "Seltene Himmelserscheinungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Die meisten dieser fernen Körper bleiben ohnehin unscheinbar und sind bei ihrer Entdeckung oft nur als diffuse Sternchen in weiten Entfernungen zu erahnen.",
+     "visual_query": [
+      "amateur astronomer looking through telescope at night sky",
+      "night sky with stars and faint comet"
+     ],
+     "on_screen": "Seltene Himmelserscheinungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Nur sehr selten durchbricht einer von ihnen diese Stille des Kosmos und wird zu einem unvergesslichen Anblick für die Beobachter auf der Erde.",
+     "visual_query": [
+      "amateur astronomer looking through telescope at night sky",
+      "night sky with stars and faint comet"
+     ],
+     "on_screen": "Seltene Himmelserscheinungen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    }
+   ]
+  },
+  {
+   "title": "Ausklang",
+   "scenes": [
+    {
+     "narration": "Fernab der Sonne, in den unendlichen Weiten des Weltalls, ziehen Kometen auf ruhigen und beständigen Bahnen ihre langsamen Kreise.",
+     "visual_query": [
+      "deep space stars comet",
+      "distant comet orbit"
+     ],
+     "on_screen": "Die Weiten des Weltalls",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "Ob sie aus dem fernen Kuipergürtel oder der weit entfernten Oortschen Wolke stammen, sie alle sind stille Zeugen aus der Entstehungszeit unseres Sonnensystems.",
+     "visual_query": [
+      "Oort cloud conceptual art",
+      "Kuiper belt comets"
+     ],
+     "on_screen": "Ursprung im kalten All",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Auf ihren leisen Wegen durch das dunkle All verbinden diese eisigen Himmelskörper die inneren Bereiche mit den fernsten Grenzen unseres Systems.",
+     "visual_query": [
+      "comet moving in space",
+      "solar system outer edge"
+     ],
+     "on_screen": "Beständige Bahnen",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "So ziehen sie als stille Boten unendlich weiter, getragen von sanften Kräften in der großen Harmonie des Kosmos.",
+     "visual_query": [
+      "peaceful starry night sky",
+      "galaxy background stars"
+     ],
+     "on_screen": "Ausklang",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "In diesen äußeren und kälteren Bereichen des Sonnensystems bildeten sich einst diese Überreste der Entstehung, als reichliche Wasserstoff- und Kohlenstoff-Verbindungen zu Eis resublimierten. Die meisten dieser kleinen Himmelskörper ziehen jenseits der Neptunbahn auf stabilen Bahnen ihre Kreise, während andere in der kugelschalenförmigen Oortschen Wolke ruhen. Getragen von sanften Kräften verbinden sie die fernsten Grenzen unseres Systems mit den inneren Bereichen, während sie unendlich weiterziehen.",
+     "visual_query": [
+      "outer solar system ice bodies",
+      "distant calm cosmos"
+     ],
+     "on_screen": "Stille Zeugen aus der Entstehungszeit des",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Komet"
+    },
+    {
+     "narration": "In diesen äußeren und kalten Regionen des Sonnensystems befinden sich auch die geheimnisvollen Zonen wie der Kuipergürtel und die Oortsche Wolke, welche die ursprünglichen Überreste der Entstehung bewahren.",
+     "visual_query": [
+      "deep space stars calm background",
+      "distant oort cloud simulation"
+     ],
+     "on_screen": "Die unendlichen Weiten des Sonnensystems",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "Während die meisten dieser Himmelskörper fernab auf ihren stabilen Umlaufbahnen verharren, werden manche von ihnen durch sanfte gravitative Einflüsse benachbarter Sterne oder vorbeiziehender Riesenplaneten auf ihre langen Reisen geschickt.",
+     "visual_query": [
+      "deep space stars calm background",
+      "distant oort cloud simulation"
+     ],
+     "on_screen": "Die unendlichen Weiten des Sonnensystems",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    },
+    {
+     "narration": "So durchkennen sie in ewiger Wiederholung das dunkle All, verbunden mit der großen Harmonie und den verborgenen Gesetzmäßigkeiten des gesamten Kosmos.",
+     "visual_query": [
+      "deep space stars calm background",
+      "distant oort cloud simulation"
+     ],
+     "on_screen": "Die unendlichen Weiten des Sonnensystems",
+     "fact_source_url": "https://de.wikipedia.org/wiki/Oortsche_Wolke"
+    }
+   ]
+  }
+ ]
+}
